@@ -19,12 +19,33 @@ It is the goal of the Teia Community to form a DAO with governance through votin
 Teia's DAO is under construction, a process in which the whole community is invited to participate. We anticipate a long development phase in order to respect the main points of the Manifesto, such as recognizing diversity and facilitating inclusion. We anticipate that once created, the Teia DAO will continue to morph and improve, in order to respect the evolution of the platform and all of the communities to be represented.
 The decision-making process of TEIA is horizontal and will take into account the needs and policies decided by all the groups represented. These groups will also have some economic autonomy in decision-making. 
 
-we started developing a prototype DAO token and smart contract for the TEIA DAO. The code is currently in development
-see this [discord discussion on the first Teia DAo Token prototype](https://discord.com/channels/908672304236625970/946909003185791037/951597375317737473)and find the 
-[Teia DAO prototype on Github](https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoToken.py)
+### DAO Smart-Contract Development
 
+Smart contract dev Jagracar has started developing the smart-contracts needed for the tech side of Teia DAO, and the #smart-contract working group in Discord is currently discussing and improving those contract codes.
+
+So far we have created the first prototypes for the following DAO smart-contracts:
+
+DAO governance contract prototype - mixture of the multi-sig and the murmuration (Kolibri DAO) contracts:
+[https://github.com/teia-community/teia-smart-contracts/blob/jagracar/feature/dao-governance/python/contracts/daoGovernance.py](https://github.com/teia-community/teia-smart-contracts/blob/jagracar/feature/dao-governance/python/contracts/daoGovernance.py)
+
+DAO Token prototype:
+[https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoToken.py](https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoToken.py)
+
+DAO drop ("minter") contract prototype:
+[https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoTokenDrop.py](https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoTokenDrop.py)
+
+The next big challenge will be adjusting the main DAO governance contract. 
+A lot of important questions need to be answered, such as:
+
+- Does our DAO governance contract allow for one proposal and/or many proposals at the same time?
+- Which is the minimum quorum necessary to approve proposals and how will that quorum be updated after each proposal?
+- Should we use a quadratic voting model to avoid people with a lot of tokens from having too much voting power? If so how do we avoid possible [sibyl attacks](https://en.wikipedia.org/wiki/Sybil_attack), (individuals creating multiple wallets to increase their voting power)?
+- Which fraction of the votes will go to the equity representatives, and how is that list determined/updated?
+
+(All of those parameters, of course, can be adjusted over time. We will probably start with a very simple setup; and improve upon that via voting on proposals.)
 
 ### Tokenomics
+
 There is a [working doc on the tokenomics](https://docs.google.com/document/d/19e-UrTX5ME5ZUVpyc7ZunrTckJgei5UQsCeCHfB0nnk/edit#) and a [discourse thread](https://discourse.hencommunity.quest/t/the-hic-et-nunc-dao-implementation-discussion/286/21), the model will need to be adjusted along the [legal discusion](https://discourse.hencommunity.quest/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1) the current prototype follows the FA2 standard and includes many on-chain views + an integrated token balance history via checkpoints
 
 Currently there seems to be a consensus towards quadratic voting and some kind of option to swap hDAO for the new Tea DAO Token.
