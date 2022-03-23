@@ -21,6 +21,8 @@ Here you can see an artist bio with wallet address, twitter and tzprofile links.
 
 5)	Do a reverse image search on the artwork – in many browsers you can right-click and ‘search by image’: this will often show up images that have been stolen and reused.
 
-6)	Is the wallet they use recently set up? On teia and other platforms you can click the wallet address and be sent to a blockchain explorer which will show you details about the wallet activities. If the wallet start date is within a few days, be suspicious; within a few hours, be very suspicious.
+6)	Is the rest of the artist's work stylistically similar? Most artists produce work that has a recognisable style, or a collection that varies gradually, or by series. A profile that has single works with wildly different styles raises suspicions.
 
-7)	Is the work in the public domain? Related to 5) some people resell works that are freely available. While this is not always copyminting (because permission may have been given, or the license gives permission), the people reselling free work for profit often don't check the license thoroughly and the account is later banned. 
+7)	Is the wallet they use recently set up? On teia and other platforms you can click the wallet address and be sent to a blockchain explorer which will show you details about the wallet activities. If the wallet start date is within a few days, be suspicious; within a few hours, be very suspicious.
+
+8)	Is the work in the public domain? Related to 5) some people resell works that are freely available. While this is not always copyminting (because permission may have been given, or the license gives permission), the people reselling free work for profit often don't check the license thoroughly and the account is later banned. 
