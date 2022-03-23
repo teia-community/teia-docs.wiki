@@ -7,11 +7,11 @@ Here are some things that should make you take more care, and do some checks bef
 Anonymous artist? Well-known artist with very low price? Artist never seen on the platform previously?  Wallet set up in the last hours or days?
 
 **Checks you should make:**
-1)	Do you know the artist? (Is the name of the profile accurate? Some scammers try to impersonate popular artists by using very similar names, changed letters in the name or punctuation eg   artist != artist     artist. != artist       artiste != artist
+1)	Do you know the artist? (Is the name of the profile accurate? Some scammers try to impersonate popular artists by using very similar names, changed letters in the name or punctuation eg   artist != arrtist     artist. != artist       artiste != artist
 
 2)	Is the artist identified in the description of the artwork? Do they include links to twitter, instagram, website?  Follow those links and it may become clear that they are a legitimate artist producing work that is in similar form to what you are looking at collecting. 
 
-3)	Is the artist identified in their profile? Do they have a bio? Again, you are looking to identify the artist and link them with similar work or other indicators that they have made the work you wish to collect
+3)	Is the artist identified in their profile? Do they have a bio? Again, you are looking to identify the artist and link them with similar work or other indicators that they have made the work you wish to collect.
 
 4)	Is the artist already releasing work on this platform? Does their social media make it obvious that they mint on the platform (references to the platform and/or links to other work on the platform).
 
@@ -19,4 +19,4 @@ Anonymous artist? Well-known artist with very low price? Artist never seen on th
 
 6)	Is the wallet they use recently set up? On teia and other platforms you can click the wallet address and be sent to a blockchain explorer which will show you details about the wallet activities. If the wallet start date is within a few days, be suspicious; within a few hours, be very suspicious.
 
-7)	Is the work in the public domain? Related to 5) some people resell works that are freely available. While this is not always copyminting (because permission may have been given, or the license gives permission), the people reselling free work for profit are not likely to check the license thoroughly. 
+7)	Is the work in the public domain? Related to 5) some people resell works that are freely available. While this is not always copyminting (because permission may have been given, or the license gives permission), the people reselling free work for profit often don't check the license thoroughly and the account is later banned. 
