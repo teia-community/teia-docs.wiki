@@ -18,6 +18,7 @@ Yes, currently (March 2022) the file size limit is 100MB. Some have noted proble
 The official way to submit features to the developers is on the [github issues](https://github.com/teia-community/teia-ui/issues). There is also the #feature-requests channel in the [Teia Discord](https://discord.gg/94mdtxcY).
 
 ## Why does my swap not appear on objkt.com/hic.af/other marketplaces?
+
 Since we switched to the Teia marketplace contract for new swaps on teia, in order for those swaps to appear on other platforms, those platforms need to index the Teia swaps. We are currently working towards getting as many marketplaces as possible to support teia swaps. Objkt.com told us they will support Teia swaps soon.
 See also: [visibility of Teias swaps](https://github.com/teia-community/teia-docs/wiki/Visibility-of-Teia-swaps)
 
@@ -27,7 +28,7 @@ Opensea - no. Rarible - yes. Opensea announced in February 2021 that they will b
 ## Can I sell my objktcom collection on teia (objktcom)? 
 If you minted a collection on objkt.com it will only be visible and tradeable on objkt.com
 
-## What's the difference between hen and teia? 
+## What's the difference between hicetnunc and teia? 
 Hicetnunc (hen) is the first tezos nft platform and commenced officially on the first of March 2021. On the 11th of November, due to a number of reasons it was discontinued. A number of mirrors quickly appeared, using the open source code for hen. A team that has come to be called the teia community were given use of the mirror that used the domain hicetnunc.art. After much discussion it was agreed that the original name should not be used or referenced, and that a new name and an open source fork of the hen code would be pursued. A two month long naming process with several voting stages eventuated with the name Teia, and the domain teia.art went live on the second of February 2022. The original hen - hicetnunc.xyz - came back online on the 25th January 2022. The domain hicetnunc.art now points to the original hen site. [hen history](https://github.com/i3games/hen-timeline/blob/main/timeline.md)
 
 ## Why is my OBJKT not showing up on the latest feed?
@@ -53,7 +54,7 @@ The fastest way to report a copyminter is to note the details, including the wal
 On the Teia Discord please only use the channel #shill for self-promotion. If you shill in other channels a big black cloud will descend on you (and your post will be deleted, possibly with unsmiling emojis).
 
 ## Where can I see overall statistics for the site?
-https://hicdex.com/charts
+https://nftbiker.xyz/stats/marketplace
 
 ## I want to create my own gallery. How do I do it?
 This is currently being developed. We are not taking any pull requests at the moment to have a gallery featured but you will be able to make your own in the future. Meanwhile have a look at the various tools [Tools/Gallery Tools](https://github.com/teia-community/teia-docs/wiki/Tools-made-by-the-community#gallery-tools), some might need coding knowledge.
