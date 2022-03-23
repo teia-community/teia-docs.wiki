@@ -23,10 +23,11 @@
 **How-Tos**
 * [Edit your profile](https://github.com/teia-community/teia-docs/wiki/Edit-your-profile)
 * [Interactive OBJKTs](https://github.com/teia-community/teia-docs/wiki/Interactive-OBJKTs)
-* [Set up a Teia Clone/Mirror](https://github.com/teia-community/teia-docs/wiki/How-to-set-up-a-Teia-Mirror)
-* [Contribute to the Code](https://github.com/teia-community/teia-docs/wiki/Contribute-to-the-Teia-Code)
 * [Collab Contract Guide](https://github.com/teia-community/teia-docs/wiki/Collab-contract-Guide)
 
+**Dev How-Tos**
+* [Set up a Teia Clone/Mirror](https://github.com/teia-community/teia-docs/wiki/How-to-set-up-a-Teia-Mirror)
+* [Contribute to the Code](https://github.com/teia-community/teia-docs/wiki/Contribute-to-the-Teia-Code)
 ---
 **FAQs**
 * [General FAQs](https://github.com/teia-community/teia-docs/wiki/General-FAQs)
