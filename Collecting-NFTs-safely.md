@@ -13,7 +13,7 @@ eg   artist != arrtist       artist. != artist         artiste != artist
 2)	Is the artist identified in the description of the artwork? Do they include links to twitter, instagram, website?  Follow those links and it may become clear that they are a legitimate artist producing work that is in similar form to what you are looking at collecting. 
 
 3)	Is the artist identified in their profile? Do they have a bio? Do they have social media links and/or tzprofile (squarish icon)? Again, you are looking to identify the artist and link them with similar work or other indicators that they have made the work you wish to collect.
-Here you can see an artist bio with twitter and tzprofile links.
+Here you can see an artist bio with wallet address, twitter and tzprofile links.
 ![artist profile example blurred](https://user-images.githubusercontent.com/6487972/159603876-1d342946-510f-4480-85f4-2de62715bcef.jpg)
 
 
