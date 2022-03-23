@@ -1,6 +1,8 @@
 ## I received some tez, so I suppose I sold work. But where do I see which OBJKT I sold?
 
-First of all, congratulations. You can use the following to track your recent sales: https://hicdex.com/sold
+First of all, congratulations. You can use [NFTBikers Wallet activity tool](https://nftbiker.xyz/activity?) to check your sales, just add your wallet address or sync your wallet and click on "sales"
+![nftbikersales](https://user-images.githubusercontent.com/97635650/159657092-b739814f-5a30-47e3-8fae-8350b0254ccc.JPG)
+
 
 ## How do I get a notification when something sells?
 You can use the telegram notification bot or Cryptonoises bot that we have listed in the [Tools/Selling Tools](https://github.com/teia-community/teia-docs/wiki/Tools-made-by-the-community#selling-tools) section
