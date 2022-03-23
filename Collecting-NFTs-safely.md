@@ -1,6 +1,8 @@
 On all uncurated platforms there is the problem of scammers who sell art that is not their own – often labelled copymints.
 If you collect this art, eventually it will become ‘banned’, ‘restricted’ or otherwise labelled as fake, and will have no value, either monetarily or art-wise.
+
 Teia and other platforms have methods in place which attempt to remove these copymints, but some slip through and it can take time to find them, so it is also the collectors’ responsibility to do checks.
+
 Here are some things that should make you take more care, and do some checks before collecting:
 Anonymous artist? Well-known artist with very low price? Artist never seen on the platform previously?  Wallet set up in the last hours or days?
 
