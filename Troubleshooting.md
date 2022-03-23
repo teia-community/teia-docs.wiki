@@ -44,11 +44,11 @@ A transaction on a blockchain is irreversible. Once minted, you cannot edit the 
 
 ## I am having trouble accessing Teia from the Russian Federation
 
-TezTools, who is running Teias main indexer and is located in the USA, had to put a geoblocking on his indexer for the Russian Federation due to sanctions against the Russian Federation put in place by the US government. 
+Teia.art relies on the indexers by Teztools that are currently not available in the Russian federation. The User Interface is not affected by this.
 
-If you face any geoblocking issues, you can try using the alternative Teia mirror https://teia.rocks/ which has been set up independently and uses the "hicdex" indexer, that is not run by Teztools and currently isn't geoblocking.
+There is an alternative Teia mirror https://teia.rocks/ which has been set up independently and uses the "hicdex" indexer that is currently available everywhere.
 
-Another Option against geoblocking issues is using a VPN setup. You can just access teia.art via VPN or, for advanced users, to route to Teia/H=N as a VPN exception add the teztools indexers `hdapi.teztools.io` and `hdnet.teztools.net` (the UI itself is not geoblocked at the moment) 
+Another Option against geoblocking issues is using a VPN setup. You can just access teia.art via VPN or, for advanced users, to route to Teia/H=N as a VPN exception add the teztools indexers `hdapi.teztools.io` and `hdnet.teztools.net`
 
 Our blog [blog.teia.art](https://blog.teia.art/) seems to be affected by geoblocking by the server provider. There is an alternative domain [hencommunity.quest/blog](https://hencommunity.quest/blog) that seems to be more accessible
 
