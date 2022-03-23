@@ -37,6 +37,9 @@ You may acquire hDAO through tips or by purchasing it via swap markets like [Qui
 This was implemented to combat copyminters and shouldn't affect regular users.
 
 ## How to avoid copyminters
+
+see also: [Collecting NFTs safely](https://github.com/teia-community/teia-docs/wiki/Collecting-NFTs-Safely)
+
 We take fraud and theft of artwork very seriously. A team works to remove inauthentic work and artists from the platform.
 Ideally, verify every account you collect from. First, have they added artist information in the objkt description (check that it looks genuine)? Next, click on the artist name and check the profile of the account. Have they named the profile or is it just a tez wallet? Have they added profile verification in the form of twitter, web, discord, tzprofile etc? If they have none of these, you can check the wallet by clicking on it on their profile page directly by clicking on it on their profile page. It takes you to the tzkt block explorer. Check how old the account is. Warning signs - an account that is very new (< 2 days) esp if it has many objkts; no profile information; no verification information; brand new twitter account.
 
