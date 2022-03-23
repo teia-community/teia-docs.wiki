@@ -5,7 +5,7 @@
 
 The following new properties were added to the swap model of the indexer to ensure the support of the new teia marketplace contract and possibly further marketplace contracts (aka swap contracts) in the future
 
-### fa2: 
+### FA2
 The address of the FA2 contract the swap is referring to. At the moment, this is always set to the hic et nunc FA2 contract `KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton`. 
 
 In the future, we might support other FA2 contracts as well.
@@ -16,7 +16,7 @@ The address of the marketplace contract.
 
 Frontends should check this property when they want to differentiate how to handle a certain swap. The new teia marketplace contract has the address: `KT1PHubm9HtyQEJ4BBpMTVomq6mhbfNZ9z5w`
 
-### opid
+### OPID
 
 The unique id of the transaction operation, received from the TzKT indexer, which was responsible for the swap creation. 
 
