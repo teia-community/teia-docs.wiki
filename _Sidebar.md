@@ -28,7 +28,7 @@
 **Dev How-Tos**
 * [Set up a Teia Clone/Mirror](https://github.com/teia-community/teia-docs/wiki/How-to-set-up-a-Teia-Mirror)
 * [Contribute to the Code](https://github.com/teia-community/teia-docs/wiki/Contribute-to-the-Teia-Code)
-* [Tiea Indexer changes (for tool builders)](https://github.com/teia-community/teia-docs/wiki/Inedxer-changes-for-Teia)
+* [Teia Indexer changes (for tool builders)](https://github.com/teia-community/teia-docs/wiki/Inedxer-changes-for-Teia)
 ---
 **FAQs**
 * [General FAQs](https://github.com/teia-community/teia-docs/wiki/General-FAQs)
