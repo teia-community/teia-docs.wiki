@@ -44,13 +44,13 @@ A transaction on a blockchain is irreversible. Once minted, you cannot edit the 
 
 ## I am having trouble accessing Teia from the Russian Federation
 
-Unfortunately Manitcor, who runs our main indexer, had to put a geoblock on his indexer for the Russian Federation due to sanctions against the Russian Federation put in place by the US government. 
+TezTools, who is running Teias main indexer and is located in the USA, had to put a geoblocking on his indexer for the Russian Federation due to sanctions against the Russian Federation put in place by the US government. 
 
-If you are in Russia and want to access Teia, you can use the alternative Teia mirror https://teia.rocks/ which runs on the "hicdex" indexer, that doesn't geoblock Russian users.
+If you face any geoblocking issues, you can try using the alternative Teia mirror https://teia.rocks/ which has been set up independently and uses the "hicdex" indexer, that is not run by Teztools and currently isn't geoblocking.
 
-Another Option is using a VPN setup. You can just access teia.art via VPN or, for advanced users, to route to Teia/H=N as a VPN exception add: `hdapi.teztools.io` (this is the geoblocked indexer, the UI itself is not geoblocked at the moment) and also `hdnet.teztools.net` (other indexer run by manitcor)
+Another Option against geoblocking issues is using a VPN setup. You can just access teia.art via VPN or, for advanced users, to route to Teia/H=N as a VPN exception add the teztools indexers `hdapi.teztools.io` and `hdnet.teztools.net` (the UI itself is not geoblocked at the moment) 
 
-Our blog [blog.teia.art](https://blog.teia.art/) seems to be blocked too by the server provider. you can access the blog through the alternative domain [hencommunity.quest/blog](https://hencommunity.quest/blog)
+Our blog [blog.teia.art](https://blog.teia.art/) seems to be affected by geoblocking by the server provider. There is an alternative domain [hencommunity.quest/blog](https://hencommunity.quest/blog) that seems to be more accessible
 
 ## Nothing is working and I've tried all the troubleshooting possible. What should I do?
 We recommend asking for help in the [Teia Discord](https://discord.gg/AQ56zrn55w).
