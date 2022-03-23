@@ -17,6 +17,7 @@
 * [How to cancel ❌](https://github.com/teia-community/teia-docs/wiki/How-to-cancel-❌)
 * [How to burn 🔥](https://github.com/teia-community/teia-docs/wiki/How-to-burn-🔥)
 * [How to resell 🏪](https://github.com/teia-community/teia-docs/wiki/How-to-resell-🏪)
+* [Collecting NFTs safely](https://github.com/teia-community/teia-docs/wiki/Collecting-NFTs-Safely)
 
 ---
 **How-Tos**
