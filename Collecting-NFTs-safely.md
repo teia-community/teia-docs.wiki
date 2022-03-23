@@ -7,7 +7,8 @@ Here are some things that should make you take more care, and do some checks bef
 Anonymous artist? Well-known artist with very low price? Artist never seen on the platform previously?  Wallet set up in the last hours or days?
 
 **Checks you should make:**
-1)	Do you know the artist? (Is the name of the profile accurate? Some scammers try to impersonate popular artists by using very similar names, changed letters in the name or punctuation eg   artist != arrtist     artist. != artist       artiste != artist
+1)	Do you know the artist? (Is the name of the profile accurate? Some scammers try to impersonate popular artists by using very similar names, changed letters in the name or punctuation. 
+eg   artist != arrtist       artist. != artist         artiste != artist
 
 2)	Is the artist identified in the description of the artwork? Do they include links to twitter, instagram, website?  Follow those links and it may become clear that they are a legitimate artist producing work that is in similar form to what you are looking at collecting. 
 
