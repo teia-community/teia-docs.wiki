@@ -25,7 +25,7 @@
 * [hen dev resources list](https://github.com/i3games/hen-dev-resources/blob/main/list.md) by crdng
 
 ***
-## Hicetnunc
+## Hicetnunc history
 
 * [HEN Timeline](https://github.com/i3games/hen-timeline/blob/main/timeline.md) by crdng
 * [Hic Et Nunc — the story, facts, suppositions and ideas (June 2021)](https://matheussiq8.medium.com/hic-et-nunc-the-story-facts-suppositions-and-ideas-june-2021-19927f9106ad) by Matheus Siqueira
