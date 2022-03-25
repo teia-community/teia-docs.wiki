@@ -33,7 +33,7 @@ The Teia community is currently in touch with other marketplaces that list OBJKT
 - hic.af
 - others
 
-### if you swap on *hicetnunc.xyz* or *teia.surf* (hicetnunc v2 marketplace contract)
+### if you swap on *hicetnunc.xyz* or *teia.rocks* (hicetnunc v2 marketplace contract)
 
 #### your listings will appear on:
 - teia.art
