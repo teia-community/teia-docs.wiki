@@ -5,6 +5,8 @@
 * [A Closer Look into Teia](https://news.tezoscommons.org/a-closer-look-into-teia-b85c031a85d6) by William McKenzie
 * [Introducing Teia](https://xtz.news/nft-news/introducing-teia/) by Lee Evans
 * [Press Relase for the Teia Launch](https://blog.teia.art/blog/teia-launch-press-release)
+* [Cross-platform NFT trading and fees](https://blog.teia.art/blog/cross-latform-trading-and-fees)
+
 ***
 ## Articles about NFT art
 
