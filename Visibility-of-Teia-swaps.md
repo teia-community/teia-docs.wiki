@@ -25,7 +25,7 @@ The Teia community is currently in touch with other marketplaces that list OBJKT
 - teia.art
 - nftbiker.xyz/ (live feed and other tools)
 
-#### probably coming soon: 
+#### coming soon: 
 - objkt.com
 
 #### tbd
@@ -45,6 +45,7 @@ The Teia community is currently in touch with other marketplaces that list OBJKT
 
 #### your listings will appear on
 - objkt.com
+- nftbiker.xyz/ (live feed and other tools)
 
-#### tbd:
-- teia.art ([currently up for a vote](https://vote.hencommunity.quest/vote/QmPDYWmGdxae8gUxqiPa4rkuQCc8P6sggLvUi5HQrrCzug))
+#### Coming soon
+- teia.art
