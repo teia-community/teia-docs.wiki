@@ -27,12 +27,14 @@ Note that there may be legitimate exceptions, for instance when an artist is usi
 **Background**
 Although a work in the Public Domain is open to any use, including commercial use (unless that has been limited by the supplier of the work), the CoC currently suggests to discourage minting on teia (and on h=n, with their CoC). This is because teia wants to encourage artistic experiment and original work. Wording in the CoC has been developed to take this into account.
 
-*PD minters not following extra conditions*
+**PD minters not following extra conditions**
+
 Public domain work is often released online by museums and art institutions, by wiki-commons and other groups interested in giving free access to various material (artistic and otherwise). But, often these organisations apply their own conditions around the use, such as giving attribution to the creator and/or owner, not implying that the user has affiliation with the organisation or using their name in conjunction with the use etc. 
 
 Many of the known minters of public domain work on h=n have either wilfully or ignorantly avoided the rules of an organisation when minting public domain work, which involves the copymint team in a lot of searching, reading and dialogue to resolve rights and ownership.
 
-*Double-minting*
+**Double-minting**
+
 Also a technical issue arises if public domain work is allowed to be minted. That revolves around double-minting, which is an identical work that is minted twice. On most if not all platforms it is disallowed (it would deceive the collector and diminish the value of the work).
 Teia and h=n automatically flag a work that is minted twice by the same user, and ban an account that mints a work that someone else has already minted.
 Allowing public domain work to be minted creates the problem that the first minter would be allowed and subsequent minters would get banned. This is not just theoretical, it has already occurred, because some public domain material is well known and popular.
