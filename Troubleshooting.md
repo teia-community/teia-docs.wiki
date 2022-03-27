@@ -45,7 +45,7 @@ A transaction on a blockchain is irreversible. Once minted, you cannot edit the 
 
 ## I am having trouble accessing Teia from the Russian Federation
 
-https://teia.rocks/ is an alternative mirror which has been set up independently by community members and uses another indexer that is currently available everywhere.
+https://teia.rocks/ is an alternative mirror which has been set up independently by community members and tries to use services that are available everywhere. For our blog there is an alternative domain at [blog.teia.rocks](https://blog.teia.rocks/)
 
 Another option against geoblocking issues is using a VPN setup. You can just access teia.art via VPN or, for advanced users, you can add the following urls to your exception list:
 - `teia.art` - teia's main domain
@@ -53,8 +53,6 @@ Another option against geoblocking issues is using a VPN setup. You can just acc
 - `blog.teia.art` - teia's blog
 - `hdapi.teztools.io` - indexer used by HEN and some alt sites
 - `hdnet.teztools.net` - indexer used by some alt sites
-
-Our blog [blog.teia.art](https://blog.teia.art/) seems to be affected by geoblocking by the server provider. There is an alternative domain [hencommunity.quest/blog](https://hencommunity.quest/blog) that seems to be more accessible
 
 ## Nothing is working and I've tried all the troubleshooting possible. What should I do?
 We recommend asking for help in the [Teia Discord](https://discord.gg/AQ56zrn55w).
