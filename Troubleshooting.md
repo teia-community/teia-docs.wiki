@@ -52,8 +52,8 @@ https://teia.rocks/ is an alternative mirror which has been set up independently
 Another Option against geoblocking issues is using a VPN setup. You can just access teia.art via VPN or, for advanced users, you can add the following urls to your exception list:
 - `hdapi.teztools.io`
 - `hdnet.teztools.net`
-- `https://api.teia.art/`
-- `https://teia.art/`
+- `api.teia.art/`
+- `teia.art/`
 
 Our blog [blog.teia.art](https://blog.teia.art/) seems to be affected by geoblocking by the server provider. There is an alternative domain [hencommunity.quest/blog](https://hencommunity.quest/blog) that seems to be more accessible
 
