@@ -49,7 +49,11 @@ Teia.art relies on the indexers by Teztools that are currently not available in 
 
 https://teia.rocks/ is an alternative mirror which has been set up independently by community members and uses another indexer that is currently available everywhere.
 
-Another Option against geoblocking issues is using a VPN setup. You can just access teia.art via VPN or, for advanced users, to route to Teia/H=N as a VPN exception add the teztools indexers `hdapi.teztools.io` and `hdnet.teztools.net`
+Another Option against geoblocking issues is using a VPN setup. You can just access teia.art via VPN or, for advanced users, you can add the following urls to your exception list:
+- `hdapi.teztools.io`
+- `hdnet.teztools.net`
+- `https://api.teia.art/`
+- `https://teia.art/`
 
 Our blog [blog.teia.art](https://blog.teia.art/) seems to be affected by geoblocking by the server provider. There is an alternative domain [hencommunity.quest/blog](https://hencommunity.quest/blog) that seems to be more accessible
 
