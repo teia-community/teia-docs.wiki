@@ -25,6 +25,7 @@ Note that there may be legitimate exceptions, for instance when an artist is usi
 *“artists who deliberately repurpose copyrighted works should be prepared to explain their rationales”*
 
 **Background**
+
 Although a work in the Public Domain is open to any use, including commercial use (unless that has been limited by the supplier of the work), the CoC currently suggests to discourage minting on teia (and on h=n, with their CoC). This is because teia wants to encourage artistic experiment and original work. Wording in the CoC has been developed to take this into account.
 
 **PD minters not following extra conditions**
