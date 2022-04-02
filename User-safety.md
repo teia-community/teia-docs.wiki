@@ -1,4 +1,4 @@
-This page collects resources and guidelines for avoding scammers and 
+This page collects resources and guidelines for avoding scammers and common scam tactics. Currently an unbelievable amount of scams pop up everyday in the cryptosphere. Stay safe! 
 
 # User Safety Guide
 
@@ -7,6 +7,7 @@ This page collects resources and guidelines for avoding scammers and
 - If someone contacts you about possible art comissions or copyright accusations, be very cautious.
 - Don't open attachments if you are not sure if they are trustworthy, ask other members for assistance if you get suspicious messages.
 - If you use Windows, be sure your machine is displaying the filetype and know what file types are dangerous. Most commonly seen are .exe, .scr, .pif, MS Office docs with macros. It is generally safe to open Zip, RAR but these file compression formats may contain the other dangerous types. Be vigilant. 
+- If you are unsure, try to research a bit and ask community members for assistance.
 
 ## In Discord:
 - Turn Off DMs in servers in your server settings to avoid DM scams.
