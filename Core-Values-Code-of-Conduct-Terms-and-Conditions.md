@@ -95,13 +95,13 @@ We do not condone harassment against any member, for any reason.
 Harassment includes
 - targeting individuals in a manner that makes them feel uncomfortable, unwelcome, or afraid.
 - offensive verbal, visual or text based comments related to gender, age, sexual orientation, disability, neurotype, health related issues, income level, mental health status, trauma, physical appearance, body size, race, ethnicity, religion
-- deliberate intimidation, stalking, following, sustained disruption of conversation. Harassment of admins or moderators will not be tolerated.
+- Deliberate intimidation, stalking, following, sustained disruption of conversation. Harassment of admins or moderators will not be tolerated.
 - If you see something wrong, voice it and try to help people without a voice. Report abuse of the platform i.e. via [teias community Discord](https://discord.gg/JeW2AVfN)
 
 ### Copyright and intellectual property
 As artists and collectors of art, we want to acknowledge and protect intellectual property as it is crucial for our integrity and work but we also acknowledge that some forms of art need to use the works of others (i.e. remixes, tributes, quotes).
 - Artists should avoid uses of existing copyrighted material that do not generate new artistic meaning, being aware that a change of medium, without more, may not meet this standard.*
-- We suggest not to mint content that is in the public domain without changes or using it as a way of artistic expression. While public domain content is free to be used and if specified in the license even commercially, there are problematic implications that come with minting unchanged public domain content and selling it as a NFT, such as occurring double mints if multiple people mint the same public domain content. If unchanged public domain content is being used, it needs to be clearly marked as such. 8see Terms & Conditions)
+- We suggest not to mint content that is in the public domain without changes or using it as a way of artistic expression. While public domain content is free to be used and if specified in the license even commercially, there are problematic implications that come with minting unchanged public domain content and selling it as a NFT, such as occurring double mints if multiple people mint the same public domain content (see Terms & Conditions). If unchanged public domain content is being used, it needs to be clearly marked as such. 
 - The use of a preexisting work, whether in part or in whole, should be justified by the artistic objective, and artists who deliberately repurpose copyrighted works should be prepared to explain their rationales both for doing so and for the extent of their uses.*
 - Artists should avoid suggesting that incorporated elements are original to them, unless that suggestion is integral to the meaning of the new work.*
 - When copying another’s work, an artist should cite the source, whether in the new work or elsewhere (by means such as labeling or embedding), unless there is an articulable aesthetic basis for not doing so.*
