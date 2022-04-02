@@ -3,95 +3,74 @@
 ## Teia
 
 ### teia.art
-
-_Official Main Teia mirror_
- 
-Maintainer: Teia Community/Manitcor of Teztools
-
-Indexer: manitcors instances of hicdex
-
-Notes:
-
-currently not available in the Russian Federation
-
+_Official Main Teia mirror_ 
+- URL: https://teia.art/
+- Maintainer: Teia Community/Manitcor of Teztools
+- Indexer: Manitcors instances of hicdex
+- Currently not available in the Russian Federation
+***
 ### teia.rocks
-
 _Main alternative mirror_
-
-URL: https://teia.rocks/
-
-run by zer0h
-
-using hicdex instance run by zeroh
-
-exact copy of teia.art UI and funcionality
-
--> set up without any geoblocking
-
+- URL: https://teia.rocks/
+- Maintainer: [Zir0h](https://twitter.com/Zir0h)
+- Indexer: hicdex instance run by zeroh
+- exact copy of teia.art UI and funcionality
+- Set up without any geoblocking
+***
 ### hen.nftbiker.xyz
-
-URL: https://hen.nftbiker.xyz/
-
-Maintainer: NFTbiker
-
-Indexer: Hicdex instance run by NFTbiker
-
-### https://teia.teztools.io/
-URL: https://teia.teztools.io/
-Maintainer: Manitcor of Teztools
-
+- URL: https://hen.nftbiker.xyz/
+- Maintainer: NFTbiker
+- Indexer: Hicdex instance run by NFTbiker
+***
+### teia.teztools.io
+_Manitcors testing copy of teia_
+- URL: https://teia.teztools.io/
+- Maintainer: Manitcor of Teztools
+- Indexer: Manitcors instances of hicdex
+***
 ### teia.gltch.tech
-
 _experimental UI mirror_
+- URL: https://teia.gltch.tech
+- Maintainer: [Slinkous](https://twitter.com/slinkousart)
+- Indexer: Manitcors instances of hicdex
+- personal mirror of slinkous (UI/Frontend dev for Teia community) for testing and experimentation purposes 
 
-URL: https://teia.gltch.tech
 
-_experimental UI mirror_
-
-Maintainer: Slinkous
-
-Indexer: manitcors instance of indexer
-
--> testing ground for slinkous UI changes
 
 ## trusted hicetnunc mirrors
 
 ### hicetnunc.xyz/hicetnunc.art
-
 _Official hicetnunc site_
-
-run by crzypatchwork/Manitcor of Teztools
-
-using hicdex 
-
+- Maintainer: crzypatchwork/Manitcor of [Teztools](https://twitter.com/TezTools)
+- Indexer: Manitcors hicetnunc instance of hicdex (Teia swaps not supported)
+***
 ### hecticnun.xyz
-
 _A GLITCHY MIRROR OF HEN_
-
-URL: https://hecticnun.xyz/
-
-Maintainer: [Matthew Plummer-Fernández](https://twitter.com/m_PF)
-
-### hen.teztools.io
-
-URL: https://hen.teztools.io/
-
-Maintainer: Manitcor of Teztools
-
-Note: Exact copy of hicetnunc.xyz UZI and funcionality
-
+- URL: https://hecticnun.xyz/
+- Maintainer: [Matthew Plummer-Fernández](https://twitter.com/m_PF)
+- Indexer: ???
+***
 ### thenandnow.dev
-
-https://thenandnow.dev/
-
-Maintainer: [violet forest](https://twitter.com/violet_forest)
-
+- URL: https://thenandnow.dev/
+- Maintainer: [violet forest](https://twitter.com/violet_forest)
+- Indexer: ???
+- Violets personal mirror with some additional fuctionality like friends feed and different display of information
+***
 ### hen.hicathon.xyz
-
 _community mirror set up around hicetnuncs discontinuation_
+- URL: https://hen.hicathon.xyz/
+- Maintainer: Dead Pixel
+- Indexer: Manitcors hicetnunc instance of hicdex (Teia swaps not supported)
+***
+### hen.teztools.io
+_Manitcors testing copy of teia_
+- Maintainer: Manitcor of [Teztools](https://twitter.com/TezTools)
+- Indexer: Manitcors hicetnunc instance of hicdex (Teia swaps not supported)
+- Copy of hicetnunc.xyz UI and funcionality
 
-URL: https://hen.hicathon.xyz/
 
-Maintainer: Dead Pixel
+## Trusted hicetnunc spin-offs
+tbc
+
 
 
