@@ -4,7 +4,7 @@
 
 * [hicetnunc.tools](https://hicetnunc.tools) An unofficial list of community hicetnunc projects
 
-* [hicdex](https://hicdex.com/) a blockchain indexer and GraphQL API for hic et nunc by [@marchingsquare](https://twitter.com/marchin)gsquare)
+* [hicdex](https://hicdex.com/) a blockchain indexer and GraphQL API for hic et nunc by [@marchingsquare](https://twitter.com/marchin)gsquare) *Teia swaps not (yet) supported!*
 
 * [Discovery Tool](https://projects.stroep.nl/hicetnunc/#discover) by Mark Knol
 
@@ -18,16 +18,21 @@
 
 * [Discover OBJKTs by price tiers](https://hicetnunc.miketyka.com) by Mike Tyka
 
-* [Objkts explorer: Stats and RT feeds from hicetnunc's contract](https://objkts.xyz/) by @branksypop
+* [Objkts explorer: Stats and RT feeds from hicetnunc's contract](https://objkts.xyz/) by @branksypop *Teia swaps not (yet) supported!*
 
 * [Top 100 Artists by Income](https://hashquine.github.io/hicetnunc/artists-by-income-3/index.html) by @HashQuine
 
 * [HEN User Discovery Tool](https://karengin.com/hen/#tz1ZuRLk8zSwHB9T9FzDQqsiryXprLrH5xF2) by [Art Alternator](https://twitter.com/aalternator) 
 
+
+
+
 ## Follow / Favorites
 * [Monitored wallets](https://nftbiker.xyz/follow)
-* [Newest mints](https://hennycomb.glitch.me/) from every H=N artist that you've collected.
-* [hic.af](https://hic.af/) supports following artists
+* [hennycomp](https://hennycomb.glitch.me/) from every H=N artist that you've collected.
+* [mmmints by cass](https://mmm.mmmints.xyz/) - view the newest mints from tezos artists that you've collected (marketplace agnostic)
+* [hic.af](https://hic.af/) supports following artists *Teia swaps not (yet) supported!*
+
 
 ## Giveaway Tools
 * [hic et dono](https://dono.xtz.tools/)
@@ -50,7 +55,7 @@ The following services provide shortlinks to hicetnunc creation pages:
 
 * [hic.link](https://hic.link) by [1x1](https://twitter.com/1x1_NFT) PAID
 
-* [hen.link](https://hen.link/) by [playnft](https://twitter.com/playnft) FREE
+* [teia.link](https://teia.link/) by [playnft](https://twitter.com/playnft) FREE
 
 * [hetn.xyz](https://hetn.xyz) by [hetn.xyz](https://hetn.xyz) PAID
 
@@ -59,17 +64,17 @@ The following services provide shortlinks to hicetnunc creation pages:
 
 * [Telegram Notifier Bot](https://tzsnt.fr/): Get a telegram message every time someone buys something.
 
-* [Audit tool](https://hicetnunc.miketyka.com/audit) Audit your creations and collection, see transaction histories.
+* [Audit tool](https://hicetnunc.miketyka.com/audit) Audit your creations and collection, see transaction histories. *Teia swaps not (yet) supported!*
 
 * [OBJKT transaction history](https://teia.art/objkt/46415) by Javier Garciá Carpio
 
-* [HICTORY](https://hictory.glitch.me/#tz2HwP1JKEjEy4H8RxPMkoHWuSzUWZsRSC3R) by [Leith Ben Abdessalem](https://twitter.com/LeithBA): An easy to read transaction history.
+* [HICTORY](https://hictory.glitch.me/#tz2HwP1JKEjEy4H8RxPMkoHWuSzUWZsRSC3R) by [Leith Ben Abdessalem](https://twitter.com/LeithBA): An easy to read transaction history. *Teia swaps not (yet) supported!*
 
 * [Token history](https://nftbiker.xyz/history) Retrieve transactions history for a Tezos NFT by NFTBiker
 
-* [Secondary market sales](https://hicdex.com/my-secondary-market-sales)
+* [Secondary market sales](https://hicdex.com/my-secondary-market-sales) *Teia swaps not (yet) supported!*
 
-* [Collection Appraisal](https://glry.xyz/value) 
+* [Collection Appraisal](https://glry.xyz/value) *Teia swaps not (yet) supported!*
 
 ## Gallery Tools
 
