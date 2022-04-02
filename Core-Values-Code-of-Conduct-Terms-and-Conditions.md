@@ -96,7 +96,7 @@ Harassment includes
 - targeting individuals in a manner that makes them feel uncomfortable, unwelcome, or afraid.
 - offensive verbal, visual or text based comments related to gender, age, sexual orientation, disability, neurotype, health related issues, income level, mental health status, trauma, physical appearance, body size, race, ethnicity, religion
 - deliberate intimidation, stalking, following, sustained disruption of conversation. Harassment of admins or moderators will not be tolerated.
-- If you see something wrong, voice it and try to help people without a voice. Report abuse of the platform. [link to report page/channel]
+- If you see something wrong, voice it and try to help people without a voice. Report abuse of the platform i.e. via [teias community Discord](https://discord.gg/JeW2AVfN)
 
 ### Copyright and intellectual property
 As artists and collectors of art, we want to acknowledge and protect intellectual property as it is crucial for our integrity and work but we also acknowledge that some forms of art need to use the works of others (i.e. remixes, tributes, quotes).
