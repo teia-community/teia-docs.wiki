@@ -70,7 +70,10 @@ _Manitcors testing copy of teia_
 
 
 ## Trusted hicetnunc spin-offs
-tbc
+
+- https://www.henext.xyz/
+- https://hic.af/
+- tbc
 
 
 
