@@ -7,6 +7,7 @@
 * [Restricted accounts (report abuse/request unban)](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#3-terms-and-conditions---account-restrictions)
 * [NFT Creators' Code of Ethics](https://github.com/teia-community/teia-docs/wiki/NFT-Creators-Code-of-Ethics)
 * [Resources (Articles/Essays/Blog Posts)](https://github.com/teia-community/teia-docs/wiki/Resources-(Articles-Essays-Blogposts))
+* [List of trusted Teia/Hicetnunc mirrors](https://github.com/teia-community/teia-docs/wiki/Mirror-List)
 
 ---
 **Getting Started**
