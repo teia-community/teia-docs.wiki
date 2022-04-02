@@ -1,0 +1,92 @@
+This page collects resources and guidelines for avoding scammers and 
+
+# User Safety Guide
+
+## General:
+- Teia will very rarely reach out to users via mail, currently there is only the following official, trusted e-mail addresses used by the Teia community for official Mails: `hicetnunccommunity@protonmail.com`, `teia.community@protonmail.com` and `teia.community.art@gmail.com`
+- If someone contacts you about possible art comissions or copyright accusations, be very cautious.
+- Don't open attachments if you are not sure if they are trustworthy, ask other members for assistance if you get suspicious messages.
+- If you use Windows, be sure your machine is displaying the filetype and know what file types are dangerous. Most commonly seen are .exe, .scr, .pif, MS Office docs with macros. It is generally safe to open Zip, RAR but these file compression formats may contain the other dangerous types. Be vigilant. 
+
+## In Discord:
+- Turn Off DMs in servers in your server settings to avoid DM scams.
+- Do not click on suspicious links, especially in DMs and in Email. 
+- Do not download or open suspicious files.
+- If you are being harassed, please inform the Mods.
+- Keep up to date with the #⛔scam-discussions and ⚠bot-report-scammers channels.
+
+## Your Wallet:
+- Never share your seedphrase with anyone. Hide it and keep it safe.
+- Never share your screen or QR Code for your wallet with anyone.
+- Check and double check the wallet website links you are accessing.
+- Check and double check any transactions that come through your wallet before you sign them. Make sure it is what you are expecting.
+
+## Social Media:
+- Be cautious of unsolicited DMs, and do not click on suspicious links.
+- Report suspicious activity immediately.
+- If you are being harassed by someone in this Discord on another platform, please inform the Mods.
+- If you ask for help on twitter with a crypto problem or with your wallet, you will get 'helpful' suggestions to join a 'support' discord for the app, or a link to an instagram account. These will mostly be fraudulent and scam accounts. 
+- If you come across a suspected copyminter, please collect evidence and report in Discord. 
+
+
+# Common scam tactics
+
+For all of these, you are safest to ignore them (and report their tweet etc) and warn others on the #⛔scam-discussions in our discord. If files are sent, delete them. If links are given, DO NOT click. If they send an email, delete, don’t respond.
+
+***
+>“I want you to make art for my daughter/aunt/wife”   
+
+example:
+
+![scam01](https://user-images.githubusercontent.com/97635650/161391549-c0074945-0a55-43a2-92fc-223604554c46.JPG)
+
+
+They will send you a link or file to view their sketches. 
+
+This is an attempt to get your seed phrase or other access to your wallet
+***
+>$APE coin drop
+
+some def. fake, possibly all. Check very carefully before entering into any coin drop.
+***
+>“Copyright infringement notice”
+
+many variations; some say ‘chief copyright officer from’ fx(hash) or objktdotcom or hicetnunc.   
+They will send you a link or file to show proof of your violation. 
+This is an attempt to get malware onto your computer, to get your pass phrase or other access to your wallet.  
+You probably know already if you really violated someone’s copyright.
+
+***
+
+>“you are the winner of a BTC giveaway” 
+
+No. You’re not.  (via Discord DM or friend request)
+
+***
+>“send us BTC / ETH etc and whatever you send we will send you double” 
+
+No. They will keep what you sent. Usually via youtube videos with faked versions of Vitalik/Musk/other supposedly important influencer.
+***
+>“you asked for technical advice/support with your wallet etc. xxx will help you, see their Instagram”  
+
+They will scam you (not sure how this works)
+
+***
+>“you asked for technical advice/support with your wallet etc. please go to our special discord channel”  
+
+Perhaps, but more likely you are about to be socially engineered out of your seed phrase (NEVER give anyone your seed phrase, ever)
+
+***
+
+>“your wallet was hacked, you lost 200 boardaps or all your crypto, xxx on Instagram can help you get at least 90% back”  
+
+They will scam you (not sure how this works)
+
+***
+Often scammers will disguise file formats. 
+Per default, Windows doesn't necessarily show file extentions (like the ".pdf" in "myfirstnovel.pdf" - the file gets displayed as "myfirstnovel") - scammers use this to name their virus software smth like "myfirstnovel.pdf.pif" which windows might show as "myfirstnovel.pdf"even tho it is a executable malware program.
+
+example
+
+![scam (2)](https://user-images.githubusercontent.com/97635650/161391516-ca3b5308-de54-41f4-8c15-65cbcece71fd.JPG)
+
