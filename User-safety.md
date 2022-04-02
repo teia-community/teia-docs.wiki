@@ -16,7 +16,7 @@ This page collects resources and guidelines for avoding scammers and
 - Keep up to date with the #⛔scam-discussions and ⚠bot-report-scammers channels.
 
 ## Your Wallet:
-- Never share your seedphrase with anyone. Hide it and keep it safe.
+- Never share your seedphrase with anyone. Hide it and keep it safe. Some malware gets scammers access to your clipboard, therefore it's safer to keep the seedphrase stored offline and type it into the PC instead of copy pasting it.
 - Never share your screen or QR Code for your wallet with anyone.
 - Check and double check the wallet website links you are accessing.
 - Check and double check any transactions that come through your wallet before you sign them. Make sure it is what you are expecting.
