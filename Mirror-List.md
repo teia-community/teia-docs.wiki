@@ -5,7 +5,7 @@
 ### teia.art
 _Official Main Teia mirror_ 
 - URL: https://teia.art/
-- Maintainer: Teia Community/Manitcor of Teztools
+- Maintainer: Teia Community/Manitcor of [Teztools](https://twitter.com/TezTools)
 - Indexer: Manitcors instances of hicdex
 - Currently not available in the Russian Federation
 ***
@@ -25,7 +25,7 @@ _Main alternative mirror_
 ### teia.teztools.io
 _Manitcors testing copy of teia_
 - URL: https://teia.teztools.io/
-- Maintainer: Manitcor of Teztools
+- Maintainer: Manitcor of [Teztools](https://twitter.com/TezTools)
 - Indexer: Manitcors instances of hicdex
 ***
 ### teia.gltch.tech
