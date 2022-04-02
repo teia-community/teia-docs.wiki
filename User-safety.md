@@ -15,6 +15,7 @@ This page collects resources and guidelines for avoding scammers and common scam
 - Do not download or open suspicious files.
 - If you are being harassed, please inform the Mods.
 - Keep up to date with the #⛔scam-discussions and ⚠bot-report-scammers channels.
+- Discord Captcha Bot, Arcane Bot and Ticket Tool Bot have been compromised. If you have used these in any server, please immediately revoke access to it by going to: `User Settings > Authorized Apps` and remove these Bots. Teia server previously used Captcha Bot, but no longer does so. Please make sure to remove access in your settings. Each user should disable the permissions in their account.
 
 ## Your Wallet:
 - Never share your seedphrase with anyone. Hide it and keep it safe. Some malware gets scammers access to your clipboard, therefore it's safer to keep the seedphrase stored offline and type it into the PC instead of copy pasting it.
