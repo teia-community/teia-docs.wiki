@@ -1,5 +1,6 @@
 **Urgent**
 * [Ukraine Fundraising](Ukranian-Fundraising)
+* [common scam tactics and how to avoid them](https://github.com/teia-community/teia-docs/wiki/User-safety)
 ---
 **General**
 * [Home](https://github.com/teia-community/teia-docs/wiki)
