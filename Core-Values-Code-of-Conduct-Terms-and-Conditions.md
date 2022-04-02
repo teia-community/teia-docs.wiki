@@ -100,10 +100,12 @@ Harassment includes
 
 ### Copyright and intellectual property
 As artists and collectors of art, we want to acknowledge and protect intellectual property as it is crucial for our integrity and work but we also acknowledge that some forms of art need to use the works of others (i.e. remixes, tributes, quotes).
-- Artists should avoid uses of existing copyrighted material that do not generate new artistic meaning, being aware that a change of medium, without more, may not meet this standard.
-- The use of a preexisting work, whether in part or in whole, should be justified by the artistic objective, and artists who deliberately repurpose copyrighted works should be prepared to explain their rationales both for doing so and for the extent of their uses.
-- Artists should avoid suggesting that incorporated elements are original to them, unless that suggestion is integral to the meaning of the new work.
-- When copying another’s work, an artist should cite the source, whether in the new work or elsewhere (by means such as labeling or embedding), unless there is an articulable aesthetic basis for not doing so.
+- Artists should avoid uses of existing copyrighted material that do not generate new artistic meaning, being aware that a change of medium, without more, may not meet this standard.*
+- We suggest not to mint content that is in the public domain without changes or using it as a way of artistic expression. While public domain content is free to be used and if specified in the license even commercially, there are problematic implications that come with minting unchanged public domain content and selling it as a NFT, such as occurring double mints if multiple people mint the same public domain content. If unchanged public domain content is being used, it needs to be clearly marked as such. 8see Terms & Conditions)
+- The use of a preexisting work, whether in part or in whole, should be justified by the artistic objective, and artists who deliberately repurpose copyrighted works should be prepared to explain their rationales both for doing so and for the extent of their uses.*
+- Artists should avoid suggesting that incorporated elements are original to them, unless that suggestion is integral to the meaning of the new work.*
+- When copying another’s work, an artist should cite the source, whether in the new work or elsewhere (by means such as labeling or embedding), unless there is an articulable aesthetic basis for not doing so.*
+
 
 *These bulletpoints on intellectual property are taken from page 11 of [https://digitalcommons.unl.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1000&context=scholcom](https://digitalcommons.unl.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1000&context=scholcom) and reflect our idea of how to handle the topic.*
 
@@ -138,6 +140,7 @@ The copymint team operates on the following Terms and work voluntarily to keep T
 - Wash trading: market manipulation through buying own OBJKTs directly or indirectly.
 - Minting material that glorifies human rights violations or is soley pornographic without any artistic expression. This applies especially but is not limited to cases of copied or filtered pornographic content stolen from third parties.
 - Violates the CoC in other ways: mainly if it is overtly abusive to another group, invokes violence, or intimidates or harasses.
+- Accounts that mint public domain content without changes or adding new artistic meaning might get restricted or those tokens might get restricted from getting sold, especially if they are not clearly indicating so with the original author and license in the description. This is due to the complexity to verify if such NFTs are complying with the license of the original content and the copymint team having only limited resources to do that. This rule might get lifted in the future with the implementation of new systems of verification or moderation. If your artistic practice involves using public domain work without change, it might help to notify the copymint team prior to minting and discussing the individual case.
 
 ### Procedure if your account has been restricted
 
