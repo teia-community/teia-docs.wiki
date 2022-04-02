@@ -56,10 +56,10 @@ The dev teams of both teia.art and objkt.com are working on implementing each ot
 
 #### coming soon: 
 - objkt.com
+- hic.af
 
 #### tbd
 - versum
-- hic.af
 - others
 
 ### if you swap on *hicetnunc.xyz* (hicetnunc v2 marketplace contract)
