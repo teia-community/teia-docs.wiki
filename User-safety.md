@@ -36,14 +36,15 @@ For all of these, you are safest to ignore them (and report their tweet etc) and
 ***
 >“I want you to make art for my daughter/aunt/wife”   
 
+They will send you a link or file to view their sketches. 
+
+This is an attempt to get your seed phrase or other access to your wallet
+
 example:
 
 ![scam01](https://user-images.githubusercontent.com/97635650/161391549-c0074945-0a55-43a2-92fc-223604554c46.JPG)
 
-
-They will send you a link or file to view their sketches. 
-
-This is an attempt to get your seed phrase or other access to your wallet
+more examples: https://twitter.com/AgiHtg/status/1509945127887773698?s=20&t=hbTO9q6_1U4cearoE4fECQ
 ***
 >$APE coin drop
 
