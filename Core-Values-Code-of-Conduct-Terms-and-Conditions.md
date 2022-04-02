@@ -107,7 +107,8 @@ As artists and collectors of art, we want to acknowledge and protect intellectua
 - When copying another’s work, an artist should cite the source, whether in the new work or elsewhere (by means such as labeling or embedding), unless there is an articulable aesthetic basis for not doing so.*
 
 
-**taken from page 11 of [https://digitalcommons.unl.edu/](https://digitalcommons.unl.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1000&context=scholcom) *
+**taken from page 11 of [Code of Best Practices in Fair Use for the Visual
+Arts by Digitalcommons@University of Nebraska - Lincoln](https://digitalcommons.unl.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1000&context=scholcom)*
 
 ### Fairplay on the marketplace
 - In order to make collecting a good experience for everyone, collectors should voluntarily refrain from using automated tools for collecting, from hindering other participants from collecting and from interfering with the smart contract in any way.
