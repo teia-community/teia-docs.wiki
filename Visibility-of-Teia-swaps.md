@@ -60,6 +60,7 @@ The dev teams of both teia.art and objkt.com are working on implementing each ot
 
 #### tbd
 - versum
+- henext.xyz
 - others
 
 ### if you swap on *hicetnunc.xyz* (hicetnunc v2 marketplace contract)
