@@ -20,7 +20,7 @@ This page collects resources and guidelines for avoding scammers and
 - Never share your screen or QR Code for your wallet with anyone.
 - Check and double check the wallet website links you are accessing.
 - Check and double check any transactions that come through your wallet before you sign them. Make sure it is what you are expecting.
-- Only sync your wallet to sites that you trust. best practice: Double check the URLS of your favorite tool and marketplaces and save them in your bookmarks to avoid imposter websites. you can find a list of trusted [comunity tools](https://github.com/teia-community/teia-docs/wiki/Tools-made-by-the-community) and [trustes Teia/Hicetnunc mirrors](https://github.com/teia-community/teia-docs/wiki/Mirror-List) on our wiki.
+- Only sync your wallet to sites that you trust. Best practice: Double check the URLS of your favorite tool and marketplaces and save them in your bookmarks to avoid imposter websites. You can find a list of trusted [comunity tools](https://github.com/teia-community/teia-docs/wiki/Tools-made-by-the-community) and [trustes Teia/Hicetnunc mirrors](https://github.com/teia-community/teia-docs/wiki/Mirror-List) on our wiki.
 
 ## Social Media:
 - Be cautious of unsolicited DMs, and do not click on suspicious links.
