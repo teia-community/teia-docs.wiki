@@ -84,9 +84,11 @@ Note: Exact copy of hicetnunc.xyz UZI and funcionality
 
 https://thenandnow.dev/
 
-Maintainer: violet forest
+Maintainer: [violet forest](https://twitter.com/violet_forest)
 
-### https://hen.hicathon.xyz/
+### hen.hicathon.xyz
+
+_community mirror set up around hicetnuncs discontinuation_
 
 URL: https://hen.hicathon.xyz/
 
