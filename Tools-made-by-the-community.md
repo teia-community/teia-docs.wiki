@@ -1,35 +1,39 @@
-## Discovery Tools
-
-* [HEO Catalog](https://heo.zmnv.art/) A catalogue of all .glb/.gltf objkts minted on HEN
+## General
 
 * [hicetnunc.tools](https://hicetnunc.tools) An unofficial list of community hicetnunc projects
 
-* [hicdex](https://hicdex.com/) a blockchain indexer and GraphQL API for hic et nunc by [@marchingsquare](https://twitter.com/marchin)gsquare) *Teia swaps not (yet) supported!*
+* [Teztok](https://www.teztok.com/) An indexer that aggregates and normalizes NFT related data on the Tezos Blockchain and provides a GraphQL API for developers. Note that the indexer is still being developed and in an experimental state. Marketplace Agnostic.
 
-* [Discovery Tool](https://projects.stroep.nl/hicetnunc/#discover) by Mark Knol
+* [hicdex](https://hicdex.com/) a blockchain indexer and GraphQL API for hicetnunc by [marchingsquare](https://twitter.com/marchingsquare) **Teia swaps not supported!**
 
-* [Filter by tags](https://projects.stroep.nl/hicetnunc/#tags) by Mark Knol
 
-* [Filter by Artists](https://projects.stroep.nl/hicetnunc/#artists) by Mark Knol
+## Discovery Tools
 
-* [Search and Save Artists](https://projects.stroep.nl/hicetnunc/#artists) by Mark Knol
+* [HEO Catalog](https://heo.zmnv.art/) A catalogue of all .glb/.gltf OBJKTs minted on Hicetnunc/Teia
 
-* [here-or-there.glitch.me](https://here-or-there.glitch.me/) by Quasimondo
+* [here-or-there.glitch.me](https://here-or-there.glitch.me/) a visual map of all OBJKTs by Quasimondo
 
-* [Discover OBJKTs by price tiers](https://hicetnunc.miketyka.com) by Mike Tyka
+* [Discovery Tool](https://projects.stroep.nl/hicetnunc/v2/#discover) by Mark Knol **Teia swaps not (yet) supported!**
 
-* [Objkts explorer: Stats and RT feeds from hicetnunc's contract](https://objkts.xyz/) by @branksypop *Teia swaps not (yet) supported!*
+* [Filter by tags](https://projects.stroep.nl/hicetnunc/v2/#tags) by Mark Knol **Teia swaps not (yet) supported!**
 
-* [Top 100 Artists by Income](https://hashquine.github.io/hicetnunc/artists-by-income-3/index.html) by @HashQuine
+* [Top creators](https://projects.stroep.nl/hicetnunc/v2/#creators) by Mark Knol **Teia swaps not (yet) supported!**
 
-* [HEN User Discovery Tool](https://karengin.com/hen/#tz1ZuRLk8zSwHB9T9FzDQqsiryXprLrH5xF2) by [Art Alternator](https://twitter.com/aalternator) 
+* [Discover OBJKTs by price tiers](https://hicetnunc.miketyka.com) by Mike Tyka **Teia swaps not (yet) supported!**
 
-* [mmmints.xyz](https://mmm.mmmints.xyz/) - "view the newest mints from tezos artists that you've collected (marketplace agnostic)" by [secondcass](https://twitter.com/secondcass).  Enter a wallet or connect - it grabs from teia, objkt, 8bidou, versum and possibly more. If you collect a lot, you may get a big results page. For OBJKT Tokens only there's [hennycomp](https://hennycomb.glitch.me/)
+* [Top 100 Artists by Income](https://hashquine.github.io/hicetnunc/artists-by-income-3/index.html) by @HashQuine **data seems outdated**
+
+* [HEN User Discovery Tool](https://karengin.com/hen/#tz1ZuRLk8zSwHB9T9FzDQqsiryXprLrH5xF2) by [Art Alternator](https://twitter.com/aalternator) **data seems outdated**
+
+* [Objkts explorer: Stats and RT feeds from hicetnunc's contract](https://objkts.xyz/) by @branksypop **currently down it seems**
+
+
 
 
 ## Follow / Favourites
+* [mmmints.xyz](https://mmm.mmmints.xyz/) - "view the newest mints from tezos artists that you've collected (marketplace agnostic)" by [secondcass](https://twitter.com/secondcass).  Enter a wallet or connect - it grabs from teia, objkt, 8bidou, versum and possibly more. If you collect a lot, you may get a big results page. For OBJKT Tokens only there's [hennycomp](https://hennycomb.glitch.me/)
 * [Monitored wallets](https://nftbiker.xyz/follow)
-* [hic.af](https://hic.af/) supports following artists *Teia swaps not (yet) supported!*
+* [hic.af](https://hic.af/) supports following artists *Teia swaps not yet supported!*
 
 
 ## Giveaway Tools
@@ -62,13 +66,11 @@ The following services provide shortlinks to hicetnunc creation pages:
 
 * [Telegram Notifier Bot](https://tzsnt.fr/): Get a telegram message every time someone buys something.
 
+* [Token history](https://nftbiker.xyz/history) Retrieve transactions history for a Tezos NFT by NFTBiker
+
 * [Audit tool](https://hicetnunc.miketyka.com/audit) Audit your creations and collection, see transaction histories. *Teia swaps not (yet) supported!*
 
-* [OBJKT transaction history](https://teia.art/objkt/46415) by Javier Garciá Carpio
-
 * [HICTORY](https://hictory.glitch.me/#tz2HwP1JKEjEy4H8RxPMkoHWuSzUWZsRSC3R) by [Leith Ben Abdessalem](https://twitter.com/LeithBA): An easy to read transaction history. *Teia swaps not (yet) supported!*
-
-* [Token history](https://nftbiker.xyz/history) Retrieve transactions history for a Tezos NFT by NFTBiker
 
 * [Secondary market sales](https://hicdex.com/my-secondary-market-sales) *Teia swaps not (yet) supported!*
 
