@@ -1,6 +1,6 @@
 ## Discovery Tools
 
-* [HEO Catalog](https://heo.zmnv.art/) A cataglog of all .glb/.gltf objkts minted on HEN
+* [HEO Catalog](https://heo.zmnv.art/) A catalogue of all .glb/.gltf objkts minted on HEN
 
 * [hicetnunc.tools](https://hicetnunc.tools) An unofficial list of community hicetnunc projects
 
@@ -24,10 +24,10 @@
 
 * [HEN User Discovery Tool](https://karengin.com/hen/#tz1ZuRLk8zSwHB9T9FzDQqsiryXprLrH5xF2) by [Art Alternator](https://twitter.com/aalternator) 
 
+* [Collected:newmints Tool](https://mmm.mmmints.xyz/)  "view the newest mints from ꜩ artists that you've collected"  Enter a wallet or connect - it grabs from teia, objkt, 8bidou, versum and possibly more. If you collect a lot, you may get a big results page
 
 
-
-## Follow / Favorites
+## Follow / Favourites
 * [Monitored wallets](https://nftbiker.xyz/follow)
 * [hennycomp](https://hennycomb.glitch.me/) from every H=N artist that you've collected.
 * [mmmints by cass](https://mmm.mmmints.xyz/) - view the newest mints from tezos artists that you've collected (marketplace agnostic)
