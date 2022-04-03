@@ -101,18 +101,25 @@ This is the actual DAO. Here is where proposals are submitted, voted and execute
 
 The governance contract currently has the following goveranance parameters:
 
-- Vote weight method (linear or quadratic)
+
+#### proposals
 - Proposal voting period in days
 - Proposal waiting period in days before it can be executed
 - Amount of DAO tokens to escrow to create a proposal
-- Percentage of positive votes needed to return the tokens in escrow
 - Minimum amout of DAO tokens needed to vote proposals
-- Percentage of positive votes needed to reach super-majority
-- Representatives vote share percentage relative to the quorum
+#### quorum
+- quorum: the minimum number of votes (in terms of vote weight) that a proposal needs in order to be approved. This parameter adapts with time.
 - Minimum period between quorum updates in days
 - Quorum update percentage
 - Maximum quorum percentage change
 - Minimum and Maximum possible quorum value
+- Percentage of positive votes needed to reach super-majority
+#### voting
+- Vote weight method (linear or quadratic)
+- Percentage of positive votes needed to return the tokens in escrow
+- Representatives vote share percentage relative to the quorum
+
+
 
 All of those parameters, of course, can be adjusted over time. We will probably start with a very simple setup; and improve upon that via voting on proposals.
 
