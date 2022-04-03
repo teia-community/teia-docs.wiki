@@ -51,12 +51,6 @@ example:
 
 more examples: https://twitter.com/AgiHtg/status/1509945127887773698?s=20&t=hbTO9q6_1U4cearoE4fECQ
 ***
-### Coin drops
-
->$APE coin drop
-
-some def. fake, possibly all. Check very carefully before entering into any coin drop.
-***
 ## Copyright Infringement notice
 
 >“You have violated copyrights and posted work partially copied from our studio concept, which was published in February 2021."
@@ -78,6 +72,12 @@ No. You’re not.  (via Discord DM or friend request)
 example:
 ![Screenshot_2022-03-27-12-17-10-372_com discord](https://user-images.githubusercontent.com/97635650/161425588-46d419cc-cedd-4b2e-9d44-f528dc09bf1d.jpg)
 
+or
+
+>$APE coin drop
+
+some def. fake, possibly all. Check very carefully before entering into any coin drop.
+
 
 ***
 ### Send us Crypto!
@@ -96,7 +96,7 @@ or
 
 Perhaps, but more likely you are about to be socially engineered out of your seed phrase (NEVER give anyone your seed phrase, ever)
 
-***
+or
 
 >“your wallet was hacked, you lost 200 boardaps or all your crypto, xxx on Instagram can help you get at least 90% back”  
 
@@ -107,7 +107,7 @@ They will scam you (not sure how this works)
 Often scammers will disguise file formats. 
 Per default, Windows doesn't necessarily show file extentions (like the ".pdf" in "myfirstnovel.pdf" - the file gets displayed as "myfirstnovel") - scammers use this to name their virus software smth like "myfirstnovel.pdf.pif" which windows might show as "myfirstnovel.pdf"even tho it is a executable malware program.
 
-example
+example:
 
 ![scam (2)](https://user-images.githubusercontent.com/97635650/161391516-ca3b5308-de54-41f4-8c15-65cbcece71fd.JPG)
 ***
@@ -119,6 +119,7 @@ People that use google to acces the wallet websites where thinking they acessed 
 again, the best practice here and in general is to bookmark the legit site and use the google serach very carefully when looking for any site that you want to sync/access your wallet from. especially google is very prone to those schemes. Adblockers and google alternatives like duckduckgo can reduce that rist, but of course not elimiate it completely.
 
 example:
+
 ![kukaiu](https://user-images.githubusercontent.com/97635650/161425949-1eb3d12e-4a95-44d9-8eea-2cc2c9c40269.png)
 
 
