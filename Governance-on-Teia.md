@@ -19,36 +19,95 @@ It is the goal of the Teia Community to form a DAO with governance through votin
 Teia's DAO is under construction, a process in which the whole community is invited to participate. We anticipate a long development phase in order to respect the main points of the Manifesto, such as recognizing diversity and facilitating inclusion. We anticipate that once created, the Teia DAO will continue to morph and improve, in order to respect the evolution of the platform and all of the communities to be represented.
 The decision-making process of TEIA is horizontal and will take into account the needs and policies decided by all the groups represented. These groups will also have some economic autonomy in decision-making. 
 
-### DAO Smart-Contract Development
+## DAO Smart-Contract Development
 
 Smart contract dev Jagracar has started developing the smart-contracts needed for the tech side of Teia DAO, and the #smart-contract working group in Discord is currently discussing and improving those contract codes.
 
-So far we have created the first prototypes for the following DAO smart-contracts:
+### DAO token smart contract:
 
-DAO governance contract prototype - mixture of the multi-sig and the murmuration (Kolibri DAO) contracts:
-[https://github.com/teia-community/teia-smart-contracts/blob/jagracar/feature/dao-governance/python/contracts/daoGovernance.py](https://github.com/teia-community/teia-smart-contracts/blob/jagracar/feature/dao-governance/python/contracts/daoGovernance.py)
+code: https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoToken.py
 
-DAO Token prototype:
-[https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoToken.py](https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoToken.py)
+A basic FA2 token contract, similar to hDAO, with some extra improvements:
 
-DAO drop ("minter") contract prototype:
-[https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoTokenDrop.py](https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoTokenDrop.py)
+It takes the idea of balance checkpoints fron the kolibri DAO token implementation. With that we can know exactly the token balance of a given wallet at a given block level. Thanks to that it's not necessary to transfer the tokens to the DAO contract to avoid double voting. The DAO contract simply asks the DAO token contract how many tokens had the wallet that it's voting at the moment when the proposal was created. The DAO token contract returns the exact balance and that is used to calculate the vote weight. This is good, because we will have several proposals running at the same time. It would have created problems if we had to transfer the tokens to the DAO contract to vote. We wouldn't be able to vote with those tokens in other proposals.
 
-The next big challenge will be adjusting the main DAO governance contract. 
+It uses on-chain views instead of calback methods. On-chain views are relatively knew and are a very good thing to have. For example, hDAO and kolibri DAO don't have on-chain views, and one needs to use callback functions with are a much worst solution. It's not their fauld, on-chain views were not available when they implemented those tokens
+
+### Token drop contract
+
+code: https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoTokenDrop.py
+
+The idea is that we will create a list of wallets with the number of DAO token editions that they will have: tz1aaa -> 10eds, tz1bbb -> 20eds
+From that final list we will build a Merkle tree that encansulates the DAO token distribution information. The root of the Merkle tree will be stored in the contract and will be used to verify that every token claim is correct. 
+
+We will develop a website where people will go to claim their tokens, similar to the tezDAO website:
+https://tezdao.org/
+
+There will be a claim button and people will be able claim their tokens. If people do not claim their tokens in a given period of time (6 months?), the tokens will go to the DAO treasury smart contract, and will be used for future distributions.
+
+We still need to develop the webpage to claim the DAO tokens. It's not as simple as just adding a button. It will need to download the Merkle tree from IPFS and calculate the Merkle proof for the given wallet. That will be sent to the DAO token drop contract and if the proof is correct, the editions will be transferred to the wallet.
+
+We can base our webpage in the following template by @AnshuJalan 
+https://github.com/AnshuJalan/token-drop-template/tree/master/frontend
+
+### Treasury contract
+
+contract: https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoTreasury.py
+
+This is the contract that will own the tezos coming from the Teia marketplace and donations and the DAO tokens that have not been claimed and/or are part of the reserve for future use.
+
+The only account that could interact with the DAO treasury is the DAO governance contract (see bellow). Any transfer of tez or tokens need to be approved by the DAO.
+
+
+### Representatives contract
+
+code: https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/representatives.py
+
+in order to secure equity and representation, we aim to add a % of the total vote to representatives (possibly 20-30%).
+
+It's a modified multisig where each user is assigned to a given "community". A given community can only have one representative. This contract has an on-chain view that can tell the DAO contract if a given wallet can vote as a representative. If the wallet is not part of the Teia representatives contract, it will not be able to vote as representative in the DAO. 
+Representatives votes are associated to the "community" and not the representative wallet. That prevents that if a community changes their representative during the voting period of a given proposal, there cannot be 2 votes from that community.
+
+### DAO governance contract:
+
+code: https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoGovernance.py
+
+This is the actual DAO. Here is where proposals are submitted, voted and executed. It contains references to the DAO token contract, the DAO treasury contract, the teia representatives contract and the DAO guardians and DAO admin multisigs.
+
+The governance contract currently has the following goveranance parameters:
+
+- Voting methos (linear or quadratic)
+- Vote weight method (linear or quadratic)
+- Proposal voting period in days
+- Proposal waiting period in days before it can be executed
+- Amount of DAO tokens to escrow to create a proposal
+- Percentage of positive votes needed to return the tokens in escrow
+- Minimum amout of DAO tokens needed to vote proposals
+- Percentage of positive votes needed to reach super-majority
+- Representatives vote share percentage relative to the quorum
+- Minimum period between quorum updates in days
+- Quorum update percentage
+- Maximum quorum percentage change
+- Minimum and Maximum possible quorum value
+
+All of those parameters, of course, can be adjusted over time. We will probably start with a very simple setup; and improve upon that via voting on proposals.
+
+## Open Questions for the DAO settings
+
+The next big challenge will be setting the above mentioned parameters in the main DAO governance contract. 
 A lot of important questions need to be answered, such as:
 
 - Does our DAO governance contract allow for one proposal and/or many proposals at the same time?
 - Which is the minimum quorum necessary to approve proposals and how will that quorum be updated after each proposal?
-- Should we use a quadratic voting model to avoid people with a lot of tokens from having too much voting power? If so how do we avoid possible [sibyl attacks](https://en.wikipedia.org/wiki/Sybil_attack), (individuals creating multiple wallets to increase their voting power)?
+- Should we use a [quadratic voting](https://en.wikipedia.org/wiki/Quadratic_voting) model to avoid people with a lot of tokens from having too much voting power? If so how do we avoid possible [sibyl attacks](https://en.wikipedia.org/wiki/Sybil_attack), (individuals creating multiple wallets to increase their voting power)?
 - Which fraction of the votes will go to the equity representatives, and how is that list determined/updated?
 
-(All of those parameters, of course, can be adjusted over time. We will probably start with a very simple setup; and improve upon that via voting on proposals.)
 
 ### Tokenomics
 
 There is a [working doc on the tokenomics](https://docs.google.com/document/d/19e-UrTX5ME5ZUVpyc7ZunrTckJgei5UQsCeCHfB0nnk/edit#) and a [discourse thread](https://discourse.hencommunity.quest/t/the-hic-et-nunc-dao-implementation-discussion/286/21), the model will need to be adjusted along the [legal discusion](https://discourse.hencommunity.quest/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1) the current prototype follows the FA2 standard and includes many on-chain views + an integrated token balance history via checkpoints
 
-Currently there seems to be a consensus towards quadratic voting and some kind of option to swap hDAO for the new Tea DAO Token.
+Currently there seems to be a consensus towards some kind of option to swap hDAO for the new Tea DAO Token, however there have been voices against swapping any hDAO for our Teia DAO tokens. The community will have to decide on that.
 
 ### Equity
 
