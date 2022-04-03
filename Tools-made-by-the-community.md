@@ -41,7 +41,7 @@
 
 * [Monitored wallets](https://nftbiker.xyz/follow)
 
-* [hic.af](https://hic.af/) supports following artists *Teia swaps not yet supported!*
+* [hic.af](https://hic.af/) supports following artists **Teia swaps not yet supported!**
 
 ## Selling Tools
 
