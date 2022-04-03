@@ -54,7 +54,7 @@ code: https://github.com/teia-community/teia-smart-contracts/blob/main/python/co
 
 A basic FA2 token contract, similar to hDAO, with some extra improvements:
 
-It takes the idea of balance checkpoints fron the [kolibri DAO token](https://governance.kolibri.finance/) implementation. With that we can know exactly the token balance of a given wallet at a given block level. Thanks to that it's not necessary to transfer the tokens to the DAO contract to avoid double voting. The DAO contract simply asks the DAO token contract how many tokens had the wallet that it's voting at the moment when the proposal was created. The DAO token contract returns the exact balance and that is used to calculate the vote weight. This is good, because we will have several proposals running at the same time. It would have created problems if we had to transfer the tokens to the DAO contract to vote. We wouldn't be able to vote with those tokens in other proposals.
+It takes the idea of balance checkpoints fron the [kolibri DAO token](https://governance.kolibri.finance/) implementation. With that we can know exactly the token balance of a given wallet at a given block level. Thanks to that it's not necessary to transfer the tokens to the DAO contract to avoid double voting: The DAO contract simply asks the DAO token contract how many tokens had the wallet that it's voting at the moment when the proposal was created. The DAO token contract returns the exact balance and that is used to calculate the vote weight. This is good, because we will have several proposals running at the same time. It would have created problems if we had to transfer the tokens to the DAO contract to vote. We wouldn't be able to vote with those tokens in other proposals.
 
 It uses on-chain views instead of calback methods. On-chain views are relatively knew and are a very good thing to have. For example, hDAO and kolibri DAO don't have on-chain views, and one needs to use callback functions with are a much worst solution. It's not their fauld, on-chain views were not available when they implemented those tokens
 
@@ -63,7 +63,7 @@ It uses on-chain views instead of calback methods. On-chain views are relatively
 code: https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoTokenDrop.py
 
 The idea is that we will create a list of wallets with the number of DAO token editions that they will have: tz1aaa -> 10eds, tz1bbb -> 20eds
-From that final list we will build a Merkle tree that encansulates the DAO token distribution information. The root of the Merkle tree will be stored in the contract and will be used to verify that every token claim is correct. 
+From that final list we will build a Merkle tree that encapsules the DAO token distribution information. The root of the Merkle tree will be stored in the contract and will be used to verify that every token claim is correct. 
 
 We will develop a website where people will go to claim their tokens, similar to the tezDAO website:
 https://tezdao.org/
@@ -72,12 +72,12 @@ There will be a claim button and people will be able claim their tokens. If peop
 
 We still need to develop the webpage to claim the DAO tokens. It's not as simple as just adding a button. It will need to download the Merkle tree from IPFS and calculate the Merkle proof for the given wallet. That will be sent to the DAO token drop contract and if the proof is correct, the editions will be transferred to the wallet.
 
-We can base our webpage in the following template by @AnshuJalan 
+We can base our webpage in the following template by AnshuJalan 
 https://github.com/AnshuJalan/token-drop-template/tree/master/frontend
 
 ### Treasury contract
 
-contract: https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoTreasury.py
+code: https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoTreasury.py
 
 This is the contract that will own the tezos coming from the Teia marketplace and donations and the DAO tokens that have not been claimed and/or are part of the reserve for future use.
 
@@ -129,9 +129,9 @@ For example, they could make proposals impossible to approve by setting the quor
 
 #### Guardian
 
-The DAO guardian figure comes into action only in very special situations: when an attacker submits a proposal and manages to get enough votes to have it approved. 
+The DAO guardian figure comes into action only in very special situations: When an attacker submits a proposal and manages to get enough votes to have it approved. 
 
-That could happen by sending a sybil attach or taking advantage of a period when the DAO participation is very low and the quorum requirements are also very low.In that attack situation, DAO guardians are able to cancel the attacker proposals before they can be executed.
+That could happen by sending a sybill attach or taking advantage of a period when the DAO participation is very low and the quorum requirements are also very low.In that attack situation, DAO guardians are able to cancel the attacker proposals before they can be executed.
 
 The DAO guardians contract is the same as the Teia multisig contract that we are already using. In order to cancel a proposal, guardians need to create a proposal in the multisig and execute it.
 
@@ -141,7 +141,6 @@ The DAO guardians contract is the same as the Teia multisig contract that we are
 The next big challenge will be setting the above mentioned parameters in the main DAO governance contract. 
 A lot of important questions need to be answered, such as:
 
-- Does our DAO governance contract allow for one proposal and/or many proposals at the same time?
 - Which is the minimum quorum necessary to approve proposals and how will that quorum be updated after each proposal?
 - Should we use a [quadratic voting](https://en.wikipedia.org/wiki/Quadratic_voting) model to avoid people with a lot of tokens from having too much voting power? If so how do we avoid possible [sibyl attacks](https://en.wikipedia.org/wiki/Sybil_attack)
 - Which fraction of the votes will go to the equity representatives, and how is that list determined/updated?
