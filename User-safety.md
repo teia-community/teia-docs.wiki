@@ -4,7 +4,7 @@ This page collects resources and guidelines for avoding scammers and common scam
 
 ## General:
 - Teia will very rarely reach out to users via mail, currently there is only the following official, trusted e-mail addresses used by the Teia community for official Mails: `hicetnunccommunity@protonmail.com`, `teia.art@protonmail.com` and `teia.community.art@gmail.com`
-- If someone contacts you about possible art comissions or copyright accusations, be very cautious.
+- If someone contacts you about possible art comissions or [copyright accusations](https://github.com/teia-community/teia-docs/wiki/User-safety#copyright-infringement-notice), be very cautious.
 - Don't open attachments if you are not sure if they are trustworthy, ask other members for assistance if you get suspicious messages.
 - If you use Windows, be sure your machine is displaying the filetype and [know what file types are dangerous.](https://github.com/teia-community/teia-docs/wiki/User-safety#disguised-malwarevirus) 
 - If you are unsure, try to research a bit and ask community members for assistance.
