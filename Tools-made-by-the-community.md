@@ -12,7 +12,7 @@
 
 * [HEO Catalog](https://heo.zmnv.art/) A catalogue of all .glb/.gltf OBJKTs minted on Hicetnunc/Teia
 
-* [here-or-there.glitch.me](https://here-or-there.glitch.me/) a visual map of all OBJKTs by Quasimondo
+* [here or there](https://here-or-there.glitch.me/) a visual map of all OBJKTs by Quasimondo
 
 * [Live feed](https://nftbiker.xyz/live?follow=all) by NFTBiker 
 
