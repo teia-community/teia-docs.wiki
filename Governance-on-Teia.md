@@ -56,7 +56,7 @@ A basic FA2 token contract, similar to hDAO, with some extra improvements:
 
 It takes the idea of balance checkpoints fron the [kolibri DAO token](https://governance.kolibri.finance/) implementation. With that we can know exactly the token balance of a given wallet at a given block level. Thanks to that it's not necessary to transfer the tokens to the DAO contract to avoid double voting: The DAO contract simply asks the DAO token contract how many tokens had the wallet that it's voting at the moment when the proposal was created. The DAO token contract returns the exact balance and that is used to calculate the vote weight. This is good, because we will have several proposals running at the same time. It would have created problems if we had to transfer the tokens to the DAO contract to vote. We wouldn't be able to vote with those tokens in other proposals.
 
-It uses on-chain views instead of calback methods. On-chain views are relatively knew and are a very good thing to have. For example, hDAO and kolibri DAO don't have on-chain views, and one needs to use callback functions with are a much worst solution. It's not their fauld, on-chain views were not available when they implemented those tokens
+It uses on-chain views instead of calback methods. On-chain views are relatively new and are a very good thing to have. For example, hDAO and kolibri DAO don't have on-chain views, and one needs to use callback functions with are a much worst solution. It's not their fault, on-chain views were not available when they implemented those tokens
 
 ### Token drop contract
 
