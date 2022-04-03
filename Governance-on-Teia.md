@@ -58,6 +58,10 @@ It takes the idea of balance checkpoints fron the [kolibri DAO token](https://go
 
 It uses on-chain views instead of calback methods. On-chain views are relatively new and are a very good thing to have. For example, hDAO and kolibri DAO don't have on-chain views, and one needs to use callback functions with are a much worst solution. It's not their fault, on-chain views were not available when they implemented those tokens
 
+The DAO Token contract has implemented a rule of a maximum possible balance of DAO Tokens per wallet. We need to decide a % of the total token amount that can be held per wallet.
+
+If we register the DAO in the Marshall islands, members don't need to provide their name and address per se (=KYC). However, Holders of more than 10% of the Tokens need to provide KYC. 
+
 ### Token drop contract
 
 code: https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoTokenDrop.py
@@ -152,7 +156,7 @@ A lot of important questions need to be answered, such as:
 - Setting the above mentioned parameters in the governace contract
 - Should we use a [quadratic voting](https://en.wikipedia.org/wiki/Quadratic_voting) model to avoid people with a lot of tokens from having too much voting power? If so how do we avoid possible [sibyl attacks](https://en.wikipedia.org/wiki/Sybil_attack)
 - Which fraction of the votes will go to the equity representatives, and how is that list determined/updated?
-- If we register the DAO in the Marshall islands, members dont need to provide their name and address per se (=KYC). However Holders of more than 10% of the Tokens need to provide KYC. An idea would be to code the contract in a way that you cant have more than a certain % of tokens (or your votes wont get counted past a ceratin % of tokens)
+- What should be the max amount of tokens one wallet can hold? (see above, to avoid requiring KYC in the Marshall Islands)
 
 ### To hDAO or not to hDAO?
 
