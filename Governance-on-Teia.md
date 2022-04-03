@@ -28,6 +28,21 @@ to equitable governance and acknowledging the needs of our most underrepresented
 in a concrete way. Leaders within these groups are being nominated by the community and [will 
 be included in the weaving of the new Teia DAO](https://github.com/teia-community/teia-docs/wiki/Governance-on-Teia#representatives-contract).
 
+## Governance before a DAO is formed
+
+Until the DAO is formally created, a multisig wallet with ~15 rotating people has control of the platform’s funds (with a quorum required to complete transactions). This group is not in place to form decisions, but exists to implement the will of the community.
+
+Take a look at the Multisig here:
+https://multisign.onrender.com/
+
+The intermediate ways how consesnus is formed are via discussions with soft consensus, discord polls for small decisions and for bigger decisions we use on-chain voting via the [Teia Vote Tool](https://vote.hencommunity.quest/), where everybody with a TEIA account (wallet) created before a set date has the right to vote. Votes cast on the website are recorded on the blockchain, and a script tallies and displays the votes on the website after the voting period ends. These results can be independently verified by the voters using the unchangeable blockchain data. 
+
+Currently, all major proposals and questions are discussed at the [Teia Community Discord Server](https://discord.gg/bXyTPRx2) and the [Community Discourse Forum](https://discourse.hencommunity.quest/) before being put up for a vote. Whoever wants to submit a proposal can access the TEIA Discord Channel where the proposal will be discussed by the entire community and taken to vote. 
+
+[**see also the current legal roadmap discourse thread**](https://discourse.hencommunity.quest/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1)
+
+![teiavote](https://user-images.githubusercontent.com/97635650/159079191-a87b08dd-7b13-4efc-8df5-3710d651bc22.png)
+
 ## DAO Smart-Contract Development
 
 Smart contract dev Jagracar has started developing the smart-contracts needed for the tech side of Teia DAO, and the #smart-contract working group in Discord is currently discussing and improving those contract codes.
@@ -133,17 +148,4 @@ for the structure of the Org there are two proposals that seem to be good corner
 ### babycommandos Guild proposal
 We are also planning on implementing Multisig contracts for multiple Guilds (=Working Groups) that will enable a voting mechanism on decisions that are better decided by the people working on certain parts of the project in order to make decisionmaking more flexible and faster. [find babycommandos Guild proposal here](https://docs.google.com/document/d/10Or12QOKJ-xdO_Lkz33-86aVHyuz5lmheLhMwXgpEI0/edit?usp=sharing)
 
-## Governance before a DAO is formed
 
-Until the DAO is formally created, a multisig wallet with ~15 rotating people has control of the platform’s funds (with a quorum required to complete transactions). This group is not in place to form decisions, but exists to implement the will of the community.
-
-Take a look at the Multisig here:
-https://multisign.onrender.com/
-
-The intermediate ways how consesnus is formed are via discussions with soft consensus, discord polls for small decisions and for bigger decisions we use on-chain voting via the [Teia Vote Tool](https://vote.hencommunity.quest/), where everybody with a TEIA account (wallet) created before a set date has the right to vote. Votes cast on the website are recorded on the blockchain, and a script tallies and displays the votes on the website after the voting period ends. These results can be independently verified by the voters using the unchangeable blockchain data. 
-
-Currently, all major proposals and questions are discussed at the [Teia Community Discord Server](https://discord.gg/bXyTPRx2) and the [Community Discourse Forum](https://discourse.hencommunity.quest/) before being put up for a vote. Whoever wants to submit a proposal can access the TEIA Discord Channel where the proposal will be discussed by the entire community and taken to vote. 
-
-[**see also the current legal roadmap discourse thread**](https://discourse.hencommunity.quest/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1)
-
-![teiavote](https://user-images.githubusercontent.com/97635650/159079191-a87b08dd-7b13-4efc-8df5-3710d651bc22.png)
