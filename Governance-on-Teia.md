@@ -25,8 +25,8 @@ The decision-making process of TEIA is horizontal and will take into account the
 Our mission to reach true decentralization and equity includes a community-decided allotment to guarantee marginalized communities are 
 included in governance. We understand that now is the time to take a novel, genuine approach 
 to equitable governance and acknowledging the needs of our most underrepresented communities 
-in a concrete way. Leaders within these groups are being nominated by the community and will 
-be included in the weaving of the new Teia DAO.
+in a concrete way. Leaders within these groups are being nominated by the community and [will 
+be included in the weaving of the new Teia DAO](https://github.com/teia-community/teia-docs/wiki/Governance-on-Teia#representatives-contract).
 
 ## DAO Smart-Contract Development
 
