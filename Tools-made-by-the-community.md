@@ -36,9 +36,32 @@
 
 
 ## Follow / Favourites
-* [mmmints.xyz](https://mmm.mmmints.xyz/) - "view the newest mints from tezos artists that you've collected (marketplace agnostic)" by [secondcass](https://twitter.com/secondcass).  Enter a wallet or connect - it grabs from teia, objkt, 8bidou, versum and possibly more. If you collect a lot, you may get a big results page. For OBJKT Tokens only there's [hennycomp](https://hennycomb.glitch.me/)
+
+* [mmmints.xyz](https://mmm.mmmints.xyz/) by [secondcass](https://twitter.com/secondcass) - view the newest mints from tezos artists that you've collected (teia, objkt, 8bidou, versum and possibly more). If you collect a lot, you may get a big results page. For Hicetnunc activity only you can use [hennycomp](https://hennycomb.glitch.me/)
+
 * [Monitored wallets](https://nftbiker.xyz/follow)
+
 * [hic.af](https://hic.af/) supports following artists *Teia swaps not yet supported!*
+
+## Selling Tools
+
+* [hictory](https://hictory.glitch.me/#tz2HwP1JKEjEy4H8RxPMkoHWuSzUWZsRSC3R) by [Leith Ben Abdessalem](https://twitter.com/LeithBA): An easy to read transaction history. Shows sales in chronologcal order.
+
+* [Cryptonoises Bot](https://cryptonoises.com/): Telegram message for sales and collects made by @andriibakulin.
+
+* [Telegram Notifier Bot](https://tzsnt.fr/): Get a telegram message for activity in your wallet.
+
+* [Token history](https://nftbiker.xyz/history) Retrieve transactions history for a Tezos NFT by NFTBiker
+
+* [Artist summary](https://nftbiker.xyz/artist) by NFTBiker
+
+* [Audit tool](https://hicetnunc.miketyka.com/audit) Audit your creations and collection, see transaction histories. **Teia trades not (yet) supported!**
+
+* [Secondary market sales](https://hicdex.com/my-secondary-market-sales) **Teia trades not supported!**
+
+* [Collection Appraisal](https://glry.xyz/value) **Teia trades not (yet) supported!**
+
+* [Capital Gains and Losses](https://glry.xyz/gains) for Hic et Nunc Sales History, Gains and Losses. **Teia trades not (yet) supported!**
 
 
 ## Giveaway Tools
@@ -69,26 +92,6 @@ The following services provide shortlinks to hicetnunc creation pages:
 * [teia.link](https://teia.link/) by [playnft](https://twitter.com/playnft) FREE
 
 * [hetn.xyz](https://hetn.xyz) by [hetn.xyz](https://hetn.xyz) PAID
-
-## Selling Tools
-
-* [hictory](https://hictory.glitch.me/#tz2HwP1JKEjEy4H8RxPMkoHWuSzUWZsRSC3R) by [Leith Ben Abdessalem](https://twitter.com/LeithBA): An easy to read transaction history. Shows sales in chronologcal order.
-
-* [Cryptonoises Bot](https://cryptonoises.com/): Telegram message for sales and collects made by @andriibakulin.
-
-* [Telegram Notifier Bot](https://tzsnt.fr/): Get a telegram message for activity in your wallet.
-
-* [Token history](https://nftbiker.xyz/history) Retrieve transactions history for a Tezos NFT by NFTBiker
-
-* [Artist summary](https://nftbiker.xyz/artist) by NFTBiker
-
-* [Audit tool](https://hicetnunc.miketyka.com/audit) Audit your creations and collection, see transaction histories. **Teia trades not (yet) supported!**
-
-* [Secondary market sales](https://hicdex.com/my-secondary-market-sales) **Teia trades not supported!**
-
-* [Collection Appraisal](https://glry.xyz/value) **Teia trades not (yet) supported!**
-
-* [Capital Gains and Losses](https://glry.xyz/gains) for Hic et Nunc Sales History, Gains and Losses. **Teia trades not (yet) supported!**
 
 ## Gallery Tools
 
