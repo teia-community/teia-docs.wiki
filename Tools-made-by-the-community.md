@@ -24,7 +24,7 @@
 
 * [HEN User Discovery Tool](https://karengin.com/hen/#tz1ZuRLk8zSwHB9T9FzDQqsiryXprLrH5xF2) by [Art Alternator](https://twitter.com/aalternator) 
 
-* [Collected:newmints Tool](https://mmm.mmmints.xyz/)  "view the newest mints from ꜩ artists that you've collected"  Enter a wallet or connect - it grabs from teia, objkt, 8bidou, versum and possibly more. If you collect a lot, you may get a big results page
+* [Collected:newmints Tool](https://mmm.mmmints.xyz/)  "view the newest mints from ꜩ artists that you've collected" by @secondcass.  Enter a wallet or connect - it grabs from teia, objkt, 8bidou, versum and possibly more. If you collect a lot, you may get a big results page
 
 
 ## Follow / Favourites
