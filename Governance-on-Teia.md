@@ -45,7 +45,7 @@ Currently, all major proposals and questions are discussed at the [Teia Communit
 
 ## DAO Smart-Contract Development
 
-Smart contract dev Jagracar has started developing the smart-contracts needed for the tech side of Teia DAO, and the #smart-contract working group in Discord is currently discussing and improving those contract codes.
+Smart contract developer [Jagracar](https://twitter.com/jagracar) currently leads the smart-contract development needed for the tech side of Teia DAO, and the #smart-contract working group in Discord is currently discussing and improving those contract codes.
 
 ### The DAO token
 
