@@ -101,7 +101,6 @@ This is the actual DAO. Here is where proposals are submitted, voted and execute
 
 The governance contract currently has the following goveranance parameters:
 
-- Voting methos (linear or quadratic)
 - Vote weight method (linear or quadratic)
 - Proposal voting period in days
 - Proposal waiting period in days before it can be executed
