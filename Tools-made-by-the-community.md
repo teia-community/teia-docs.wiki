@@ -44,9 +44,9 @@
 ## Giveaway Tools
 * [hic et dono](https://dono.xtz.tools/) by PureSpider - put giveaway OBJKTs up for people to collect only 1 edition per wallet.
 
-* [Giveaway tool](https://nftbiker.xyz/giveaway) by NFTBiker - enter multiple wallet addresses and easily send 1 edition of a OBJKT to all of them.
+* [Giveaway tool](https://nftbiker.xyz/giveaway) by NFTBiker - This tool allow you to transfer 1 edition of a token you own in your wallet to multiples wallets.
 
-* [FA2 token batch sender](https://batch.xtz.tools) Makes it a lot easier to send lots of tokens to many people at once - no more waiting for your wallet to confirm transactions one by one! by [@purespider](https://twitter.com/PureSpider/status/1391784668601651200?s=19) 
+* [FA2 token batch sender](https://batch.xtz.tools) by [@purespider](https://twitter.com/PureSpider) - Makes it a lot easier to send lots of tokens to many people at once - no more waiting for your wallet to confirm transactions one by one
 
 ## IPFS Pinning
 
