@@ -24,13 +24,11 @@
 
 * [HEN User Discovery Tool](https://karengin.com/hen/#tz1ZuRLk8zSwHB9T9FzDQqsiryXprLrH5xF2) by [Art Alternator](https://twitter.com/aalternator) 
 
-* [Collected:newmints Tool](https://mmm.mmmints.xyz/)  "view the newest mints from ꜩ artists that you've collected" by @secondcass.  Enter a wallet or connect - it grabs from teia, objkt, 8bidou, versum and possibly more. If you collect a lot, you may get a big results page
+* [mmmints.xyz](https://mmm.mmmints.xyz/) - "view the newest mints from tezos artists that you've collected (marketplace agnostic)" by [secondcass](https://twitter.com/secondcass).  Enter a wallet or connect - it grabs from teia, objkt, 8bidou, versum and possibly more. If you collect a lot, you may get a big results page. For OBJKT Tokens only there's [hennycomp](https://hennycomb.glitch.me/)
 
 
 ## Follow / Favourites
 * [Monitored wallets](https://nftbiker.xyz/follow)
-* [hennycomp](https://hennycomb.glitch.me/) from every H=N artist that you've collected.
-* [mmmints by cass](https://mmm.mmmints.xyz/) - view the newest mints from tezos artists that you've collected (marketplace agnostic)
 * [hic.af](https://hic.af/) supports following artists *Teia swaps not (yet) supported!*
 
 
