@@ -153,6 +153,7 @@ A lot of important questions need to be answered, such as:
 
 - Building the needed User Interfaces
 - How many Tokens will be minted (maybe around 1 million?)
+- How exactly will the tokens be distributed? How do we transalte Teia/Hicetnunc activity to Token claims? Which role will hDAO play in that? (see below)
 - Setting the above mentioned parameters in the governace contract
 - Should we use a [quadratic voting](https://en.wikipedia.org/wiki/Quadratic_voting) model to avoid people with a lot of tokens from having too much voting power? If so how do we avoid possible [sibyl attacks](https://en.wikipedia.org/wiki/Sybil_attack)
 - Which fraction of the votes will go to the equity representatives, and how is that list determined/updated?
