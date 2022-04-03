@@ -1,12 +1,10 @@
 ## General
 
-* [hicetnunc.tools](https://hicetnunc.tools) An unofficial list of community hicetnunc projects
-
 * [Teztok](https://www.teztok.com/) An indexer that aggregates and normalizes NFT related data on the Tezos Blockchain and provides a GraphQL API for developers. Note that the indexer is still being developed and in an experimental state. Marketplace Agnostic.
-
 
 * [hicdex](https://hicdex.com/) a blockchain indexer and GraphQL API for hicetnunc by [marchingsquare](https://twitter.com/marchingsquare) **Teia swaps not supported!**
 
+* [hicetnunc.tools](https://hicetnunc.tools) An unofficial list of community hicetnunc projects. **some seem to be outdated, many dont support Teia swaps**
 
 ## Discovery Tools
 
@@ -26,7 +24,7 @@
 
 * [Discover OBJKTs by price tiers](https://hicetnunc.miketyka.com) by Mike Tyka **Teia swaps not (yet) supported!**
 
-* [Top 100 Artists by Income](https://hashquine.github.io/hicetnunc/artists-by-income-3/index.html) by @HashQuine **data seems outdated**
+* [Top 100 Artists by Income](https://hashquine.github.io/hicetnunc/artists-by-income-3/index.html) by HashQuine **data seems outdated**
 
 * [HEN User Discovery Tool](https://karengin.com/hen/#tz1ZuRLk8zSwHB9T9FzDQqsiryXprLrH5xF2) by [Art Alternator](https://twitter.com/aalternator) **data seems outdated**
 
