@@ -4,9 +4,8 @@
 
 * [Teztok](https://www.teztok.com/) An indexer that aggregates and normalizes NFT related data on the Tezos Blockchain and provides a GraphQL API for developers. Note that the indexer is still being developed and in an experimental state. Marketplace Agnostic.
 
-* [hicdex](https://hicdex.com/) a blockchain indexer and GraphQL API for hicetnunc by [marchingsquare](https://twitter.com/marchingsquare) **Teia swaps not supported!**
 
-* [Tezos NFT market activity Dashboard](https://public.tableau.com/app/profile/nft.reporter/viz/HENActivityDashboard/Overview)
+* [hicdex](https://hicdex.com/) a blockchain indexer and GraphQL API for hicetnunc by [marchingsquare](https://twitter.com/marchingsquare) **Teia swaps not supported!**
 
 
 ## Discovery Tools
@@ -17,7 +16,7 @@
 
 * [Live feed](https://nftbiker.xyz/live?follow=all) by NFTBiker 
 
-* [Hen Radio](https://hen.radio/) Browse and enjoy music NFTs minted on Teia/Hicetnunc **Teia swaps not (yet) supported!**
+* [Hen Radio](https://hen.radio/) Browse and enjoy music NFTs minted on Teia/Hicetnunc. By working group 7.2 with @__orderandchaos , during the first Hicathon. Supports MP3, WAV, and OGG. Can be embedded into any websites. **Teia swaps not yet supported!**
 
 * [Discovery Tool](https://projects.stroep.nl/hicetnunc/v2/#discover) by Mark Knol **Teia swaps not (yet) supported!**
 
@@ -45,10 +44,15 @@
 ## Giveaway Tools
 * [hic et dono](https://dono.xtz.tools/)
 
+* [FA2 token batch sender](https://batch.xtz.tools) 🥳 Makes it a lot easier to send lots of tokens to many people at once - no more waiting for your wallet to confirm transactions one by one! by [@purespider](https://twitter.com/PureSpider/status/1391784668601651200?s=19) With this tool people could do freebie giveaways by collecting people's addresses and then batch-send OBJKTS.
+
+* [Giveaway tool](https://nftbiker.xyz/giveaway) by NFTBiker
+
 ## IPFS Pinning
 
 * [Hicetnunc IPFS Pinning](https://gist.github.com/mattdesl/47f4ea12ea131eed8401bdacf95a1f47) by Matt DesLauriers
 * [Running IPFS node to pin content](https://twitter.com/antic/status/1374417104489697283?s=20) by Adam Eivy
+* [Pinning tool](https://nftbiker.xyz/pin?follow=all&type=1&wallet=tz1MrSstDn96CnAKvmnfNspVXpqZKX1moKdx) by NFTBiker
 
 ## Minting Tools
 * [Music Album HTML Template](https://teia.art/objkt/25359) by @cryptemes [[github]](https://github.com/EMES77/HEN_MusicAlbum_Template/releases/download/v2.0/CRYPTEMES_HEN_MusicAlbum_Template.zip)
@@ -82,11 +86,15 @@ The following services provide shortlinks to hicetnunc creation pages:
 
 * [Collection Appraisal](https://glry.xyz/value) *Teia swaps not (yet) supported!*
 
+## Marketplace Statistics
+
+* [Tezos NFT market activity Dashboard](https://public.tableau.com/app/profile/nft.reporter/viz/HENActivityDashboard/Overview) by [Tezos NFT Reporter](https://twitter.com/HENFT_Reporter)
+
+* [Tezos Marketplace Statistics](https://nftbiker.xyz/stats/marketplace?follow=all&type=1) by NFTBiker
+
 ## Gallery Tools
 
 * [A hic et nunc gallery tool](https://hexpo.andreasrau.eu/), made by Andreas Rau
-
-* [HEN radio](https://hicetnunc.tools/radio) A simple OBJKT audio player By working group 7.2 with @__orderandchaos , during the first Hicathon. Supports MP3, WAV, and OGG. Can be embedded into any websites.
 
 * [A gallery for your HEN collection, just connect your wallet.](https://hen-gallery.herokuapp.com/) by @PureSpider
 
@@ -101,17 +109,22 @@ This can be combined with Hic et Nunc API CDK to fetch and generate thumbs from 
 
 * [Hicetnunc Collection Generator](https://github.com/tarwin/hicetnunc-collection-generator) github by @tarwin generates offline thumbs and a gallery  (Tested only on OSX) Last update 8 months ago
 
-## Misc
-* [Naive status page for hicetnunc.xyz](https://hicetnuncstatus.herokuapp.com/) by @fraguada @LeithBA [github](https://github.com/fraguada/hicetnuncstatus)
+## Copymint and account restrictions
 
-* [FA2 token batch sender](https://batch.xtz.tools) 🥳 Makes it a lot easier to send lots of tokens to many people at once - no more waiting for your wallet to confirm transactions one by one! by [@purespider](https://twitter.com/PureSpider/status/1391784668601651200?s=19) With this tool people could do freebie giveaways by collecting people's addresses and then batch-send OBJKTS.
+* [copyminter.xyz](https://copyminter.xyz/) contains various tools to find copyminters and check reasons for restrictions.
+
+* [Banned artworks](https://nftbiker.xyz/ban) by NFTBiker - check for restricted/banned artworks in your or any other wallet
+
+## Misc
 
 * [TZComet Token Viewer](https://tzcomet.io/#/token/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/6291%3Falways-show-multimedia%3Dtrue) a tool to view all metadata and media data of OBJKTs (even banned ones). Simply paste the OBJKTs ID on top right and press Go.
 
-* [Collection grouping tool (OBJKT #59369)](https://www.hicetnunc.xyz/objkt/59369) by [@jagracar](https://twitter.com/jagracar). Groups your collection after artists and highlights copyminted OBJKTs in your (or any) collection
+* [Collection grouping tool (OBJKT #59369)](https://www.teia.art/objkt/59369) by [@jagracar](https://twitter.com/jagracar). Groups your collection after artists and highlights copyminted OBJKTs in your (or any) collection
 
-* [Capital Gains and Losses](https://glry.xyz/gains) for Hic et Nunc Sales History, Gains and Losses
+* [Capital Gains and Losses](https://glry.xyz/gains) for Hic et Nunc Sales History, Gains and Losses. **Teia swaps not (yet) supported!**
 
-* [copyminter.xyz](https://copyminter.xyz/) contains various tools to find copyminters.
+* [Naive status page for hicetnunc.xyz](https://hicetnuncstatus.herokuapp.com/) by @fraguada @LeithBA [github](https://github.com/fraguada/hicetnuncstatus) **hicetnunc.xyz only**
+
+
 
 
