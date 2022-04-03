@@ -6,6 +6,8 @@
 
 * [hicdex](https://hicdex.com/) a blockchain indexer and GraphQL API for hicetnunc by [marchingsquare](https://twitter.com/marchingsquare) **Teia swaps not supported!**
 
+* [Tezos NFT market activity Dashboard](https://public.tableau.com/app/profile/nft.reporter/viz/HENActivityDashboard/Overview)
+
 
 ## Discovery Tools
 
