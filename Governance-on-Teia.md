@@ -30,7 +30,7 @@ be included in the weaving of the new Teia DAO](https://github.com/teia-communit
 
 ## Governance before a DAO is formed
 
-Until the DAO is formally created, a multisig wallet with ~15 rotating people has control of the platform’s funds (with a quorum required to complete transactions). This group is not in place to form decisions, but exists to implement the will of the community.
+Until the DAO is formally created, a multisig wallet with ~15 rotating people has control of the platform’s funds gained via the [marketplace fee](https://github.com/teia-community/teia-docs/wiki/Marketplace-Fees) (with a quorum required to complete transactions). This group is not in place to form decisions, but exists to implement the will of the community.
 
 Take a look at the Multisig here:
 https://multisign.onrender.com/
