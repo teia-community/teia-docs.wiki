@@ -78,13 +78,15 @@ The following services provide shortlinks to hicetnunc creation pages:
 
 * [Token history](https://nftbiker.xyz/history) Retrieve transactions history for a Tezos NFT by NFTBiker
 
-* [Audit tool](https://hicetnunc.miketyka.com/audit) Audit your creations and collection, see transaction histories. *Teia swaps not (yet) supported!*
+* [Artist summary](https://nftbiker.xyz/artist) by NFTBiker
 
-* [HICTORY](https://hictory.glitch.me/#tz2HwP1JKEjEy4H8RxPMkoHWuSzUWZsRSC3R) by [Leith Ben Abdessalem](https://twitter.com/LeithBA): An easy to read transaction history. *Teia swaps not (yet) supported!*
+* [Audit tool](https://hicetnunc.miketyka.com/audit) Audit your creations and collection, see transaction histories. **Teia trades not (yet) supported!**
 
-* [Secondary market sales](https://hicdex.com/my-secondary-market-sales) *Teia swaps not (yet) supported!*
+* [HICTORY](https://hictory.glitch.me/#tz2HwP1JKEjEy4H8RxPMkoHWuSzUWZsRSC3R) by [Leith Ben Abdessalem](https://twitter.com/LeithBA): An easy to read transaction history. **Teia swaps not (yet) supported!**
 
-* [Collection Appraisal](https://glry.xyz/value) *Teia swaps not (yet) supported!*
+* [Secondary market sales](https://hicdex.com/my-secondary-market-sales) **Teia trades not (yet) supported!**
+
+* [Collection Appraisal](https://glry.xyz/value) **Teia trades not (yet) supported!**
 
 ## Marketplace Statistics
 
@@ -121,7 +123,7 @@ This can be combined with Hic et Nunc API CDK to fetch and generate thumbs from 
 
 * [Collection grouping tool (OBJKT #59369)](https://www.teia.art/objkt/59369) by [@jagracar](https://twitter.com/jagracar). Groups your collection after artists and highlights copyminted OBJKTs in your (or any) collection
 
-* [Capital Gains and Losses](https://glry.xyz/gains) for Hic et Nunc Sales History, Gains and Losses. **Teia swaps not (yet) supported!**
+* [Capital Gains and Losses](https://glry.xyz/gains) for Hic et Nunc Sales History, Gains and Losses. **Teia trades not (yet) supported!**
 
 * [Naive status page for hicetnunc.xyz](https://hicetnuncstatus.herokuapp.com/) by @fraguada @LeithBA [github](https://github.com/fraguada/hicetnuncstatus) **hicetnunc.xyz only**
 
