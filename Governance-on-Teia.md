@@ -9,6 +9,7 @@ The fundamental principles that shape the community are the same as those for it
 The process of forming a real DAO (Decentralized Autonomous Organization) will take a long time and we want to be able to vote on pressing decisions transparently and on-chain. We believe that, together, we can create tools, applications and processes respecting the community’s needs and wishes. we are all building the future of the TEIA ecosystem together.
 
 
+
 ## Dao as a Goal
 
 _“Decentralized autonomous organization (DAO) governance is coordinated using tokens or NFTs that grant voting powers. Admission to a DAO is limited to people who have a confirmed ownership of these governance tokens in a cryptocurrency wallet, and membership may be exchanged. Governance is conducted through a series of proposals that members vote on through the blockchain, and the possession of more governance tokens often translates to greater voting power. Contributions from members towards the organizational goals of a DAO can sometimes be tracked and internally compensated.”_
@@ -18,6 +19,14 @@ _(From Wikipedia, DAO Governance. https://en.wikipedia.org/wiki/Decentralized_au
 It is the goal of the Teia Community to form a DAO with governance through voting Tokens. 
 Teia's DAO is under construction, a process in which the whole community is invited to participate. We anticipate a long development phase in order to respect the main points of the Manifesto, such as recognizing diversity and facilitating inclusion. We anticipate that once created, the Teia DAO will continue to morph and improve, in order to respect the evolution of the platform and all of the communities to be represented.
 The decision-making process of TEIA is horizontal and will take into account the needs and policies decided by all the groups represented. These groups will also have some economic autonomy in decision-making. 
+
+### Equity
+
+Our mission to reach true decentralization and equity includes a community-decided allotment to guarantee marginalized communities are 
+included in governance. We understand that now is the time to take a novel, genuine approach 
+to equitable governance and acknowledging the needs of our most underrepresented communities 
+in a concrete way. Leaders within these groups are being nominated by the community and will 
+be included in the weaving of the new Teia DAO.
 
 ## DAO Smart-Contract Development
 
@@ -109,13 +118,7 @@ There is a [working doc on the tokenomics](https://docs.google.com/document/d/19
 
 Currently there seems to be a consensus towards some kind of option to swap hDAO for the new Tea DAO Token, however there have been voices against swapping any hDAO for our Teia DAO tokens. The community will have to decide on that.
 
-### Equity
 
-Our mission to reach true decentralization and equity includes a community-decided allotment to guarantee marginalized communities are 
-included in governance. We understand that now is the time to take a novel, genuine approach 
-to equitable governance and acknowledging the needs of our most underrepresented communities 
-in a concrete way. Leaders within these groups are being nominated by the community and will 
-be included in the weaving of the new Teia DAO.
 
 
 ## ORG-Structure
