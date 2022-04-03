@@ -47,7 +47,7 @@ This is an attempt to get your seed phrase or other access to your wallet
 
 example:
 
-![scam01](https://user-images.githubusercontent.com/97635650/161391549-c0074945-0a55-43a2-92fc-223604554c46.JPG)
+<img width="450" alt="Fake comission message" src="https://user-images.githubusercontent.com/97635650/161391549-c0074945-0a55-43a2-92fc-223604554c46.JPG">!
 
 more examples: https://twitter.com/AgiHtg/status/1509945127887773698?s=20&t=hbTO9q6_1U4cearoE4fECQ
 ***
@@ -70,7 +70,9 @@ You probably know already if you really violated someone’s copyright.
 No. You’re not.  (via Discord DM or friend request)
 
 example:
-![Screenshot_2022-03-27-12-17-10-372_com discord](https://user-images.githubusercontent.com/97635650/161425588-46d419cc-cedd-4b2e-9d44-f528dc09bf1d.jpg)
+
+<img width="450" alt="Bitcoin giveaway scam message" src="https://user-images.githubusercontent.com/97635650/161426352-d3df327f-60f7-4921-b8d7-9b342bb030e5.JPG">!
+
 
 or
 
@@ -109,7 +111,7 @@ Per default, Windows doesn't necessarily show file extentions (like the ".pdf" i
 
 example:
 
-![scam (2)](https://user-images.githubusercontent.com/97635650/161391516-ca3b5308-de54-41f4-8c15-65cbcece71fd.JPG)
+<img width="450" alt="File extention scam" src="https://user-images.githubusercontent.com/97635650/161391516-ca3b5308-de54-41f4-8c15-65cbcece71fd.JPG">!
 ***
 ### The similar Domain scam
 
