@@ -33,7 +33,7 @@ be included in the weaving of the new Teia DAO](https://github.com/teia-communit
 Until the DAO is formally created, a multisig wallet with ~15 rotating people has control of the platform’s funds gained via the [marketplace fee](https://github.com/teia-community/teia-docs/wiki/Marketplace-Fees) (with a quorum required to complete transactions). This group is not in place to form decisions, but exists to implement the will of the community.
 
 Take a look at the Multisig here:
-https://multisign.onrender.com/
+https://teia-multisig.onrender.com/
 
 We will probably soon register Teia as an official DAO legal entity in the Republich of Marshal Islands. The initial model of the DAO will be a very simple one to gurantee a soft transition towards the fully formed DAO with broad distribution of the governance tokens. [**for more info on the DAO registration see also the current legal roadmap discourse thread**](https://discourse.hencommunity.quest/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1)
 
