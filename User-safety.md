@@ -6,7 +6,7 @@ This page collects resources and guidelines for avoding scammers and common scam
 - Teia will very rarely reach out to users via mail, currently there is only the following official, trusted e-mail addresses used by the Teia community for official Mails: `hicetnunccommunity@protonmail.com`, `teia.community@protonmail.com` and `teia.community.art@gmail.com`
 - If someone contacts you about possible art comissions or copyright accusations, be very cautious.
 - Don't open attachments if you are not sure if they are trustworthy, ask other members for assistance if you get suspicious messages.
-- If you use Windows, be sure your machine is displaying the filetype and know what file types are dangerous. Most commonly seen are .exe, .scr, .pif, MS Office docs with macros. It is generally safe to open Zip, RAR but these file compression formats may contain the other dangerous types. Be vigilant. 
+- If you use Windows, be sure your machine is displaying the filetype and [know what file types are dangerous.](https://github.com/teia-community/teia-docs/wiki/User-safety#disguised-malwarevirus) 
 - If you are unsure, try to research a bit and ask community members for assistance.
 
 ## In Discord:
@@ -108,6 +108,8 @@ They will scam you (not sure how this works)
 ### Disguised Malware/Virus
 Often scammers will disguise file formats. 
 Per default, Windows doesn't necessarily show file extentions (like the ".pdf" in "myfirstnovel.pdf" - the file gets displayed as "myfirstnovel") - scammers use this to name their virus software smth like "myfirstnovel.pdf.pif" which windows might show as "myfirstnovel.pdf"even tho it is a executable malware program.
+
+Most commonly seen are .exe, .scr, .pif, MS Office docs with macros. It is generally safe to open Zip, RAR but these file compression formats may contain the other dangerous types. Be vigilant. 
 
 example:
 
