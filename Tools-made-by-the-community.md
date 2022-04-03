@@ -42,39 +42,41 @@
 
 
 ## Giveaway Tools
-* [hic et dono](https://dono.xtz.tools/)
+* [hic et dono](https://dono.xtz.tools/) by PureSpider - put giveaway OBJKTs up for people to collect only 1 edition per wallet.
 
-* [FA2 token batch sender](https://batch.xtz.tools) 🥳 Makes it a lot easier to send lots of tokens to many people at once - no more waiting for your wallet to confirm transactions one by one! by [@purespider](https://twitter.com/PureSpider/status/1391784668601651200?s=19) With this tool people could do freebie giveaways by collecting people's addresses and then batch-send OBJKTS.
+* [Giveaway tool](https://nftbiker.xyz/giveaway) by NFTBiker - enter multiple wallet addresses and easily send 1 edition of a OBJKT to all of them.
 
-* [Giveaway tool](https://nftbiker.xyz/giveaway) by NFTBiker
+* [FA2 token batch sender](https://batch.xtz.tools) Makes it a lot easier to send lots of tokens to many people at once - no more waiting for your wallet to confirm transactions one by one! by [@purespider](https://twitter.com/PureSpider/status/1391784668601651200?s=19) 
 
 ## IPFS Pinning
 
 * [Hicetnunc IPFS Pinning](https://gist.github.com/mattdesl/47f4ea12ea131eed8401bdacf95a1f47) by Matt DesLauriers
-* [Running IPFS node to pin content](https://twitter.com/antic/status/1374417104489697283?s=20) by Adam Eivy
+
 * [Pinning tool](https://nftbiker.xyz/pin?follow=all&type=1&wallet=tz1MrSstDn96CnAKvmnfNspVXpqZKX1moKdx) by NFTBiker
 
+* [Running IPFS node to pin content](https://twitter.com/antic/status/1374417104489697283?s=20) by Adam Eivy
+
 ## Minting Tools
+
 * [Music Album HTML Template](https://teia.art/objkt/25359) by @cryptemes [[github]](https://github.com/EMES77/HEN_MusicAlbum_Template/releases/download/v2.0/CRYPTEMES_HEN_MusicAlbum_Template.zip)
 
-## Sharing Tools
-* Share your OBJKT link with image preview on social media, just replace your OBJKT ID by @PureSpider
+### Shortlink/sharing Services
 
-```http://objkt.link/OBJKTID```
+* Share your OBJKT link with image preview on social media, just replace your OBJKT ID by @PureSpider ```http://objkt.link/OBJKTID```
 
-### Shortlink Services
 The following services provide shortlinks to hicetnunc creation pages:
-
-* [hic.link](https://hic.link) by [1x1](https://twitter.com/1x1_NFT) PAID
 
 * [teia.link](https://teia.link/) by [playnft](https://twitter.com/playnft) FREE
 
 * [hetn.xyz](https://hetn.xyz) by [hetn.xyz](https://hetn.xyz) PAID
 
 ## Selling Tools
+
+* [hictory](https://hictory.glitch.me/#tz2HwP1JKEjEy4H8RxPMkoHWuSzUWZsRSC3R) by [Leith Ben Abdessalem](https://twitter.com/LeithBA): An easy to read transaction history. Shows sales in chronologcal order.
+
 * [Cryptonoises Bot](https://cryptonoises.com/): Telegram message for sales and collects made by @andriibakulin.
 
-* [Telegram Notifier Bot](https://tzsnt.fr/): Get a telegram message every time someone buys something.
+* [Telegram Notifier Bot](https://tzsnt.fr/): Get a telegram message for activity in your wallet.
 
 * [Token history](https://nftbiker.xyz/history) Retrieve transactions history for a Tezos NFT by NFTBiker
 
@@ -82,17 +84,11 @@ The following services provide shortlinks to hicetnunc creation pages:
 
 * [Audit tool](https://hicetnunc.miketyka.com/audit) Audit your creations and collection, see transaction histories. **Teia trades not (yet) supported!**
 
-* [HICTORY](https://hictory.glitch.me/#tz2HwP1JKEjEy4H8RxPMkoHWuSzUWZsRSC3R) by [Leith Ben Abdessalem](https://twitter.com/LeithBA): An easy to read transaction history. **Teia swaps not (yet) supported!**
-
-* [Secondary market sales](https://hicdex.com/my-secondary-market-sales) **Teia trades not (yet) supported!**
+* [Secondary market sales](https://hicdex.com/my-secondary-market-sales) **Teia trades not supported!**
 
 * [Collection Appraisal](https://glry.xyz/value) **Teia trades not (yet) supported!**
 
-## Marketplace Statistics
-
-* [Tezos NFT market activity Dashboard](https://public.tableau.com/app/profile/nft.reporter/viz/HENActivityDashboard/Overview) by [Tezos NFT Reporter](https://twitter.com/HENFT_Reporter)
-
-* [Tezos Marketplace Statistics](https://nftbiker.xyz/stats/marketplace?follow=all&type=1) by NFTBiker
+* [Capital Gains and Losses](https://glry.xyz/gains) for Hic et Nunc Sales History, Gains and Losses. **Teia trades not (yet) supported!**
 
 ## Gallery Tools
 
@@ -109,7 +105,7 @@ This can be combined with Hic et Nunc API CDK to fetch and generate thumbs from 
 
 * [objkts.gallery](https://objkts.gallery) by @ishacbertran. Creates a beautiful slideshow gallery from a list of OBJKTs.
 
-* [Hicetnunc Collection Generator](https://github.com/tarwin/hicetnunc-collection-generator) github by @tarwin generates offline thumbs and a gallery  (Tested only on OSX) Last update 8 months ago
+* [Hicetnunc Collection Generator](https://github.com/tarwin/hicetnunc-collection-generator) github by @tarwin generates offline thumbs and a gallery  (Tested only on OSX) **Last update 8 months ago**
 
 ## Copymint and account restrictions
 
@@ -117,13 +113,18 @@ This can be combined with Hic et Nunc API CDK to fetch and generate thumbs from 
 
 * [Banned artworks](https://nftbiker.xyz/ban) by NFTBiker - check for restricted/banned artworks in your or any other wallet
 
+## Marketplace Statistics
+
+* [Tezos NFT market activity Dashboard](https://public.tableau.com/app/profile/nft.reporter/viz/HENActivityDashboard/Overview) by [Tezos NFT Reporter](https://twitter.com/HENFT_Reporter)
+
+* [Tezos Marketplace Statistics](https://nftbiker.xyz/stats/marketplace?follow=all&type=1) by NFTBiker
+
 ## Misc
 
 * [TZComet Token Viewer](https://tzcomet.io/#/token/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/6291%3Falways-show-multimedia%3Dtrue) a tool to view all metadata and media data of OBJKTs (even banned ones). Simply paste the OBJKTs ID on top right and press Go.
 
 * [Collection grouping tool (OBJKT #59369)](https://www.teia.art/objkt/59369) by [@jagracar](https://twitter.com/jagracar). Groups your collection after artists and highlights copyminted OBJKTs in your (or any) collection
 
-* [Capital Gains and Losses](https://glry.xyz/gains) for Hic et Nunc Sales History, Gains and Losses. **Teia trades not (yet) supported!**
 
 * [Naive status page for hicetnunc.xyz](https://hicetnuncstatus.herokuapp.com/) by @fraguada @LeithBA [github](https://github.com/fraguada/hicetnuncstatus) **hicetnunc.xyz only**
 
