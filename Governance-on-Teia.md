@@ -142,10 +142,11 @@ The next big challenge will be setting the above mentioned parameters in the mai
 A lot of important questions need to be answered, such as:
 
 - Building the needed User Interfaces
-- How many Tokens will be minted
+- How many Tokens will be minted (maybe around 1 million?)
 - Setting the above mentioned parameters in the governace contract
 - Should we use a [quadratic voting](https://en.wikipedia.org/wiki/Quadratic_voting) model to avoid people with a lot of tokens from having too much voting power? If so how do we avoid possible [sibyl attacks](https://en.wikipedia.org/wiki/Sybil_attack)
 - Which fraction of the votes will go to the equity representatives, and how is that list determined/updated?
+- If we register the DAO in the Marshall islands, members dont need to provide their name and address per se (=KYC). However Holders of more than 10% of the Tokens need to provide KYC. An idea would be to code the contract in a way that you cant have more than a certain % of tokens (or your votes wont get counted past a ceratin % of tokens)
 
 ### To hDAO or not to hDAO?
 
