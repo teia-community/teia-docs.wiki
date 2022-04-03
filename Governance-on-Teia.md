@@ -117,6 +117,25 @@ The governance contract currently has the following goveranance parameters:
 
 All of those parameters, of course, can be adjusted over time. We will probably start with a very simple setup; and improve upon that via voting on proposals.
 
+### Administrative Figures within the DAO
+
+As a safety measure, especially in the beginning when the DAO model is young and not fully tested, we need to implement some adminitrative figues: They can be eliminated later if we want to, by assigning them to a burn address or a dead contract.
+
+#### DAO Admin
+
+The DAO admin figure will also be a teia multisig. The admin cannot create, vote, execute or cancel proposals, but it can modify the main DAO  governance parameters. It's a safety measure in case we choose some parameters that are not appropiate. For example, if we see that we start with a quorum that is too high, the admin can lower it to save time. By being able to modify the DAO parameters, the admin can also come into the rescue of the DAO. 
+
+For example, they could make proposals impossible to approve by setting the quorum or the supermajority to a extremelly high value.
+
+#### Guardian
+
+The DAO guardian figure comes into action only in very special situations: when an attacker submits a proposal and manages to get enough votes to have it approved. 
+
+That could happen by sending a sybil attach or taking advantage of a period when the DAO participation is very low and the quorum requirements are also very low.In that attack situation, DAO guardians are able to cancel the attacker proposals before they can be executed.
+
+The DAO guardians contract is the same as the Teia multisig contract that we are already using. In order to cancel a proposal, guardians need to create a proposal in the multisig and execute it.
+
+
 ## Open Questions for the DAO settings
 
 The next big challenge will be setting the above mentioned parameters in the main DAO governance contract. 
@@ -124,7 +143,7 @@ A lot of important questions need to be answered, such as:
 
 - Does our DAO governance contract allow for one proposal and/or many proposals at the same time?
 - Which is the minimum quorum necessary to approve proposals and how will that quorum be updated after each proposal?
-- Should we use a [quadratic voting](https://en.wikipedia.org/wiki/Quadratic_voting) model to avoid people with a lot of tokens from having too much voting power? If so how do we avoid possible [sibyl attacks](https://en.wikipedia.org/wiki/Sybil_attack), (individuals creating multiple wallets to increase their voting power)?
+- Should we use a [quadratic voting](https://en.wikipedia.org/wiki/Quadratic_voting) model to avoid people with a lot of tokens from having too much voting power? If so how do we avoid possible [sibyl attacks](https://en.wikipedia.org/wiki/Sybil_attack)
 - Which fraction of the votes will go to the equity representatives, and how is that list determined/updated?
 
 
