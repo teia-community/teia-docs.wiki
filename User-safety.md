@@ -109,6 +109,8 @@ They will scam you (not sure how this works)
 Often scammers will disguise file formats. 
 Per default, Windows doesn't necessarily show file extentions (like the ".pdf" in "myfirstnovel.pdf" - the file gets displayed as "myfirstnovel") - scammers use this to name their virus software smth like "myfirstnovel.pdf.pif" which windows might show as "myfirstnovel.pdf"even tho it is a executable malware program.
 
+[Article on how to show file extensions in Windows 10/11 at thewindowsclub.com](https://www.thewindowsclub.com/show-file-extensions-in-windows)
+
 Most commonly seen are .exe, .scr, .pif, MS Office docs with macros. It is generally safe to open Zip, RAR but these file compression formats may contain the other dangerous types. Be vigilant. 
 
 example:
