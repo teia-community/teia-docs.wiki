@@ -37,6 +37,8 @@ This page collects resources and guidelines for avoding scammers and common scam
 For all of these, you are safest to ignore them (and report their tweet etc) and warn others on the #⛔scam-discussions in our discord. If files are sent, delete them. If links are given, DO NOT click. If they send an email, delete, don’t respond.
 
 ***
+### Fake Art comission 
+
 >“I want you to make art for my daughter/aunt/wife”   
 
 They will send you a link or file to view their sketches. 
@@ -49,33 +51,47 @@ example:
 
 more examples: https://twitter.com/AgiHtg/status/1509945127887773698?s=20&t=hbTO9q6_1U4cearoE4fECQ
 ***
+### Coin drops
+
 >$APE coin drop
 
 some def. fake, possibly all. Check very carefully before entering into any coin drop.
 ***
->“Copyright infringement notice”
+## Copyright Infringement notice
+
+>“You have violated copyrights and posted work partially copied from our studio concept, which was published in February 2021."
 
 many variations; some say ‘chief copyright officer from’ fx(hash) or objktdotcom or hicetnunc.   
 They will send you a link or file to show proof of your violation. 
+
 This is an attempt to get malware onto your computer, to get your pass phrase or other access to your wallet.  
 You probably know already if you really violated someone’s copyright.
 
+
 ***
+### Fake Giveaways
 
 >“you are the winner of a BTC giveaway” 
 
 No. You’re not.  (via Discord DM or friend request)
 
+example:
+![Screenshot_2022-03-27-12-17-10-372_com discord](https://user-images.githubusercontent.com/97635650/161425588-46d419cc-cedd-4b2e-9d44-f528dc09bf1d.jpg)
+
+
 ***
+### Send us Crypto!
 >“send us BTC / ETH etc and whatever you send we will send you double” 
 
 No. They will keep what you sent. Usually via youtube videos with faked versions of Vitalik/Musk/other supposedly important influencer.
 ***
+### Tech support
 >“you asked for technical advice/support with your wallet etc. xxx will help you, see their Instagram”  
 
 They will scam you (not sure how this works)
 
-***
+or 
+
 >“you asked for technical advice/support with your wallet etc. please go to our special discord channel”  
 
 Perhaps, but more likely you are about to be socially engineered out of your seed phrase (NEVER give anyone your seed phrase, ever)
@@ -87,10 +103,23 @@ Perhaps, but more likely you are about to be socially engineered out of your see
 They will scam you (not sure how this works)
 
 ***
+### Disguised Malware/Virus
 Often scammers will disguise file formats. 
 Per default, Windows doesn't necessarily show file extentions (like the ".pdf" in "myfirstnovel.pdf" - the file gets displayed as "myfirstnovel") - scammers use this to name their virus software smth like "myfirstnovel.pdf.pif" which windows might show as "myfirstnovel.pdf"even tho it is a executable malware program.
 
 example
 
 ![scam (2)](https://user-images.githubusercontent.com/97635650/161391516-ca3b5308-de54-41f4-8c15-65cbcece71fd.JPG)
+***
+### The similar Domain scam
+
+Sometimes, scammers get domains that are similar to legit domains and buy google search ads to make them appear at the very top of the google search results. This was a huge thing around summer 2021 with kukai: scammers bought domains like kukkai.app, walletkukai.com, etc.
+People that use google to acces the wallet websites where thinking they acessed the wallet website and synced/gave away their seed phrase to the imposter sites.
+
+again, the best practice here and in general is to bookmark the legit site and use the google serach very carefully when looking for any site that you want to sync/access your wallet from. especially google is very prone to those schemes. Adblockers and google alternatives like duckduckgo can reduce that rist, but of course not elimiate it completely.
+
+example:
+![kukaiu](https://user-images.githubusercontent.com/97635650/161425949-1eb3d12e-4a95-44d9-8eea-2cc2c9c40269.png)
+
+
 
