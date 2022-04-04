@@ -1,4 +1,7 @@
-## General
+
+Due to the open source nature of Teia/hicetnunc, a lot of tools have been build around the Tezos NFT exosystem. Here we try to commpile a list of community build tools especially around the OBJKT Token standard. Please note that moost of these tools are experimental and some might not be maintained or use outdated data.
+
+## General tools
 
 * [Teztok](https://www.teztok.com/) An indexer that aggregates and normalizes NFT related data on the Tezos Blockchain and provides a GraphQL API for developers. Note that the indexer is still being developed and in an experimental state. Marketplace Agnostic.
 
@@ -14,7 +17,7 @@
 
 * [Live feed](https://nftbiker.xyz/live?follow=all) by [NFTBiker](https://twitter.com/NFTBiker) 
 
-* [Hen Radio](https://hen.radio/) Browse and enjoy music NFTs minted on Teia/Hicetnunc. By working group 7.2 with @__orderandchaos , during the first Hicathon. Supports MP3, WAV, and OGG. Can be embedded into any websites. **Teia swaps not yet supported!**
+* [Hen Radio](https://hen.radio/) Browse and enjoy music NFTs minted on Teia/Hicetnunc. By working group 7.2 with [orderandchaos](https://twitter.com/__orderandchaos) , during the first Hicathon. Supports MP3, WAV, and OGG. Can be embedded into any websites. **Teia swaps not yet supported!**
 
 * [Discovery Tool](https://projects.stroep.nl/hicetnunc/v2/#discover), [Filter by tags](https://projects.stroep.nl/hicetnunc/v2/#tags) and [Top creators](https://projects.stroep.nl/hicetnunc/v2/#creators)by Mark Knol **Teia swaps not (yet) supported!**
 
@@ -94,9 +97,9 @@ The following services provide shortlinks to hicetnunc creation pages:
 
 * [Digital Frame Maker](https://primitive-objkts.gimmix.org/) by [shahruz](https://github.com/shahruz). [[src]](https://github.com/gimmix-org/primitive-objkts) [[github]](https://github.com/gimmix-org/primitive-objkts)
 
-* [Hic et Nunc API CDK](https://github.com/OrderAndCh4oS/hicetnunc-api-cdk) by @__orderandchaos (trimmed-down API for fetching wallet and objkt data from the blockchain with conseiljs, intended for use by Galleries.)
+* [Hic et Nunc API CDK](https://github.com/OrderAndCh4oS/hicetnunc-api-cdk) by [orderandchaos](https://twitter.com/__orderandchaos) (trimmed-down API for fetching wallet and objkt data from the blockchain with conseiljs, intended for use by Galleries.)
 
-* [Generate Thumbs and Upload to S3](https://github.com/OrderAndCh4oS/hicetnunc-generate-thumbs-and-upload-to-s3) By @__orderandchaos
+* [Generate Thumbs and Upload to S3](https://github.com/OrderAndCh4oS/hicetnunc-generate-thumbs-and-upload-to-s3) By [orderandchaos](https://twitter.com/__orderandchaos)
 This can be combined with Hic et Nunc API CDK to fetch and generate thumbs from a given set of wallet ids and upload them to S3. 
 
 * [objkts.gallery](https://objkts.gallery) by @ishacbertran. Creates a beautiful slideshow gallery from a list of OBJKTs.
@@ -122,6 +125,12 @@ This can be combined with Hic et Nunc API CDK to fetch and generate thumbs from 
 * [Collection grouping tool (OBJKT #59369)](https://www.teia.art/objkt/59369) by [@jagracar](https://twitter.com/jagracar). Groups your collection after artists and highlights copyminted OBJKTs in your (or any) collection
 
 * [Naive status page for hicetnunc.xyz](https://hicetnuncstatus.herokuapp.com/) by @fraguada @LeithBA [github](https://github.com/fraguada/hicetnuncstatus) **hicetnunc.xyz only**
+
+## Info for tool builders
+
+Did you develop a tool and want it listed here? Please file an [issue in this repo](https://github.com/teia-community/teia-docs/issues) and it will be checked and added.
+
+If your tool relies on older Indexer instances like hicdex.com the new Teia swaps will probably not be available in your tool. You can read more about the [Indexer changes for the Teia swaps](https://github.com/teia-community/teia-docs/wiki/Indexer-changes-for-Teia) and how to make your tools work with teia swaps. Of course, feel free to come to the Teia Discord server to ask questions around tool building and indexing.
 
 
 
