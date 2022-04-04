@@ -39,7 +39,7 @@
 
 ## Selling Tools
 
-* [hictory](https://hictory.glitch.me/#tz2HwP1JKEjEy4H8RxPMkoHWuSzUWZsRSC3R) by [Leith Ben Abdessalem](https://twitter.com/LeithBA): An easy to read transaction history. Shows sales in chronological order.
+* [hictory](https://hictory.glitch.me/#tz2HwP1JKEjEy4H8RxPMkoHWuSzUWZsRSC3R) by [Leith Ben Abdessalem](https://twitter.com/LeithBA) - An easy to read transaction history. Shows sales in chronological order.
 
 * [Cryptonoises Bot](https://cryptonoises.com/): Telegram message for sales and collects made by @andriibakulin.
 
@@ -49,14 +49,13 @@
 
 * [Artist summary](https://nftbiker.xyz/artist) by [NFTBiker](https://twitter.com/NFTBiker) 
 
-* [Audit tool](https://hicetnunc.miketyka.com/audit) Audit your creations and collection, see transaction histories. **Teia trades not (yet) supported!**
+* [Audit tool](https://hicetnunc.miketyka.com/audit) by Mike Tyka Audit your creations and collection, see transaction histories. **Teia trades not (yet) supported!**
 
-* [Secondary market sales](https://hicdex.com/my-secondary-market-sales) **Teia trades not supported!**
+* [glry.xyz - Collection Appraisal](https://glry.xyz/value) **Teia trades not (yet) supported!**
 
-* [Collection Appraisal](https://glry.xyz/value) **Teia trades not (yet) supported!**
+* [glry.xyz - Capital Gains and Losses](https://glry.xyz/gains) for Hic et Nunc Sales History, Gains and Losses. **Teia trades not (yet) supported!**
 
-* [Capital Gains and Losses](https://glry.xyz/gains) for Hic et Nunc Sales History, Gains and Losses. **Teia trades not (yet) supported!**
-
+* [Secondary market sales on hicdex.com](https://hicdex.com/my-secondary-market-sales) **Teia trades not supported!**
 
 ## Giveaway Tools
 * [hic et dono](https://dono.xtz.tools/) by [PureSpider](https://twitter.com/PureSpider) - put giveaway OBJKTs up for people to collect only 1 edition per wallet.
