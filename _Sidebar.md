@@ -2,12 +2,16 @@
 * [Ukraine Fundraising](Ukranian-Fundraising)
 * [Common scam tactics and how to avoid them](https://github.com/teia-community/teia-docs/wiki/User-safety#common-scam-tactics)
 ---
+
 **General**
 * [Home](https://github.com/teia-community/teia-docs/wiki)
 * [Core Values/Code of Conduct/Terms & Conditions](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions)
 * [Restricted accounts (report abuse/request unban)](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#3-terms-and-conditions---account-restrictions)
-* [NFT Creators' Code of Ethics](https://github.com/teia-community/teia-docs/wiki/NFT-Creators-Code-of-Ethics)
+* [Governance on Teia](https://github.com/teia-community/teia-docs/wiki/Governance-on-Teia)
+* [User safety guide](https://github.com/teia-community/teia-docs/wiki/User-safety)
 * [Resources (Articles/Essays/Blog Posts)](https://github.com/teia-community/teia-docs/wiki/Resources-(Articles-Essays-Blogposts))
+* [Tools Made By the Community](https://github.com/teia-community/teia-docs/wiki/Tools-made-by-the-community)
+* [List of trusted Teia/Hicetnunc mirrors](https://github.com/teia-community/teia-docs/wiki/Mirror-List)
 
 
 ---
@@ -37,13 +41,12 @@
 * [Troubleshooting](https://github.com/teia-community/teia-docs/wiki/Troubleshooting)
 * [Marketplace Fees](https://github.com/teia-community/teia-docs/wiki/Marketplace-Fees)
 * [Visibility of Teia swaps](https://github.com/teia-community/teia-docs/wiki/Visibility-of-Teia-swaps)
-* [Governance on Teia](https://github.com/teia-community/teia-docs/wiki/Governance-on-Teia)
+
 
 ---
 **Misc**
-* [Tools Made By the Community](https://github.com/teia-community/teia-docs/wiki/Tools-made-by-the-community)
-* [List of trusted Teia/Hicetnunc mirrors](https://github.com/teia-community/teia-docs/wiki/Mirror-List)
 * [IPFS Pinning](https://github.com/teia-community/teia-docs/wiki/IPFS-pinning)
 * [Beware Copyminters!](https://github.com/teia-community/teia-docs/wiki/Beware-copyminters!)
+* [NFT Creators' Code of Ethics](https://github.com/teia-community/teia-docs/wiki/NFT-Creators-Code-of-Ethics)
 
 
