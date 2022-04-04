@@ -1,14 +1,6 @@
 
 Due to the open source nature of Teia/hicetnunc, a lot of tools have been build around the Tezos NFT exosystem. Here we try to commpile a list of community build tools especially around the OBJKT Token standard. Please note that moost of these tools are experimental and some might not be maintained or use outdated data.
 
-## General tools
-
-* [Teztok](https://www.teztok.com/) An indexer that aggregates and normalizes NFT related data on the Tezos Blockchain and provides a GraphQL API for developers. Note that the indexer is still being developed and in an experimental state. Marketplace Agnostic.
-
-* [hicdex](https://hicdex.com/) a blockchain indexer and GraphQL API for hicetnunc by [marchingsquare](https://twitter.com/marchingsquare) **Teia swaps not supported!**
-
-* [hicetnunc.tools](https://hicetnunc.tools) An unofficial list of community hicetnunc projects. **some seem to be outdated, many dont support Teia swaps**
-
 ## Discovery Tools
 
 * [HEO Catalog](https://heo.zmnv.art/) A catalogue of all .glb/.gltf OBJKTs minted on Hicetnunc/Teia
@@ -67,6 +59,12 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 * [FA2 token batch sender](https://batch.xtz.tools) by [PureSpider](https://twitter.com/PureSpider) - Makes it a lot easier to send lots of tokens to many people at once - no more waiting for your wallet to confirm transactions one by one
 
+## Copymint and account restrictions
+
+* [copyminter.xyz](https://copyminter.xyz/) - contains various tools to find copyminters and check reasons for restrictions.
+
+* [Banned artworks](https://nftbiker.xyz/ban) by [NFTBiker](https://twitter.com/NFTBiker)  - check for restricted/banned artworks in your or any other wallet
+
 ## IPFS Pinning
 
 * [Hicetnunc IPFS Pinning](https://gist.github.com/mattdesl/47f4ea12ea131eed8401bdacf95a1f47) by Matt DesLauriers
@@ -74,10 +72,6 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 * [Pinning tool](https://nftbiker.xyz/pin?follow=all&type=1&wallet=tz1MrSstDn96CnAKvmnfNspVXpqZKX1moKdx) by [NFTBiker](https://twitter.com/NFTBiker) 
 
 * [Running IPFS node to pin content](https://twitter.com/antic/status/1374417104489697283?s=20) by Adam Eivy
-
-## Minting Tools
-
-* [Music Album HTML Template](https://teia.art/objkt/25359) by @cryptemes [[github]](https://github.com/EMES77/HEN_MusicAlbum_Template/releases/download/v2.0/CRYPTEMES_HEN_MusicAlbum_Template.zip)
 
 ### Shortlink/sharing Services
 
@@ -106,17 +100,17 @@ This can be combined with Hic et Nunc API CDK to fetch and generate thumbs from 
 
 * [Hicetnunc Collection Generator](https://github.com/tarwin/hicetnunc-collection-generator) github by @tarwin generates offline thumbs and a gallery  (Tested only on OSX) **Last update: June 2021**
 
-## Copymint and account restrictions
-
-* [copyminter.xyz](https://copyminter.xyz/) contains various tools to find copyminters and check reasons for restrictions.
-
-* [Banned artworks](https://nftbiker.xyz/ban) by [NFTBiker](https://twitter.com/NFTBiker)  - check for restricted/banned artworks in your or any other wallet
-
 ## Marketplace Statistics
 
 * [Tezos NFT market activity Dashboard](https://public.tableau.com/app/profile/nft.reporter/viz/HENActivityDashboard/Overview) by [Tezos NFT Reporter](https://twitter.com/HENFT_Reporter)
 
 * [Tezos Marketplace Statistics](https://nftbiker.xyz/stats/marketplace?follow=all&type=1) by [NFTBiker](https://twitter.com/NFTBiker) 
+
+## Open Indexers
+
+* [Teztok](https://www.teztok.com/) An indexer that aggregates and normalizes NFT related data on the Tezos Blockchain and provides a GraphQL API for developers. Note that the indexer is still being developed and in an experimental state. Marketplace Agnostic.
+
+* [hicdex](https://hicdex.com/) a blockchain indexer and GraphQL API for hicetnunc by [marchingsquare](https://twitter.com/marchingsquare) **Teia swaps not supported!**
 
 ## Misc
 
@@ -124,7 +118,11 @@ This can be combined with Hic et Nunc API CDK to fetch and generate thumbs from 
 
 * [Collection grouping tool (OBJKT #59369)](https://www.teia.art/objkt/59369) by [@jagracar](https://twitter.com/jagracar). Groups your collection after artists and highlights copyminted OBJKTs in your (or any) collection
 
+* [Music Album HTML Template](https://teia.art/objkt/25359) by @cryptemes [[github]](https://github.com/EMES77/HEN_MusicAlbum_Template/releases/download/v2.0/CRYPTEMES_HEN_MusicAlbum_Template.zip)
+
 * [Naive status page for hicetnunc.xyz](https://hicetnuncstatus.herokuapp.com/) by @fraguada @LeithBA [github](https://github.com/fraguada/hicetnuncstatus) **hicetnunc.xyz only**
+
+* [hicetnunc.tools](https://hicetnunc.tools) An unofficial list of community hicetnunc projects. **some seem to be outdated, many dont support Teia swaps**
 
 ## Info for tool builders
 
