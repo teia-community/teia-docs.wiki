@@ -12,7 +12,7 @@
 
 * [here or there](https://here-or-there.glitch.me/) a visual map of all OBJKTs by Quasimondo
 
-* [Live feed](https://nftbiker.xyz/live?follow=all) by NFTBiker 
+* [Live feed](https://nftbiker.xyz/live?follow=all) by [NFTBiker](https://twitter.com/NFTBiker) 
 
 * [Hen Radio](https://hen.radio/) Browse and enjoy music NFTs minted on Teia/Hicetnunc. By working group 7.2 with @__orderandchaos , during the first Hicathon. Supports MP3, WAV, and OGG. Can be embedded into any websites. **Teia swaps not yet supported!**
 
@@ -37,21 +37,21 @@
 
 * [mmmints.xyz](https://mmm.mmmints.xyz/) by [secondcass](https://twitter.com/secondcass) - view the newest mints from tezos artists that you've collected (teia, objkt, 8bidou, versum and possibly more). If you collect a lot, you may get a big results page. For Hicetnunc activity only you can use [hennycomp](https://hennycomb.glitch.me/)
 
-* [Monitored wallets](https://nftbiker.xyz/follow)
+* [Follow Tool](https://nftbiker.xyz/follow) by [NFTBiker](https://twitter.com/NFTBiker) 
 
-* [hic.af](https://hic.af/) supports following artists **Teia swaps not yet supported!**
+* [hic.af](https://hic.af/) by [Gwendall](https://twitter.com/gwendall) supports following artists **Teia swaps not yet supported!**
 
 ## Selling Tools
 
-* [hictory](https://hictory.glitch.me/#tz2HwP1JKEjEy4H8RxPMkoHWuSzUWZsRSC3R) by [Leith Ben Abdessalem](https://twitter.com/LeithBA): An easy to read transaction history. Shows sales in chronologcal order.
+* [hictory](https://hictory.glitch.me/#tz2HwP1JKEjEy4H8RxPMkoHWuSzUWZsRSC3R) by [Leith Ben Abdessalem](https://twitter.com/LeithBA): An easy to read transaction history. Shows sales in chronoloigcal order.
 
 * [Cryptonoises Bot](https://cryptonoises.com/): Telegram message for sales and collects made by @andriibakulin.
 
 * [Telegram Notifier Bot](https://tzsnt.fr/): Get a telegram message for activity in your wallet.
 
-* [Token history](https://nftbiker.xyz/history) Retrieve transactions history for a Tezos NFT by NFTBiker
+* [Token history](https://nftbiker.xyz/history) Retrieve transactions history for a Tezos NFT by [NFTBiker](https://twitter.com/NFTBiker) 
 
-* [Artist summary](https://nftbiker.xyz/artist) by NFTBiker
+* [Artist summary](https://nftbiker.xyz/artist) by [NFTBiker](https://twitter.com/NFTBiker) 
 
 * [Audit tool](https://hicetnunc.miketyka.com/audit) Audit your creations and collection, see transaction histories. **Teia trades not (yet) supported!**
 
@@ -63,17 +63,17 @@
 
 
 ## Giveaway Tools
-* [hic et dono](https://dono.xtz.tools/) by PureSpider - put giveaway OBJKTs up for people to collect only 1 edition per wallet.
+* [hic et dono](https://dono.xtz.tools/) by [PureSpider](https://twitter.com/PureSpider) - put giveaway OBJKTs up for people to collect only 1 edition per wallet.
 
-* [Giveaway tool](https://nftbiker.xyz/giveaway) by NFTBiker - This tool allow you to transfer 1 edition of a token you own in your wallet to multiples wallets.
+* [Giveaway tool](https://nftbiker.xyz/giveaway) by [NFTBiker](https://twitter.com/NFTBiker)  - This tool allow you to transfer 1 edition of a token you own in your wallet to multiples wallets.
 
-* [FA2 token batch sender](https://batch.xtz.tools) by [@purespider](https://twitter.com/PureSpider) - Makes it a lot easier to send lots of tokens to many people at once - no more waiting for your wallet to confirm transactions one by one
+* [FA2 token batch sender](https://batch.xtz.tools) by [PureSpider](https://twitter.com/PureSpider) - Makes it a lot easier to send lots of tokens to many people at once - no more waiting for your wallet to confirm transactions one by one
 
 ## IPFS Pinning
 
 * [Hicetnunc IPFS Pinning](https://gist.github.com/mattdesl/47f4ea12ea131eed8401bdacf95a1f47) by Matt DesLauriers
 
-* [Pinning tool](https://nftbiker.xyz/pin?follow=all&type=1&wallet=tz1MrSstDn96CnAKvmnfNspVXpqZKX1moKdx) by NFTBiker
+* [Pinning tool](https://nftbiker.xyz/pin?follow=all&type=1&wallet=tz1MrSstDn96CnAKvmnfNspVXpqZKX1moKdx) by [NFTBiker](https://twitter.com/NFTBiker) 
 
 * [Running IPFS node to pin content](https://twitter.com/antic/status/1374417104489697283?s=20) by Adam Eivy
 
@@ -83,7 +83,7 @@
 
 ### Shortlink/sharing Services
 
-* Share your OBJKT link with image preview on social media, just replace your OBJKT ID by @PureSpider ```http://objkt.link/OBJKTID```
+* Share your OBJKT link with image preview on social media, just replace your OBJKT ID by [PureSpider](https://twitter.com/PureSpider) ```http://objkt.link/OBJKTID```
 
 The following services provide shortlinks to hicetnunc creation pages:
 
@@ -95,7 +95,7 @@ The following services provide shortlinks to hicetnunc creation pages:
 
 * [A hic et nunc gallery tool](https://hexpo.andreasrau.eu/), made by Andreas Rau
 
-* [A gallery for your HEN collection, just connect your wallet.](https://hen-gallery.herokuapp.com/) by @PureSpider
+* [A gallery for your HEN collection, just connect your wallet.](https://hen-gallery.herokuapp.com/) by [PureSpider](https://twitter.com/PureSpider)
 
 * [Digital Frame Maker](https://primitive-objkts.gimmix.org/) by [shahruz](https://github.com/shahruz). [[src]](https://github.com/gimmix-org/primitive-objkts) [[github]](https://github.com/gimmix-org/primitive-objkts)
 
@@ -112,13 +112,13 @@ This can be combined with Hic et Nunc API CDK to fetch and generate thumbs from 
 
 * [copyminter.xyz](https://copyminter.xyz/) contains various tools to find copyminters and check reasons for restrictions.
 
-* [Banned artworks](https://nftbiker.xyz/ban) by NFTBiker - check for restricted/banned artworks in your or any other wallet
+* [Banned artworks](https://nftbiker.xyz/ban) by [NFTBiker](https://twitter.com/NFTBiker)  - check for restricted/banned artworks in your or any other wallet
 
 ## Marketplace Statistics
 
 * [Tezos NFT market activity Dashboard](https://public.tableau.com/app/profile/nft.reporter/viz/HENActivityDashboard/Overview) by [Tezos NFT Reporter](https://twitter.com/HENFT_Reporter)
 
-* [Tezos Marketplace Statistics](https://nftbiker.xyz/stats/marketplace?follow=all&type=1) by NFTBiker
+* [Tezos Marketplace Statistics](https://nftbiker.xyz/stats/marketplace?follow=all&type=1) by [NFTBiker](https://twitter.com/NFTBiker) 
 
 ## Misc
 
