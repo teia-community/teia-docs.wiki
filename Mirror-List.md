@@ -71,9 +71,16 @@ _Manitcors testing copy of teia_
 
 ## Trusted hicetnunc spin-offs
 
+### HIC.AF
+_Alternative Marketplace UI for OBJKTs with extended funcionality_
+- URL: https://hic.af/
+- Maintainer: [Gwendall](https://twitter.com/gwendall) 
+- Indexer: Can be Choosen (Teia swaps not yet supported)
+
+### Henext
 - https://www.henext.xyz/
-- https://hic.af/
-- tbc
+
+### tbc
 
 
 
