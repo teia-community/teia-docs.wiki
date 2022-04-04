@@ -16,11 +16,7 @@
 
 * [Hen Radio](https://hen.radio/) Browse and enjoy music NFTs minted on Teia/Hicetnunc. By working group 7.2 with @__orderandchaos , during the first Hicathon. Supports MP3, WAV, and OGG. Can be embedded into any websites. **Teia swaps not yet supported!**
 
-* [Discovery Tool](https://projects.stroep.nl/hicetnunc/v2/#discover) by Mark Knol **Teia swaps not (yet) supported!**
-
-* [Filter by tags](https://projects.stroep.nl/hicetnunc/v2/#tags) by Mark Knol **Teia swaps not (yet) supported!**
-
-* [Top creators](https://projects.stroep.nl/hicetnunc/v2/#creators) by Mark Knol **Teia swaps not (yet) supported!**
+* [Discovery Tool](https://projects.stroep.nl/hicetnunc/v2/#discover), [Filter by tags](https://projects.stroep.nl/hicetnunc/v2/#tags) and [Top creators](https://projects.stroep.nl/hicetnunc/v2/#creators)by Mark Knol **Teia swaps not (yet) supported!**
 
 * [Discover OBJKTs by price tiers](https://hicetnunc.miketyka.com) by Mike Tyka **Teia swaps not (yet) supported!**
 
