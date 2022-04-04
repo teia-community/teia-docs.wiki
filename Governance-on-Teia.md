@@ -52,6 +52,8 @@ Smart contract developer [Jagracar](https://twitter.com/jagracar) currently lead
 
 code: https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoToken.py
 
+BCD (testnet): https://better-call.dev/ithacanet/KT1PA5vDBff1Tg7sSe8Xehmz3RbknWA4NJTX/storage
+
 A basic FA2 token contract, similar to hDAO, with some extra improvements:
 
 It takes the idea of balance checkpoints fron the [kolibri DAO token](https://governance.kolibri.finance/) implementation. With that we can know exactly the token balance of a given wallet at a given block level. Thanks to that it's not necessary to transfer the tokens to the DAO contract to avoid double voting: The DAO contract simply asks the DAO token contract how many tokens had the wallet that it's voting at the moment when the proposal was created. The DAO token contract returns the exact balance and that is used to calculate the vote weight. This is good, because we will have several proposals running at the same time. It would have created problems if we had to transfer the tokens to the DAO contract to vote. We wouldn't be able to vote with those tokens in other proposals.
@@ -83,6 +85,8 @@ https://github.com/AnshuJalan/token-drop-template/tree/master/frontend
 
 code: https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoTreasury.py
 
+BCD (testnet): https://better-call.dev/ithacanet/KT1PV1BjjVZUfbw79YJG3sPuHWQbAPNPan3i/storage
+
 This is the contract that will own the tezos coming from the Teia marketplace and donations and the DAO tokens that have not been claimed and/or are part of the reserve for future use.
 
 The only account that could interact with the DAO treasury is the DAO governance contract (see bellow). Any transfer of tez or tokens need to be approved by the DAO.
@@ -100,6 +104,8 @@ Representatives votes are associated to the "community" and not the representati
 ### DAO governance contract:
 
 code: https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoGovernance.py
+
+BCD (testnet): https://better-call.dev/ithacanet/KT1SpmiaEkwEg9Q7wsb8G6noEpM5xcRozror/storage
 
 This is the actual DAO. Here is where proposals are submitted, voted and executed. It contains references to the DAO token contract, the DAO treasury contract, the teia representatives contract and the DAO guardians and DAO admin multisigs.
 
@@ -133,11 +139,15 @@ As a safety measure, especially in the beginning when the DAO model is young and
 
 #### DAO Admin
 
+BCD (testnet): https://better-call.dev/ithacanet/tz1gnL9CeM5h5kRzWZztFYLypCNnVQZjndBN/operations
+
 The DAO admin figure will also be a teia multisig. The admin cannot create, vote, execute or cancel proposals, but it can modify the main DAO  governance parameters. It's a safety measure in case we choose some parameters that are not appropiate. For example, if we see that we start with a quorum that is too high, the admin can lower it to save time. By being able to modify the DAO parameters, the admin can also come into the rescue of the DAO. 
 
 For example, they could make proposals impossible to approve by setting the quorum or the supermajority to a extremelly high value.
 
 #### Guardian
+
+BCD (testnet):https://better-call.dev/ithacanet/KT1RCXoax1uuWDLrK5n1AzLJMgQbg4D5mmpi/storage
 
 The DAO guardian figure comes into action only in very special situations: When an attacker submits a proposal and manages to get enough votes to have it approved. 
 
