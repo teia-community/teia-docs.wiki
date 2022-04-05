@@ -130,7 +130,9 @@ example:
 
 ***
 **Reporting**
+
 - *wetransfer*  If you receive a link to download a suspicious file from wetransfer, they have a convoluted reporting system, but they will investigate if you report:
+
 "You can use this direct link: http://we.tl/support 
 
 Then select; Legal/Security > Suspicious Emails > Spam or Phishing
