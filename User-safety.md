@@ -119,10 +119,10 @@ example:
 ***
 ### The similar Domain scam
 
-Sometimes, scammers get domains that are similar to legit domains and buy google search ads to make them appear at the very top of the google search results. This was a huge thing around summer 2021 with kukai: scammers bought domains like kukkai.app, walletkukai.com, etc.
+Sometimes, scammers buy domains that are similar to legit domains and buy google ads to make them appear at the very top of the google search results. This was a huge thing around summer 2021 with kukai: Scammers bought domains like kukkai.app, walletkukai.com, etc.
 People that use google to acces the wallet websites where thinking they acessed the wallet website and synced/gave away their seed phrase to the imposter sites.
 
-again, the best practice here and in general is to bookmark the legit site and use the google serach very carefully when looking for any site that you want to sync/access your wallet from. especially google is very prone to those schemes. Adblockers and google alternatives like duckduckgo can reduce that rist, but of course not elimiate it completely.
+Again, the best practice here and in general is to bookmark the legit site and use the google search very carefully when looking for any site that you want to sync/access your wallet from. Especially google is very prone to suche schemes. Adblockers and google alternatives like duckduckgo can reduce that rist, but of course not elimiate it completely.
 
 example:
 
