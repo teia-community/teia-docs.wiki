@@ -1,4 +1,4 @@
-This page collects resources and guidelines for avoding scammers and common scam tactics. Currently an unbelievable amount of scams pop up everyday in the cryptosphere. Stay safe! 
+This page collects resources and guidelines for avoding scammers and common scam tactics. Currently an unbelievable amount of scams pop up everyday in the cryptosphere. Stay safe! If you come across a scam, help others and consider reporting it. See [reporting section](https://github.com/teia-community/teia-docs/wiki/User-safety/_edit#reporting) 
 
 # User Safety Guide
 
@@ -128,5 +128,12 @@ example:
 
 ![kukaiu](https://user-images.githubusercontent.com/97635650/161425949-1eb3d12e-4a95-44d9-8eea-2cc2c9c40269.png)
 
+***
+**Reporting**
+- *wetransfer*  If you receive a link to download a suspicious file from wetransfer, they have a convoluted reporting system, but they will investigate if you report:
+"You can use this direct link: http://we.tl/support 
 
+Then select; Legal/Security > Suspicious Emails > Spam or Phishing
+
+This will lead you to a form to report the details of the transfer and we will investigate further. If the transfer is found to be malicious, we will remove it from our servers. "
 
