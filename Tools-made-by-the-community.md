@@ -75,11 +75,9 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 ### Shortlink/sharing Services
 
-* Share your OBJKT link with image preview on social media, just replace your OBJKT ID by [PureSpider](https://twitter.com/PureSpider) ```http://objkt.link/OBJKTID```
+* [teia.link](https://teia.link/) by [playnft](https://twitter.com/playnft) by 1x1 - using ```http://objkt.link/OBJKTID``` will create a preview with the link on social media and shortens your objkt links (links to teia)
 
-The following services provide shortlinks to hicetnunc creation pages:
-
-* [teia.link](https://teia.link/) by [playnft](https://twitter.com/playnft) FREE
+* Share your OBJKT link with image preview on social media, just replace your OBJKT ID by [PureSpider](https://twitter.com/PureSpider) ```http://objkt.link/OBJKTID``` (will link to objkt.com)
 
 * [hetn.xyz](https://hetn.xyz) by [hetn.xyz](https://hetn.xyz) PAID
 
