@@ -23,4 +23,4 @@ Teia allows **gif, jpg, png, svg, mp4, webm, glb, mp3, wav, flac, pdf, html, md*
 
 **html** if coupled with script can be dangerous, […]
 
-**md ** is just a text file and should be safe.
+**md** is just a text file and should be safe.
