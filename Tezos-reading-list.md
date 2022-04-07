@@ -21,7 +21,7 @@ The writings and interviews of Marcelo Soria-Rodriguez   @msoriaro
 
 ### cryptofago  
 “Cryptofago is an art zine about NFT Brazilian artists.”    
-Portugeuse and English versions. Minted as a teia objkt. Detailed articles on selected artists. On issue 2 currently.
+Portuguese and English versions. Minted as a teia objkt. Detailed articles on selected artists. On issue 2 currently.
 
 ### https://teia.art/cryptofago
 
@@ -29,6 +29,7 @@ Portugeuse and English versions. Minted as a teia objkt. Detailed articles on se
 DeadPanZoom web-based interviews, blog, gallery etc
 
 **https://dpznft.com/**
+
 
 **Past productions and occasional outings**
 
