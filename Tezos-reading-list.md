@@ -1,0 +1,65 @@
+Want to read about art, find out more about the artists? Here’s a reading (and listening) list of current items as of April 2022. 
+
+# Reading:
+
+ ### The Tickle  
+expanding on artists through an ongoing magazine style PDF every Friday, minted on H=N/Teia as an objkt and also freely available to read. Already at issue 40, it started life as In The Tickle of Warhols Fruit and was one of the first. 
+
+Also with twitter spaces most Tuesdays (meet the artist) and Thursdays (meet this issue’s artists)
+
+**https://teia.art/thetickle**
+
+### i.illucid  
+The writings and interviews of Marcelo Soria-Rodriguez   @msoriaro
+
+**https://www.iillucid.com/**
+
+### Kaloh’s Newsletter  
+“I write about NFTs, crypto artists, Web 3.0, and everything in between.” Read online, subscribe at various levels, premium gives access to private Discord and NFT gifts.
+
+**https://www.kaloh.xyz/**
+
+### cryptofago  
+“Cryptofago is an art zine about NFT Brazilian artists.”    
+Portugeuse and English versions. Minted as a teia objkt. Detailed articles on selected artists. On issue 2 currently.
+
+### https://teia.art/cryptofago
+
+### dpznft.com       
+DeadPanZoom web-based interviews, blog, gallery etc
+
+**https://dpznft.com/**
+
+**Past productions and occasional outings**
+
+### @coNFersaTionS  
+interviews with artists via a series of questions on twitter. Archived on Instagram 
+
+### @LEVELzine  
+monthly zine, every 28th   (2 issues currently)
+
+**https://www.hicetnunc.xyz/levelzine**   
+
+
+
+### FXHash:
+
+
+
+---- 
+
+# casts 
+
+### The Swap 
+(was H=Nhour)   on twitter spaces    - WiseApe4 / @jesse_altman archived? 
+
+
+### @ArtcastTezos   
+Twitch and web    
+
+**https://twitter.com/ArtcastTezos**
+
+**https://tezos-artcast.xyz/**
+
+### Tickle twitter spaces 
+Tuesday and Thursday, as above
