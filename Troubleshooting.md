@@ -15,16 +15,16 @@ If the transaction shows on your wallet just wait until the site catches up.
 Read more here:
 https://medium.com/newyellow-crypto-notebook/is-hicetnunc-down-what-to-do-and-info-about-indexer-e2ae92c188be
 
-## A mp4 video doesn't get displayed properly/giving errors
+## A video doesn't get displayed properly/giving errors
 
-In most cases, this is due to codec incompatibility with your browser. 
+In most cases, this is due to codec incompatibility in browsers. 
 
-Unfortunaetly, A lot of browsers dont support the H.265 codec which is set as default output format by some software. If you want to mint mp4 files, we reccomend using the more **web compatible H.264 codec** for now. You can look up browser compatibility of codecs on https://caniuse.com/
+Unfortunaetly, A lot of browsers dont support the H.265 codec which is set as default output format by some software. If you want to mint mp4 files, we reccomend using the more **web compatible H.264 codec** for now. You can look up browser compatibility of codecs on [caniuse.com](https://caniuse.com/?search=video)
 
 ## My OBJKT is stuck on "metadata on queue"
 Please try swapping your objkt. The metadata issue gets fixed when you swap.
 
-## I'm using Firefox and I get the white page whenever I try to visit HEN or objkt
+## I'm using Firefox and I get the white page whenever I try to visit Teia/Hicetnunc or objkt.com
 Try clearing the browser's cache.
 
 ## Someone sent me an unsolicited OBJKT. What do I do?
