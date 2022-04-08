@@ -15,11 +15,11 @@ If the transaction shows on your wallet just wait until the site catches up.
 Read more here:
 https://medium.com/newyellow-crypto-notebook/is-hicetnunc-down-what-to-do-and-info-about-indexer-e2ae92c188be
 
-## I can't swap my collab piece
+## A mp4 video doesn't get displayed properly/giving errors
 
-Swapping from collab contracts doesnt work currently on teia.art due to the transition to the new marketplace contract - this issue will be fixed soon.
+In most cases, this is due to codec incompatibility with your browser. 
 
-For swapping objkts with collab contracts, please use the alternative mirror http://teia.rocks to swap onto the old v2 contract - your swaps will then also appear on http://teia.art 
+Unfortunaetly, A lot of browsers dont support the H.265 codec which is set as default output format by some software. If you want to mint mp4 files, we reccomend using the more **web compatible H.264 codec** for now. You can look up browser compatibility of codecs on https://caniuse.com/
 
 ## My OBJKT is stuck on "metadata on queue"
 Please try swapping your objkt. The metadata issue gets fixed when you swap.
