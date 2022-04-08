@@ -18,7 +18,7 @@ The address of the marketplace contract.
 
 Frontends should check this property when they want to differentiate how to handle a certain swap. The new teia marketplace contract has the address: `KT1PHubm9HtyQEJ4BBpMTVomq6mhbfNZ9z5w`
 
-### OPID
+### Operation ID (OPID)
 
 The unique id of the transaction operation, received from the TzKT indexer, which was responsible for the swap creation. 
 
