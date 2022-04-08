@@ -1,4 +1,6 @@
-`api.hicdex.com` is currently not supporting the Teia marketplace contract, so if you are running/building a community tool and want to support teia swaps, you will need to switch to an indexer that supports the Teia marketplace (i.e. teztools indexer `api.teia.art`) and update your code.
+`api.hicdex.com` is currently not supporting the Teia marketplace contract, so if you are running/building a community tool and want to support teia swaps, you will need to switch to an indexer that supports the Teia marketplace and update your code.
+
+An option for that is `teztools` indexer `api.teia.art` (graphql: https://api.teia.art/v1/graphql)
 
 
 ## Indexer changes 
