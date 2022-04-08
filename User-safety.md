@@ -40,7 +40,9 @@ For all of these, you are safest to ignore them (and report their tweet etc) and
 ### Fake Art comission 
 
 >“I want you to make art for my daughter/aunt/wife”  
+
 or
+
 > "We are an international smartphone company and want to start a NFT project, we really like your art want you to do a few paid artworks for us in our style" 
 
 They will send you a link or file to view their sketches. 
