@@ -14,7 +14,9 @@ You can use the telegram notification bot or Cryptonoises bot that we have liste
 Please see [Editing your profile](https://github.com/teia-community/teia-docs/wiki/Edit-your-profile)
 
 ## What video formats/codecs are supported?
-We recommend mp4, although you can mint webm, mov, and ogv. H.265 codec is not supported, we recommend H.264.
+We recommend mp4 (with a H.264 codec), although you can mint webm, mov, and ogv. 
+
+The H.265 codec for mp4 is currently [not supported by many browsers](https://caniuse.com/?search=h265), we recommend using the widely compatible  H.264 codec or checking out [other codecs' browser compatibilities](https://caniuse.com/) before minting/swapping. 
 
 ## Are there any file-size limits for objkts I mint?
 Yes, currently (March 2022) the file size limit is 100MB. Some have noted problems uploading files above 80MB but this is not confirmed.
