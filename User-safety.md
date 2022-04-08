@@ -39,17 +39,18 @@ For all of these, you are safest to ignore them (and report their tweet etc) and
 ***
 ### Fake Art comission 
 
->“I want you to make art for my daughter/aunt/wife”   
+>“I want you to make art for my daughter/aunt/wife”  
+or
+> "We are an international smartphone company and want to start a NFT project, we really like your art want you to do a few paid artworks for us in our style" 
 
 They will send you a link or file to view their sketches. 
 
-This is an attempt to get your seed phrase or other access to your wallet
+This is an attempt to get your computer infected with malware to get your seed phrase or other access to your wallet.
 
 example:
 
 <img width="450" alt="Fake comission message" src="https://user-images.githubusercontent.com/97635650/161391549-c0074945-0a55-43a2-92fc-223604554c46.JPG">!
 
-more examples: https://twitter.com/AgiHtg/status/1509945127887773698?s=20&t=hbTO9q6_1U4cearoE4fECQ
 ***
 ## Copyright Infringement notice
 
