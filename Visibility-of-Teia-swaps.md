@@ -55,9 +55,9 @@ The dev teams of both teia.art and objkt.com are working on implementing each ot
 #### your listing prices will appear on:
 - teia.art
 - nftbiker.xyz/ (live feed and other tools)
+- Objkt.com
 
 #### coming soon: 
-- objkt.com
 - hic.af
 
 #### tbd
@@ -69,15 +69,13 @@ The dev teams of both teia.art and objkt.com are working on implementing each ot
 
 #### your listings will appear on:
 - teia.art
-- nftbiker.xyz/ (live feed and other tools)
+- nftbiker.xyz (live feed and other tools)
 - hic.af
-- objkt.com (objkt.com plans to no longer show hicetnunc swaps in the future)
+- objkt.com (objkt.com plans to no longer show hicetnunc from April 16th 2022)
 
 ### if you swap on *objkt.com* 
 
 #### your listings will appear on
 - objkt.com
-- nftbiker.xyz/ (live feed and other tools)
-
-#### Coming soon
 - teia.art
+- nftbiker.xyz (live feed and other tools)
