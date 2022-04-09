@@ -13,7 +13,7 @@ The sale of an NFT and resulting fees can be independent of where this NFT was c
 
 ## Cross-platform compatibility
 
-Here is a [compatibility sheet](https://docs.google.com/spreadsheets/d/11xbk3V2SfdpSSSGfkz3Tr3I2ikPEaOFAX8khX4zDvhA/edit?usp=sharing) of cross-platform NFT compatibility documented by community member [crdng](https://twitter.com/crcdng).
+Here is a [compatibility sheet](https://docs.google.com/spreadsheets/d/11xbk3V2SfdpSSSGfkz3Tr3I2ikPEaOFAX8khX4zDvhA/edit?usp=sharing) of cross-platform NFT compatibility (**visibility** of tokens) documented by community member [crdng](https://twitter.com/crcdng).
 
 Free choice of many marketplaces is good for users, but it poses a challenge for service providers who typically charge all their fees during the sale step*. This means that only the provider of the listing contract receives the platform fees. This is usually the same platform that the NFT was minted and displayed on, but as Teia gets its own contracts, Versum prepares to index more tokens and Objkt.com being the biggest aggregator of all, it becomes complicated. 
  
@@ -28,29 +28,27 @@ This means, [marketplace fees](https://github.com/teia-community/teia-docs/wiki/
 
 The hicetnunc v2 marketplace contract directs the platform fees of objkts traded through it to crzypatchwork. from crzypatchworks discord statements (already deleted) it looks like he doesn't plan for hicetnunc.xyz/.art to support other marketplace contracts than v2.
 
-teia.art will keep on supporting the hicetnunc v2 swapping contract for now so that the users don’t have to reswap everything to be listed on teia but new swaps on teia will be created onto the new teia smartcontract.
+teia.art will keep on supporting the hicetnunc v2 swapping contract for the foreseeable future but new swaps on teia will be created onto the new teia smartcontract.
 
 >Teia will keep on using hicetnuncs OBJKT minting contract for the time being. that means the OBJKTs minted on teia will show up on all marketplaces that show hicetnunc OBJKTs (i.e. hicetnunc.xyz, objktcom, rarible, hic.af, etc) this won't change no matter which platform supports which swapping contract. This article is only about which “listings/swaps” will appear on which site.
 
-## why does my swap (=listing price) not show up on hicetnunc/objkt.com/...?
+## why does my swap (=listing price) not show up on hicetnunc/hic.af...?
 
-In order for those swaps to appear on other marketplaces like objkt.com, hicetnunc, hic.af, those marketplace need to support and index the Teia  swaps. This means the marketplaces and community tools need to [change their indexers](https://github.com/teia-community/teia-docs/wiki/Indexer-changes-for-Teia) and adjust their UI a bit and is up to the marketplace owner(s) to decide which swaps they want to index.
+In order for those swaps to appear on other marketplaces like hicetnunc, hic.af, those marketplace need to support and index the Teia swaps. This means the marketplaces and community tools need to [change their indexers](https://github.com/teia-community/teia-docs/wiki/Indexer-changes-for-Teia) and adjust their UI a bit and is up to the marketplace owner(s) to decide which swaps they want to index.
 
 >if a marketplace X supports the swapping contract of marketplace Y, it means that OBJKTs swapped for trade on the marketplace Y contract will be also tradeable on marketplace X and even though the token got traded on marketplace X the fees will go to marketplace Y (if bought through the Y contract)
 
-for example: currently objktcom support hicetnuncs v2 marketplace contract but the hicetnunc.xyz marketplace does not support objktcoms swapping contract, meaning: swaps from hicetnunc show up and are tradeable at objktcom but hicetnunc OBJKTs swapped on objktcom can’t be traded on hicetnunc.xyz.
-
 The Teia community is currently in touch with other marketplaces that list OBJKT tokens. The general idea is to mutually show swaps from other marketplaces. The OBJKT pages at Teia could become a place where collectors can find all the listing prices from different marketplaces and compare all the available listing prices. We are currently in the process of negotiating with other marketplaces and putting the options we have to a vote.
 
-## Objktcom and Teia will support each others swaps
+## Objktcom and Teia now support each others swaps
 
 In the recent [community vote for mutual Teia/objkt.com listings](https://vote.hencommunity.quest/vote/QmPDYWmGdxae8gUxqiPa4rkuQCc8P6sggLvUi5HQrrCzug) the Teia community decided that it wants to show swaps done on objktcom on teia.art as long as objktcom supports teia swaps.
-
-The dev teams of both teia.art and objkt.com are working on implementing each others swaps. Objktcom also told us they have decided to stop showing the old hicetnunc v2 swaps on their marketplace once the Teia swaps are supported on objkt.com.
+Since March 9th, 2022 mutual swap support for teia and objktcom is live
 
 ## which marketplace currently supports which swaps?
 
 ### If you swap on *Teia.art* 
+(Note that currently **collab contract swaps** done on teia are still happening on hicetnunc v2 marketplace contract due to technical reasons.)
 
 #### your listing prices will appear on:
 - teia.art
