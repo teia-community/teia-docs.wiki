@@ -38,6 +38,9 @@ In order for those swaps to appear on other marketplaces like hicetnunc, hic.af,
 
 >if a marketplace X supports the swapping contract of marketplace Y, it means that OBJKTs swapped for trade on the marketplace Y contract will be also tradeable on marketplace X and even though the token got traded on marketplace X the fees will go to marketplace Y (if bought through the Y contract)
 
+![FP8F3-7aQAAayeu](https://user-images.githubusercontent.com/97635650/162614253-3caf6e3b-bbf9-484b-bdb3-b21d1aa927e1.jpg)
+
+
 The Teia community is currently in touch with other marketplaces that list OBJKT tokens. The general idea is to mutually show swaps from other marketplaces. The OBJKT pages at Teia could become a place where collectors can find all the listing prices from different marketplaces and compare all the available listing prices. We are currently in the process of negotiating with other marketplaces and putting the options we have to a vote.
 
 ## Objktcom and Teia now support each others swaps
