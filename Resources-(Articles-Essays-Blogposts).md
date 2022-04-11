@@ -36,6 +36,7 @@
 
 ### Henexploit/AMA
 * [The AMA recording](https://www.youtube.com/watch?v=8iGMIxTap7A) on youtube and [Full transcript](https://xandermerricks.medium.com/hicetnunc-ama-transcript-bc50538f83ba) by Xander Merricks
+* [Summary of the AMA](https://docs.google.com/document/d/11OpPWgba8FWTYz8Lw9MhmlKoY1-zYXBjN0J_aHgsQHI/edit) by Matheus Squiera
 * [What can be exploited, will be exploited](https://objkt.com/asset/hicetnunc/156488) Objkt minted by the henexploiter disclosing the exploit
 * [Hic Et Nunc AMA — The Good, the bad and the ugly](https://matheussiq8.medium.com/hic-et-nunc-ama-the-good-the-bad-and-the-ugly-a241c922b2d2) by Matheus Siqueira
 * [Post AMA comment article](https://thearchivesdiscussions.medium.com/hic-et-nunc-1st-ama-2701f51863ce) by Mitch & Murray
