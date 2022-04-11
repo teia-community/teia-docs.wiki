@@ -34,7 +34,7 @@
 * [Not Another JPEG](https://www.plummerfernandez.com/works/not-another-jpeg/) by M Plummer-Fernández
 * [hic et nunc and friends x VerticalCrypto](https://youtu.be/ybuT_aPU5Cg)
 
-### henexploit/AMA
+### Henexploit/AMA
 * [The AMA recording](https://www.youtube.com/watch?v=8iGMIxTap7A) on youtube and [Full transcript](https://xandermerricks.medium.com/hicetnunc-ama-transcript-bc50538f83ba) by Xander Merricks
 * [What can be exploited, will be exploited](https://objkt.com/asset/hicetnunc/156488) Objkt minted by the henexploiter disclosing the exploit
 * [Hic Et Nunc AMA — The Good, the bad and the ugly](https://matheussiq8.medium.com/hic-et-nunc-ama-the-good-the-bad-and-the-ugly-a241c922b2d2) by Matheus Siqueira
