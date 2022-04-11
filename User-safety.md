@@ -146,8 +146,15 @@ This will lead you to a form to report the details of the transfer and we will i
 
 ***
 
-## External resources
+## External resources  (various blockchains)
 
 - ### [Tezos Foundation](https://tezos.foundation/security/known-scams/) 
 has a list of known scam domains that try to impersonate real domains. Check here if you are suspicious about a domain (and look carefully at the spelling eg  kuaki, kukkai, kuakkai are *not* domain names for kukai wallet)
 
+- ### [https://twitter.com/nftscamalert](https://twitter.com/nftscamalerts)
+An occasionally updated twitter thread of scams
+
+- ### [WorldNFTNews scam stories](http://worldnftnews.com/category/scams/)
+NFT news site; category: scams
+
+- ### [Norton - general overview of 10 common NFT scams](https://us.norton.com/internetsecurity-online-scams-nft-scams.html)
