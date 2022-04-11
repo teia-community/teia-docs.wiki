@@ -144,3 +144,8 @@ Then select; Legal/Security > Suspicious Emails > Spam or Phishing
 
 This will lead you to a form to report the details of the transfer and we will investigate further. If the transfer is found to be malicious, we will remove it from our servers. "
 
+***
+** External resources
+
+-- ### [Tezos Foundation](https://tezos.foundation/security/known-scams/) has a list of known scam domains that try to impersonate real domains. Check here if you are suspicious about a domain (and look carefully at the spelling eg  kuaki, kukkai, kuakkai are *not* domain names for kukai wallet)
+
