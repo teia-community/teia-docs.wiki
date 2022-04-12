@@ -1,6 +1,13 @@
 ## My profile isn't loading
 If you are using [Tezos Profiles](https://tzprofiles.com/), it might take some time for the profile to be activated.
 
+## I cant create a new collab contract/see my newly created collab contract
+
+Since the Ithaca 2 Tezos uprgade (April 1st, 2022), the Collab contract creation unfortunately doesn't work anymore.
+This only affecting the creation of new collab contracts, old contracts are fully funcional.
+
+The collab/smart contract/indexer team is currently working on fixing the issue. Please be patient until the issue is fixed.
+
 ## I just minted an OBJKT and it's not showing in my assets
 It usually takes a few minutes for a new mint to show in your list of creations. If the mint doesn't show after that time, there might be an issue with the indexer and you would need to wait for that to be resolved. Until the indexer is fixed, the marketplace will display old data.
 
