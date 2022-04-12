@@ -68,6 +68,7 @@ _Manitcors testing copy of teia_
 - Indexer: Manitcors hicetnunc instance of hicdex (Teia swaps not supported)
 - Copy of hicetnunc.xyz UI and funcionality
 
+https://hicetnunc.tez.page/
 
 ## Trusted hicetnunc spin-offs
 
