@@ -22,7 +22,7 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 * [Objkts explorer: Stats and RT feeds from hicetnunc's contract](https://objkts.xyz/) by @branksypop **currently down it seems**
 
 ## Batch operations (Swap, Cancel, Send)
-* [Order and Chaos tools](https://tools.orderandchaos.xyz/) by @__orderandchaos
+* [Order and Chaos tools](https://tools.orderandchaos.xyz/) by [@__orderandchaos](https://twitter.com/__orderandchaos)
  Older tool but now swaps on teia.art.   "Now swaps on Teia instead of H=N.  So… if you still have H=N swaps you could batch cancel, then batch swap on Teia"  The tool also allows you to select multiple from one wallet and send to another wallet.
 
 
