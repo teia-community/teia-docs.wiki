@@ -13,7 +13,8 @@ currently collab contract swaps on teia.art will still be onto hicetnunc v2 mark
 
 ## infra cost donations
 
-The estimated expense to keep the platform running is $1,350USD per month, and about $1,650USD remaining for one off expenses plus some expected amounts for legal and registration costs.
+The estimated expense to keep the platform running is $1,350USD per month, 
+plus some expected amounts for legal and registration costs.
 
 To find out more about the expected monthly and one time expenses that will help to keep Teia operational, take a look at the [Teia Notion finances](https://www.notion.so/Finances-c15bd7bcf7ec4a67af13d7e162dc39bb) section. Currently there are no allocations for wages for any Teia community individuals, at this stage everyone is volunteering their time and energy.
 
