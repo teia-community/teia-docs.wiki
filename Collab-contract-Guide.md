@@ -1,4 +1,4 @@
-## DISCLAIMER: Creation of new contracts currently not available
+## DISCLAIMER: Creation of new collab contracts currently not available
 
 Since the Ithaca 2 Tezos uprgade (April 1st, 2022), the Collab contract creation unfortunately doesn't work anymore.
 This only affecting the creation of new collab contracts, old contracts are fully funcional.
