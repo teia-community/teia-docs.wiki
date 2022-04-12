@@ -86,7 +86,7 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 ## Gallery Tools
 
-* [A hic et nunc gallery tool](https://hexpo.andreasrau.eu/), made by Andreas Rau
+* [Hexpo](https://hexpo.andreasrau.eu/) by [Andreas Rau](https://twitter.com/andreasrau_eu) - An OBJKT Token gallery tool
 
 * [A gallery for your HEN collection, just connect your wallet.](https://hen-gallery.herokuapp.com/) by [PureSpider](https://twitter.com/PureSpider)
 
