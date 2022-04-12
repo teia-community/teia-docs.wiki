@@ -13,7 +13,7 @@ _Official Main Teia mirror_
 _Main alternative mirror_
 - URL: https://teia.rocks/
 - Maintainer: [Zir0h](https://twitter.com/Zir0h)
-- Indexer: api.teia.rocks (hicdex instance run by Zir0h)
+- Indexer: `api.teia.rocks` (hicdex instance run by Zir0h)
 - exact copy of teia.art UI and funcionality
 - Set up without any geoblocking
 ***
