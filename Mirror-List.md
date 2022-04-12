@@ -17,6 +17,13 @@ _Main alternative mirror_
 - exact copy of teia.art UI and funcionality
 - Set up without any geoblocking
 ***
+### hicetnunc.miami
+_Alternative spin to the classic hicetnunc UI with added functionality_
+- Maintainer: https://twitter.com/tezosmiami
+- URL: https://www.hicetnunc.miami/
+- Indexer: `api.teia.art` (Manitcors teia instance of hicdex)
+- does not support teia swaps but adds mouseover info, collab contract support, background colors, links to other ecosystem places
+
 ### hen.nftbiker.xyz
 - URL: https://hen.nftbiker.xyz/
 - Maintainer: NFTbiker
