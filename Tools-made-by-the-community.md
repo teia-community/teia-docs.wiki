@@ -88,16 +88,17 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 * [Hexpo](https://hexpo.andreasrau.eu/) by [Andreas Rau](https://twitter.com/andreasrau_eu) - An OBJKT Token gallery tool
 
-* [A gallery for your HEN collection, just connect your wallet.](https://hen-gallery.herokuapp.com/) by [PureSpider](https://twitter.com/PureSpider)
-
-* [Digital Frame Maker](https://primitive-objkts.gimmix.org/) by [shahruz](https://github.com/shahruz). [[src]](https://github.com/gimmix-org/primitive-objkts) [[github]](https://github.com/gimmix-org/primitive-objkts)
+* [Digital Frame Maker](https://primitive-objkts.gimmix.org/) by [shahruz](https://github.com/shahruz). [(source on github)](https://github.com/gimmix-org/primitive-objkts)
 
 * [Hic et Nunc API CDK](https://github.com/OrderAndCh4oS/hicetnunc-api-cdk) by [orderandchaos](https://twitter.com/__orderandchaos) (trimmed-down API for fetching wallet and objkt data from the blockchain with conseiljs, intended for use by Galleries.)
 
 * [Generate Thumbs and Upload to S3](https://github.com/OrderAndCh4oS/hicetnunc-generate-thumbs-and-upload-to-s3) By [orderandchaos](https://twitter.com/__orderandchaos)
 This can be combined with Hic et Nunc API CDK to fetch and generate thumbs from a given set of wallet ids and upload them to S3. 
 
-* [objkts.gallery](https://objkts.gallery) by @ishacbertran. Creates a beautiful slideshow gallery from a list of OBJKTs.
+
+* [Hen-Gallery](https://hen-gallery.herokuapp.com/) by [PureSpider](https://twitter.com/PureSpider) - A gallery for your OBJKT collection, just connect your wallet. **did not work on check**
+
+* [objkts.gallery](https://objkts.gallery) by @ishacbertran. Creates a beautiful slideshow gallery from a list of OBJKTs. **didnt work on check**
 
 * [Hicetnunc Collection Generator](https://github.com/tarwin/hicetnunc-collection-generator) github by @tarwin generates offline thumbs and a gallery  (Tested only on OSX) **Last update: June 2021**
 
