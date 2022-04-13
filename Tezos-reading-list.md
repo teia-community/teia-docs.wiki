@@ -23,7 +23,7 @@ The writings and interviews of Marcelo Soria-Rodriguez   @msoriaro
 "The new online magazine that seeks to drive critical conversation about art on the blockchain."
 
 Artnome initiated venture with quality articles on art, artists, interviews. Join the newsletter
-[https://www.rightclicksave.com/]{https://www.rightclicksave.com/}
+**https://www.rightclicksave.com/**
 
 ### cryptofago  
 “Cryptofago is an art zine about NFT Brazilian artists.”    
