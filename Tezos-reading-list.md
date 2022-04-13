@@ -19,6 +19,12 @@ The writings and interviews of Marcelo Soria-Rodriguez   @msoriaro
 
 **https://www.kaloh.xyz/**
 
+### Right Click Save
+"The new online magazine that seeks to drive critical conversation about art on the blockchain."
+
+Artnome initiated venture with quality articles on art, artists, interviews. Join the newsletter
+[https://www.rightclicksave.com/]{https://www.rightclicksave.com/}
+
 ### cryptofago  
 “Cryptofago is an art zine about NFT Brazilian artists.”    
 Portuguese and English versions. Minted as a teia objkt. Detailed articles on selected artists. On issue 2 currently.
