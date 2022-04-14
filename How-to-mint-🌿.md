@@ -9,7 +9,9 @@ If you mint NFTs on Teia we expect you to respect the [Core Values](https://gith
 
 _**Copyminting** is the act of taking another's work and minting it as your own. It also includes the act of minting the same work twice, either on the same or separate platforms/blockchains. Your account will get restricted if you do this._
 
-**Please note that minting the same media file twice leads to an account restriction! if you made a mistake and want to re-mint your OBJKT, make sure to burn the old one first!** [(How to burn)](https://github.com/teia-community/teia-docs/wiki/How-to-burn-%F0%9F%94%A5)
+**Please note that minting the same media file twice, even accidentally leads to an account restriction! if you made a mistake and want to re-mint your OBJKT, make sure to burn the old one first!** [(How to burn)](https://github.com/teia-community/teia-docs/wiki/How-to-burn-%F0%9F%94%A5)
+
+** If your account gets restricted check [how to unrestrict](https://objkt.com/asset/KT1XcFQv9EB2hoT484Cv58S2MvyMGX4C9TJq/1) it. **
 
 ## Step by step guide
 
