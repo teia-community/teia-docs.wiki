@@ -25,6 +25,9 @@ The writings and interviews of Marcelo Soria-Rodriguez   @msoriaro
 Artnome initiated venture with quality articles on art, artists, interviews. Join the newsletter
 **https://www.rightclicksave.com/**
 
+### Gatherart
+**https://gatherart.org/**
+
 ### cryptofago  
 “Cryptofago is an art zine about NFT Brazilian artists.”    
 Portuguese and English versions. Minted as a teia objkt. Detailed articles on selected artists. On issue 2 currently.
