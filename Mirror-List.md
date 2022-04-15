@@ -19,7 +19,7 @@ _Main alternative mirror_
 ***
 ### hen.nftbiker.xyz
 - URL: https://hen.nftbiker.xyz/
-- Maintainer: NFTbiker
+- Maintainer: [NFTbiker](https://twitter.com/NFTBiker)
 - Indexer: `api.teia.art` (Manitcors teia instance of hicdex)
 ***
 ### teia.teztools.io
