@@ -42,6 +42,7 @@ DeadPanZoom web-based interviews, blog, gallery etc
 
 ### Mina
 Art magazine about the work of women artists, focusing on photography and visual arts
+
 **https://teia.art/collab/mina.artmag**
 
 
@@ -63,11 +64,13 @@ monthly zine, every 28th   (2 issues currently)
 
 ### fxTender
 "Extraordinary feats in generative art" selected by the Tender team
+
 **https://fxtender.art**
 
 
 ### Minted Out
 an fxHash focused generative art magazine
+
 **http://mintedout.com**
 
 ---- 
