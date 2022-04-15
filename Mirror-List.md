@@ -68,6 +68,13 @@ _community mirror set up around hicetnuncs discontinuation_
 - URL: https://hen.hicathon.xyz/
 - Maintainer: Dead Pixel
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
+- mirror created around the hicetnunc discontinuation, copy of hicetnunc.xyz
+***
+### glry.art
+- URL: https://glry.art/
+- Maintainer: [glryxyz](https://twitter.com/glryxyz)
+- Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
+- mirror created around the hicetnunc discontinuation, copy of hicetnunc.xyz
 ***
 ### hen.teztools.io
 _Manitcors testing copy of teia_
