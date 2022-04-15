@@ -25,8 +25,8 @@ _Main alternative mirror_
 ### teia.teztools.io
 _Manitcors testing copy of teia_
 - URL: https://teia.teztools.io/
-- Maintainer: `api.teia.art` (Manitcors teia instance of hicdex)
-- Indexer: Manitcors instances of hicdex
+- Maintainer: Manitcor
+- Indexer: `api.teia.art` (Manitcors teia instance of hicdex)
 ***
 ### teia.gltch.tech
 _experimental UI mirror_
