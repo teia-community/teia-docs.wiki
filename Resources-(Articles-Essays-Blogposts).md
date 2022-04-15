@@ -13,6 +13,7 @@
 ## Articles about NFT art
 * [WAGMI: an awkward dance of art and crypto](https://hart-magazine.be/artikels/wagmi-an-awkward-dance-of-art-and-crypto) by Alexandra Crouwers
 * [NFT reading list](https://github.com/i3games/nft-reading-list) by crdng
+* [X-TALK: NFTs and the Metaverse]( https://www.youtube.com/watch?v=E6W1uGoFhAs) by crdng - Introduction to NFT on the Tezos ecosystem (April 2022)
 ***
 
 ## Tech Articles
