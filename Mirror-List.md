@@ -41,7 +41,7 @@ _experimental UI mirror_
 
 ### hicetnunc.xyz/hicetnunc.art
 _Official hicetnunc site_
-- Maintainer: crzypatchwork/Manitcor of [Teztools](https://twitter.com/TezTools)
+- Maintainer: [hicetnunc2000 lab](https://twitter.com/hicetnunc2000)
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
 ***
 ### hecticnun.xyz
@@ -77,7 +77,7 @@ _Manitcors testing copy of teia_
 ***
 ### hicetnunc.tez.page
 - URL: https://hicetnunc.tez.page/
-- Maintainer: hicetnunc2000lab
+- Maintainer: [hicetnunc2000 lab](https://twitter.com/hicetnunc2000)
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
 
 ## Trusted hicetnunc spin-offs
