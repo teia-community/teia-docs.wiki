@@ -11,9 +11,11 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 * [here or there](https://here-or-there.glitch.me/) a visual map of all OBJKTs by Quasimondo
 
+***
+
 * [Hen Radio](https://hen.radio/) Browse and enjoy music NFTs minted on Teia/Hicetnunc. By working group 7.2 with [orderandchaos](https://twitter.com/__orderandchaos) , during the first Hicathon. Supports MP3, WAV, and OGG. Can be embedded into any websites. **Teia swaps not yet supported!**
 
-* [Discovery Tool](https://projects.stroep.nl/hicetnunc/v2/#discover), [Filter by tags](https://projects.stroep.nl/hicetnunc/v2/#tags) and [Top creators](https://projects.stroep.nl/hicetnunc/v2/#creators)by Mark Knol **Teia swaps not (yet) supported!**
+* [Discovery Tool](https://projects.stroep.nl/hicetnunc/v2/#discover), [Filter by tags](https://projects.stroep.nl/hicetnunc/v2/#tags) and [Top creators](https://projects.stroep.nl/hicetnunc/v2/#creators) by Mark Knol **Teia swaps not (yet) supported!**
 
 * [Discover OBJKTs by price tiers](https://hicetnunc.miketyka.com) by Mike Tyka **Teia swaps not (yet) supported!**
 
@@ -24,20 +26,22 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 * [Objkts explorer: Stats and RT feeds from hicetnunc's contract](https://objkts.xyz/) by @branksypop **currently down it seems**
 
 
-## Batch operations (Swap, Cancel, Send)
+## Batch operations (Swap, Cancel, send)
 
 * [Batch Unswap/Reswap Tool](https://nftbiker.xyz/swap/reswap) by [NFTBiker](https://twitter.com/NFTBiker) - batch cancel or migrate your swaps from various marketplace contracts.
 
 * [Order and Chaos tools](https://tools.orderandchaos.xyz/) by [@__orderandchaos](https://twitter.com/__orderandchaos)
  Older tool but now swaps on teia.art.   "Now swaps on Teia instead of H=N.  So… if you still have H=N swaps you could batch cancel, then batch swap on Teia"  The tool also allows you to select multiple from one wallet and send to another wallet.
 
-
+* [FA2 token batch sender](https://batch.xtz.tools) by [PureSpider](https://twitter.com/PureSpider) - Makes it a lot easier to send lots of tokens to many people at once - no more waiting for your wallet to confirm transactions one by one
 
 ## Follow / Favourites
 
 * [mmmints.xyz](https://mmm.mmmints.xyz/) by [secondcass](https://twitter.com/secondcass) - view the newest mints from tezos artists that you've collected (teia, objkt, 8bidou, versum and possibly more). If you collect a lot, you may get a big results page. For Hicetnunc activity only you can use [hennycomp](https://hennycomb.glitch.me/)
 
 * [Follow Tool](https://nftbiker.xyz/follow) by [NFTBiker](https://twitter.com/NFTBiker) 
+
+***
 
 * [hic.af](https://hic.af/) by [Gwendall](https://twitter.com/gwendall) supports following artists **Teia swaps not yet supported!**
 
@@ -53,6 +57,8 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 * [Artist summary](https://nftbiker.xyz/artist) by [NFTBiker](https://twitter.com/NFTBiker) 
 
+***
+
 * [Audit tool](https://hicetnunc.miketyka.com/audit) by Mike Tyka Audit your creations and collection, see transaction histories. **Teia trades not (yet) supported!**
 
 * [glry.xyz - Collection Appraisal](https://glry.xyz/value) **Teia trades not (yet) supported!**
@@ -66,7 +72,7 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 * [Giveaway tool](https://nftbiker.xyz/giveaway) by [NFTBiker](https://twitter.com/NFTBiker)  - This tool allow you to transfer 1 edition of a token you own in your wallet to multiples wallets.
 
-* [FA2 token batch sender](https://batch.xtz.tools) by [PureSpider](https://twitter.com/PureSpider) - Makes it a lot easier to send lots of tokens to many people at once - no more waiting for your wallet to confirm transactions one by one
+
 
 ## Copymint and account restrictions
 
@@ -101,6 +107,7 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 * [Generate Thumbs and Upload to S3](https://github.com/OrderAndCh4oS/hicetnunc-generate-thumbs-and-upload-to-s3) By [orderandchaos](https://twitter.com/__orderandchaos)
 This can be combined with Hic et Nunc API CDK to fetch and generate thumbs from a given set of wallet ids and upload them to S3. 
 
+***
 
 * [Hen-Gallery](https://hen-gallery.herokuapp.com/) by [PureSpider](https://twitter.com/PureSpider) - A gallery for your OBJKT collection, just connect your wallet. **did not work on check**
 
