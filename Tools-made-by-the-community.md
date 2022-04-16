@@ -3,13 +3,13 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 ## Discovery Tools
 
-* [ingulare.xyz](https://www.singulare.xyz/) by [Tezos Miami](https://twitter.com/tezosmiami) and [ahamartist](https://twitter.com/ahamartist) - a NFT explorer for 1/1 pieces on Tezos (hicetnunc, Teia, objktcom, versum)
-
 * [Live feed](https://nftbiker.xyz/live?follow=all) by [NFTBiker](https://twitter.com/NFTBiker) 
 
 * [HEO Catalog](https://heo.zmnv.art/) A catalogue of all .glb/.gltf OBJKTs minted on Hicetnunc/Teia 
 
 * [here or there](https://here-or-there.glitch.me/) a visual map of all OBJKTs by Quasimondo
+
+* [ingulare.xyz](https://www.singulare.xyz/) by [Tezos Miami](https://twitter.com/tezosmiami) and [ahamartist](https://twitter.com/ahamartist) - a NFT explorer for 1/1 pieces on Tezos (hicetnunc, Teia, objktcom, versum)
 
 ***
 
