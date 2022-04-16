@@ -3,13 +3,13 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 ## Discovery Tools
 
-* [HEO Catalog](https://heo.zmnv.art/) A catalogue of all .glb/.gltf OBJKTs minted on Hicetnunc/Teia
-
-* [ingulare.xyz](https://www.singulare.xyz/) by [Tezos Miami](https://twitter.com/tezosmiami) - a NFT explorer for 1/1 pieces on Tezos (hicetnunc, Teia, objktcom, versum)
-
-* [here or there](https://here-or-there.glitch.me/) a visual map of all OBJKTs by Quasimondo
+* [ingulare.xyz](https://www.singulare.xyz/) by [Tezos Miami](https://twitter.com/tezosmiami) and [ahamartist](https://twitter.com/ahamartist) - a NFT explorer for 1/1 pieces on Tezos (hicetnunc, Teia, objktcom, versum)
 
 * [Live feed](https://nftbiker.xyz/live?follow=all) by [NFTBiker](https://twitter.com/NFTBiker) 
+
+* [HEO Catalog](https://heo.zmnv.art/) A catalogue of all .glb/.gltf OBJKTs minted on Hicetnunc/Teia 
+
+* [here or there](https://here-or-there.glitch.me/) a visual map of all OBJKTs by Quasimondo
 
 * [Hen Radio](https://hen.radio/) Browse and enjoy music NFTs minted on Teia/Hicetnunc. By working group 7.2 with [orderandchaos](https://twitter.com/__orderandchaos) , during the first Hicathon. Supports MP3, WAV, and OGG. Can be embedded into any websites. **Teia swaps not yet supported!**
 
@@ -22,9 +22,6 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 * [HEN User Discovery Tool](https://karengin.com/hen/#tz1ZuRLk8zSwHB9T9FzDQqsiryXprLrH5xF2) by [Art Alternator](https://twitter.com/aalternator) **data seems outdated**
 
 * [Objkts explorer: Stats and RT feeds from hicetnunc's contract](https://objkts.xyz/) by @branksypop **currently down it seems**
-
-* [1/1 Token explorer](https://www.singulare.xyz/)   @tezosmiami in #collaboration with @ahamartist
-Shows 1/1s from teia, hicetnunc, versum, objkt
 
 
 ## Batch operations (Swap, Cancel, Send)
