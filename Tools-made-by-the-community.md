@@ -9,7 +9,7 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 * [here or there](https://here-or-there.glitch.me/) a visual map of all OBJKTs by Quasimondo
 
-* [ingulare.xyz](https://www.singulare.xyz/) by [Tezos Miami](https://twitter.com/tezosmiami) and [ahamartist](https://twitter.com/ahamartist) - a NFT explorer for 1/1 pieces on Tezos (hicetnunc, Teia, objktcom, versum)
+* [singulare.xyz](https://www.singulare.xyz/) by [Tezos Miami](https://twitter.com/tezosmiami) and [ahamartist](https://twitter.com/ahamartist) - a NFT explorer for 1/1 pieces on Tezos (hicetnunc, Teia, objktcom, versum)
 
 ***
 
