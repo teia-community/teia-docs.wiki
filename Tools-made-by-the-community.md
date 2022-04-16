@@ -26,7 +26,7 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 ## Batch operations (Swap, Cancel, Send)
 
-* [Batch Unswap/Reswap Tool] by [NFTBiker](https://twitter.com/NFTBiker) - batch cancel or migrate your swaps from various marketplace contracts.
+* [Batch Unswap/Reswap Tool](https://nftbiker.xyz/swap/reswap) by [NFTBiker](https://twitter.com/NFTBiker) - batch cancel or migrate your swaps from various marketplace contracts.
 
 * [Order and Chaos tools](https://tools.orderandchaos.xyz/) by [@__orderandchaos](https://twitter.com/__orderandchaos)
  Older tool but now swaps on teia.art.   "Now swaps on Teia instead of H=N.  So… if you still have H=N swaps you could batch cancel, then batch swap on Teia"  The tool also allows you to select multiple from one wallet and send to another wallet.
