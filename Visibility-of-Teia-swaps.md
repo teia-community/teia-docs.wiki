@@ -21,6 +21,9 @@ _Which marketplays shows which type of Token?_
 
 ### Swap/Listing compatibility across tezos platforms (swapping contract support)
 _Which marketplaces supports which marketplaces swaps/listings?_
+![compatibility_swap](https://user-images.githubusercontent.com/97635650/163869147-d12102b0-5c54-4778-90e1-ad8db4372581.JPG)
+
+
 Free choice of many marketplaces is good for users, but it poses a challenge for service providers who typically charge all their fees during the sale step*. This means that only the provider of the listing contract receives the platform fees. This is usually the same platform that the NFT was minted and displayed on, but as Teia gets its own contracts, Versum prepares to index more tokens and Objkt.com being the biggest aggregator of all, it becomes complicated. 
  
 **Fxhash has mint fees and Versum has tiny utility token fee.*
