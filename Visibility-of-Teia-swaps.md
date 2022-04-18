@@ -13,8 +13,14 @@ The sale of an NFT and resulting fees can be independent of where this NFT was c
 
 ## Cross-platform compatibility
 
-Here is a [compatibility sheet](https://docs.google.com/spreadsheets/d/11xbk3V2SfdpSSSGfkz3Tr3I2ikPEaOFAX8khX4zDvhA/edit?usp=sharing) of cross-platform NFT compatibility (**visibility** of tokens) documented by community member [crdng](https://twitter.com/crcdng).
+Here is a [compatibility sheet](https://docs.google.com/spreadsheets/d/11xbk3V2SfdpSSSGfkz3Tr3I2ikPEaOFAX8khX4zDvhA/edit?usp=sharing) of cross-platform NFT compatibility (**visibility** of tokens) documented by community member [crdng](https://twitter.com/crcdng):
 
+### Token compatibility across tezos platforms (mint)
+_Which marketplays shows which type of Token?_
+![Compatibility_mint](https://user-images.githubusercontent.com/97635650/163868776-feba206d-2029-42f2-86df-3333776fe09b.JPG)
+
+### Swap/Listing compatibility across tezos platforms (swapping contract support)
+_Which marketplaces supports which marketplaces swaps/listings?_
 Free choice of many marketplaces is good for users, but it poses a challenge for service providers who typically charge all their fees during the sale step*. This means that only the provider of the listing contract receives the platform fees. This is usually the same platform that the NFT was minted and displayed on, but as Teia gets its own contracts, Versum prepares to index more tokens and Objkt.com being the biggest aggregator of all, it becomes complicated. 
  
 **Fxhash has mint fees and Versum has tiny utility token fee.*
