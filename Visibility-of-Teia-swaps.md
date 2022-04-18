@@ -66,7 +66,7 @@ Since March 9th, 2022 mutual swap support for teia and objktcom is live
 - henext.xyz
 - others
 
-### if you swap on *hicetnunc.xyz* (hicetnunc v2 marketplace contract)
+### if you swap on *hicetnunc.xyz* or hic.af (hicetnunc v2 marketplace contract)
 
 #### your listings will appear on:
 - teia.art
@@ -79,3 +79,5 @@ Since March 9th, 2022 mutual swap support for teia and objktcom is live
 - objkt.com
 - teia.art
 - nftbiker.xyz (live feed and other tools)
+
+special case: since the objk.com swap contract is non-custodial the tokens will remain in your wallet when you list them.
