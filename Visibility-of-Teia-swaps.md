@@ -72,7 +72,6 @@ Since March 9th, 2022 mutual swap support for teia and objktcom is live
 - teia.art
 - nftbiker.xyz (live feed and other tools)
 - hic.af
-- objkt.com (objkt.com plans to no longer show hicetnunc from April 16th 2022)
 
 ### if you swap on *objkt.com* 
 
