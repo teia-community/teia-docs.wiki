@@ -11,6 +11,8 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 * [singulare.xyz](https://www.singulare.xyz/) by [Tezos Miami](https://twitter.com/tezosmiami) and [ahamartist](https://twitter.com/ahamartist) - a NFT explorer for 1/1 pieces on Tezos (hicetnunc, Teia, objktcom, versum)
 
+* [fotographia.xyz](https://www.fotographia.xyz/) - a NFT explorer for photographic pieces minted with the hicetnunc minter
+
 ***
 
 * [Hen Radio](https://hen.radio/) Browse and enjoy music NFTs minted on Teia/Hicetnunc. By working group 7.2 with [orderandchaos](https://twitter.com/__orderandchaos) , during the first Hicathon. Supports MP3, WAV, and OGG. Can be embedded into any websites. **Teia swaps not yet supported!**
