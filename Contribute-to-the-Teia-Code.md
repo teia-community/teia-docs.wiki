@@ -1,6 +1,9 @@
 # How to Contribute to Teias Code
 
-We're trying to optimize the source code little by little, and it is only fair to write some notes on the thinking behind why we're making some of the decisions we're making. Writing this down will help you (the contributor) get comfortable with the source code.
+The Teia Marketplace is maintained by the community and relies on volunteer work for updates and new features. Every little help is welcome: No matter if you only have a little bit of your time to give or just want to bring in that one feature you want to contribute.
+If you are just getting started with coding or want to learn more about the Teia codebase, please feel free to come to the #general-dev channel of [the Teia Discord Server](https://discord.gg/QckkbVMcWu) and ask for assistance! If Git flow is something new to you, don't feel intimidated, come and join us on Discord and we'll take the time to help.
+
+Thanks for your willingness to help with this project.
 
 You can contribute to Teia in the following ways: 
 * Fix bugs
@@ -10,7 +13,17 @@ You can contribute to Teia in the following ways:
 
 You will need to have basic Git skills and have a GitHub account.
 
-Here are the steps to contribute:
+## Getting started
+
+If you want to start helping with developing, you can take a look at the [Github issues tagges as "good firt issue"](https://github.com/teia-community/teia-ui/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) - those should be easy and quick to do and can help with getting started with the code base
+
+## How to set up a pull request
+
+We will be using a Git flow approach. This means that you will need to create a feature branch from the `develop` branch, write all your code there, and then when you submit your PR you submit it against the `develop` branch. Once the features on `develop` are tested and ready to push to production, an Admin will create a PR from `develop` to `main` and kick off a deployment.
+
+Keep your pull request as small as possible so it's easier to add it to the main repository. 
+
+### Here are the steps to contribute
 - Create a fork of [https://github.com/teia-community/teia-ui](https://github.com/teia-community/teia-ui)
 - Create a feature/fix branch on the fork using the following fork naming convention: `<feature-or-fix>/<feature-name-or-issue-id>`
 - Implement the feature/fix
@@ -18,9 +31,8 @@ Here are the steps to contribute:
 - Verify the [automated build](https://github.com/teia-community/teia-ui/actions) succeeded
 - Request a code review
 
-If all goes well, your pull request is merged. Keep your pull request as small as possible so it's easier to add it to the main repository. For questions, reach the dev team in the #general-dev channel of the [Teia Discord](https://discord.gg/QckkbVMcWu). 
+If all goes well, your pull request is merged. 
 
-Thanks for your willingness to help with this project.
 
 ## Learning Resources
 [OBJKT NFTs](https://leonnicholls.medium.com/hic-et-nunc-nfts-61743765b2ac?source=user_profile---------6----------------------------)
@@ -51,14 +63,9 @@ export const MyComponent = () => {
 
 There are some auxiliary components that aren't doing much besides aiding with the layout. A good example of that is the `/src/pages/objkt-display` where you have `<Container/>` and `<Padding />`. These components are similar to what `reactstrap` provides, but we're trying to minimize our bundle size, so we're reducing on dependencies.
 
-## PR
 
-Pull requests should be as small as possible. At the moment there are a lot of eslint errors everywhere, and instead of fixing them all in one go (potentially breaking something and not being able to identify exactly what broke it), we're deciding to go page by page, component by component, fixing those warnings, removing unused code, etc.
 
-Because it's been a very small team contributing to this project, we've been mainly contributing directly into the `main` branch, but that won't happen anymore.
 
-We will be using a Git flow approach. This means that you will need to create a feature branch from the `develop` branch, write all your code there, and then when you submit your PR you submit it against the `develop` branch. Once the features on `develop` are tested and ready to push to production, an Admin will create a PR from `develop` to `main` and kick off a deployment.
 
-If Git flow is something new to you, don't feel intimidated, come and join us on Discord and we'll take the time to help.
 
 
