@@ -139,7 +139,7 @@ The copymint team operates on the following Terms and work voluntarily to keep T
 - Funding from a confirmed restricted account.
 - Funding of confirmed restricted accounts.
 - Wash trading: market manipulation through buying own OBJKTs directly or indirectly.
-- Minting material that glorifies human rights violations or is soley pornographic without any artistic expression. This applies especially but is not limited to cases of copied or filtered pornographic content stolen from third parties.
+- Minting material that glorifies human rights violations or is soley pornographic without any artistic expression. This applies especially but is not limited to cases of copied or filtered pornographic content stolen from third parties. (note that NSFW material is generally allowed for artistic expression)
 - Violates the CoC in other ways: mainly if it is overtly abusive to another group, invokes violence, or intimidates or harasses.
 - Accounts that mint public domain content without changes or adding new artistic meaning might get restricted or those tokens might get restricted from getting sold, especially if they are not clearly indicating so with the original author and license in the description. This is due to the complexity to verify if such NFTs are complying with the license of the original content and the copymint team having only limited resources to do that. This rule might get lifted in the future with the implementation of new systems of verification or moderation. If your artistic practice involves using public domain work without change, it might help to notify the copymint team prior to minting and discussing the individual case.
 
