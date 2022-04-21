@@ -1,6 +1,6 @@
 Below is a guide to minting an interactive OBJKT.
 
-Also check out the [templates](https://github.com/teia-community/teia-ui/tree/develop/templates) for p5.js, shaders, html, and svg.
+Also check out the [templates](https://github.com/teia-community/teia-ui/tree/main/templates) for p5.js, shaders, html, and svg.
 
 
 ***
