@@ -125,7 +125,7 @@ Copyminting is the act of taking another's work and minting it as your own. We c
 
 A copymint team oversees the processes and acts as moderators over accounts in question. Please understand their role and that processes like this do generate mistakes. The team investigates when alerted through the #report-copyminters channel of the [original "hicetnunc" Discord server](https://discord.gg/4CR2X7mh)). Please respect their work, and help them by being courteous and accurate with the information that will help your inquiry.
 
-Accounts that TEIA restricts are labeled “restricted account,” and OBJKTs that a restricted account has minted are labeled “restricted OBJKT” in the marketplace. Since TEIA is a decentralized application, restricted OBJKTs are only superficially restricted, meaning that they are still available through APIs and on-chain data.
+Accounts that TEIA restricts are labeled “restricted account,” and OBJKTs that a restricted account has minted are labeled “restricted OBJKT” in the marketplace. Since TEIA is a decentralized application, restricted OBJKTs are only superficially restricted, meaning that they are still available through APIs and on-chain data. you can find the [full list of restriced accounts on Github](https://discord.gg/8hrBQjdy)
 
 Various other Tezos marketplaces also use the Hicetnunc/Teia restricted list of accounts, which means that once TEIA restricts an account, other NFT marketplaces will likely follow suit.
 
