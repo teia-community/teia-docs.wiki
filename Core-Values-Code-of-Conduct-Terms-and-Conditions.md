@@ -129,7 +129,7 @@ Accounts that TEIA restricts are labeled “restricted account,” and OBJKTs th
 
 Various other Tezos marketplaces also use the Hicetnunc/Teia restricted list of accounts, which means that once TEIA restricts an account, other NFT marketplaces will likely follow suit.
 
-The copymint team operates on the following Terms and work voluntarily to keep TEIA free of copymints and keep collectors and artists happy. Please understand their role and that processes like this do generate mistakes. The team investigates when alerted through the #report-copyminters channel of the [original "hicetnunc" Discord server](https://discord.gg/4CR2X7mh)).  It is important to note that we do not tolerate harassment of any kind and using the site to harass others can result in restrictions in your teia/hicetnunc profile and your Discord account.
+The copymint team operates on the following Terms and work voluntarily to keep TEIA free of copymints and keep collectors and artists happy. Please understand their role and that processes like this do generate mistakes. The team investigates when alerted through the #report-copyminters channel on the [Teia Discord server](https://discord.gg/8hrBQjdy).  It is important to note that we do not tolerate harassment of any kind and using the site to harass others can result in restrictions in your teia/hicetnunc profile and your Discord account.
 
 ### Reasons for an account restriction:
 
@@ -145,7 +145,7 @@ The copymint team operates on the following Terms and work voluntarily to keep T
 
 ### Procedure if your account has been restricted
 
-Teia currently shares the list of banned/restricted accounts with hicetnunc.xyz - currently the list is managed on hicetnuncs discord server. Teia is working on setting up its own copymint report channel, but for now please use the #report-copyminters channel on [the hicetnunc discord server](https://discord.gg/rJeAgCUPZR) for reports or unban requests.
+If you want to report copymints or other violations of the rules or you feel your account has benn restriced unfairly, please use the the #report-copyminters channel on [the Teia discord server](https://discord.gg/8hrBQjdy).
 
 You should not expect a warm reception if you attempt malicious action on the platform or threaten mods and admin. The team has to process many requests, some of which are less than honest. Unfortunately, they have to begin the process with a lack of trust, and you have to convince them that you are trustworthy. The most straightforward way to overturn a mistaken restriction is to engage with the team politely.
 
