@@ -94,6 +94,8 @@ The only account that could interact with the DAO treasury is the DAO governance
 
 ### Representatives contract
 
+UI: https://teia-representatives.onrender.com/
+
 code: https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/representatives.py
 
 in order to secure equity and representation, we aim to add a % of the total vote to representatives (possibly 20-30%).
@@ -102,6 +104,8 @@ It's a modified multisig where each user is assigned to a given "community". A g
 Representatives votes are associated to the "community" and not the representative wallet. That prevents that if a community changes their representative during the voting period of a given proposal, there cannot be 2 votes from that community.
 
 ### DAO governance contract:
+
+UI: https://teia-dao.onrender.com/
 
 code: https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoGovernance.py
 
@@ -137,6 +141,8 @@ All of those parameters, of course, can be adjusted over time. We will probably 
 
 As a safety measure, especially in the beginning when the DAO model is young and not fully tested, we need to implement some adminitrative figues: They can be eliminated later if we want to, by assigning them to a burn address or a dead contract.
 
+UI: https://teia-multisig.onrender.com/
+
 #### DAO Admin
 
 BCD (testnet): https://better-call.dev/ithacanet/tz1gnL9CeM5h5kRzWZztFYLypCNnVQZjndBN/operations
@@ -161,22 +167,26 @@ The DAO guardians contract is the same as the Teia multisig contract that we are
 The next big challenge will be setting the above mentioned parameters in the main DAO governance contract. 
 A lot of important questions need to be answered, such as:
 
-- Building the needed User Interfaces
+- Improving the User Interfaces
 - How many Tokens will be minted (maybe around 1 million?)
 - How exactly will the tokens be distributed? How do we transalte Teia/Hicetnunc activity to Token claims? Which role will hDAO play in that? (see below)
 - Setting the above mentioned parameters in the governace contract
 - Should we use a [quadratic voting](https://en.wikipedia.org/wiki/Quadratic_voting) model to avoid people with a lot of tokens from having too much voting power? If so how do we avoid possible [sibyl attacks](https://en.wikipedia.org/wiki/Sybil_attack)
-- Which fraction of the votes will go to the equity representatives, and how is that list determined/updated?
-- What should be the max amount of tokens one wallet can hold? (see above, to avoid requiring KYC in the Marshall Islands)
+- Which fraction of the votes will go to the equity representatives, and how is that list determined/updated? (proposed: about 30%)
+- What should be the max amount of tokens one wallet can hold? (see above, to avoid requiring KYC if registering the DAO in the Marshall Islands)
 
 ### To hDAO or not to hDAO?
 
 One big open Question is: Should hDAO holders be eligible to claim an amount Teia governance Tokens relative to the amount of hDAO they hold? There seem to be two opposing viewes on the subject: On the one Hand, hDAO is fairly well distributed among hicetnunc OGs and Teia has devinite ties to the history of hicetnunc, on the other hand there is the argument that hDAOs where not distributed by the Teia community and should be viewed as not relevant to the Teia governance The community will have to decide on that.
 
 
-### Tokenomics
+### Tokenomics/distribution
 
-There is a [working doc on the tokenomics](https://docs.google.com/document/d/19e-UrTX5ME5ZUVpyc7ZunrTckJgei5UQsCeCHfB0nnk/edit#) and a [discourse thread](https://discourse.hencommunity.quest/t/the-hic-et-nunc-dao-implementation-discussion/286/21), the model will need to be adjusted along the [legal discusion](https://discourse.hencommunity.quest/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1) the current prototype follows the FA2 standard and includes many on-chain views + an integrated token balance history via checkpoints
+We are currently working in discussing the initial Token distribution/claim parameters. Currently we are aiming for rewarding both activity on teia/hicetnunc and participation in teia votes and the hicathon with DAO tokens as well as proposing a way for hDAO holders to claim Teia tokens for their hDAO. a few different models will probably be put up for a vote.
+
+If you want to take part in this discussion, please joint the discussion in the #general-dao channel on the teia discord.
+
+There is also a (partly outdated) [working doc on the tokenomics](https://docs.google.com/document/d/19e-UrTX5ME5ZUVpyc7ZunrTckJgei5UQsCeCHfB0nnk/edit#) and a [discourse thread](https://discourse.hencommunity.quest/t/the-hic-et-nunc-dao-implementation-discussion/286/21), the model will need to be adjusted along the [legal discusion](https://discourse.hencommunity.quest/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1) the current prototype follows the FA2 standard and includes many on-chain views + an integrated token balance history via checkpoints
 
 
 
