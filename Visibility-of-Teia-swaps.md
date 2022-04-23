@@ -13,7 +13,7 @@ The sale of an NFT and resulting fees can be independent of where this NFT was c
 
 ## Cross-platform compatibility
 
-Here is a [compatibility sheet](https://docs.google.com/spreadsheets/d/11xbk3V2SfdpSSSGfkz3Tr3I2ikPEaOFAX8khX4zDvhA/edit?usp=sharing) of cross-platform NFT compatibility (**visibility** of tokens) documented by community member [crdng](https://twitter.com/crcdng):
+Here is a [compatibility sheet](https://docs.google.com/spreadsheets/d/11xbk3V2SfdpSSSGfkz3Tr3I2ikPEaOFAX8khX4zDvhA/edit?usp=sharing) of cross-platform NFT compatibility (**visibility** of tokens) documented by community member [crcdng](https://twitter.com/crcdng):
 
 ### Token compatibility across tezos platforms (mint)
 _Which marketplays shows which type of Token?_
