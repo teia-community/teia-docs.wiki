@@ -12,23 +12,23 @@
 
 ## Articles about NFT art
 * [WAGMI: an awkward dance of art and crypto](https://hart-magazine.be/artikels/wagmi-an-awkward-dance-of-art-and-crypto) by Alexandra Crouwers
-* [NFT reading list](https://github.com/i3games/nft-reading-list) by crdng
-* [X-TALK: NFTs and the Metaverse]( https://www.youtube.com/watch?v=E6W1uGoFhAs) by crdng - Introduction to NFT on the Tezos ecosystem (April 2022)
+* [NFT reading list](https://github.com/i3games/nft-reading-list) by [crcdng](https://twitter.com/crcdng)
+* [X-TALK: NFTs and the Metaverse]( https://www.youtube.com/watch?v=E6W1uGoFhAs) by [crcdng](https://twitter.com/crcdng) - Introduction to NFT on the Tezos ecosystem (April 2022)
 ***
 
 ## Tech Articles
-* [Tezos NFT Marketplace Compatibility (mint)](https://docs.google.com/spreadsheets/d/11xbk3V2SfdpSSSGfkz3Tr3I2ikPEaOFAX8khX4zDvhA/edit#gid=0) by crdng
+* [Tezos NFT Marketplace Compatibility (mint)](https://docs.google.com/spreadsheets/d/11xbk3V2SfdpSSSGfkz3Tr3I2ikPEaOFAX8khX4zDvhA/edit#gid=0) by [crcdng](https://twitter.com/crcdng)
 * [The new Teia Marketplace Smart Contract](https://leonnicholls.medium.com/hic-et-nunc-v3-marketplace-smart-contract-ca1882b01b66) by Leon Nicholls
 * [The Teia Multisig Contract](https://leonnicholls.medium.com/hic-et-nunc-multi-sig-smart-contract-d1f63fe5d24) by Leon Nicholls
 * [Hicdex installation documentation](https://docs.google.com/document/d/1ER-IXFzpjE9fBIqDeNaaVECMkK9uvmQimUxghHbbYlU/edit?usp=sharing)
 * [Hicdex: the Hic Et Nunc indexer](https://leonnicholls.medium.com/hicdex-the-hic-et-nunc-indexer-bd45f27a228f) by Leon Nicholls
 * [Minters for Hic Et Nunc](https://leonnicholls.medium.com/minters-for-hic-et-nunc-8b244b3d7ce0) by Leon Nicholls
 * [Hic Et Nunc Metadata](https://leonnicholls.medium.com/hic-et-nunc-metadata-40e594530e31) by Leon Nicholls
-* [hen dev resources list](https://github.com/i3games/hen-dev-resources/blob/main/list.md) by crdng
+* [hen dev resources list](https://github.com/i3games/hen-dev-resources/blob/main/list.md) by [crcdng](https://twitter.com/crcdng)
 ***
 
 ## Hicetnunc history/articles
-* [HEN Timeline](https://github.com/i3games/hen-timeline/blob/main/timeline.md) by crdng
+* [HEN Timeline](https://github.com/i3games/hen-timeline/blob/main/timeline.md) by [crcdng](https://twitter.com/crcdng)
 * [Hic Et Nunc — the story, facts, suppositions and ideas (June 2021)](https://matheussiq8.medium.com/hic-et-nunc-the-story-facts-suppositions-and-ideas-june-2021-19927f9106ad) by Matheus Siqueira
 * [Hic Et Nunc NFTs](https://leonnicholls.medium.com/hic-et-nunc-nfts-61743765b2ac) by Leon Nicholls
 * [Inside Brazil’s DIY, eco-friendly NFT art marketplace](https://restofworld.org/2021/inside-brazils-diy-nft-art-marketplace/) by Claire L. Evans
