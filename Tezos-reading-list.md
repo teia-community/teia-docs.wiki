@@ -18,6 +18,7 @@ Art magazine about the work of women artists, focusing on photography and visual
 
 ### helix
 A photography zine to be a source of inspiration for each other and to discover new ways of creative thinking.
+
 **https://teia.art/helix**
 
 ### cryptofago  
