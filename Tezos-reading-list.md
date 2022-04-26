@@ -2,12 +2,31 @@ Want to read about art, find out more about the artists? Here’s a reading (and
 
 # Reading:
 
+## Minted Zines
+
  ### The Tickle  
 expanding on artists through an ongoing magazine style PDF every Friday, minted on H=N/Teia as an objkt and also freely available to read. Already at issue 40, it started life as In The Tickle of Warhols Fruit and was one of the first. 
 
 Also with twitter spaces most Tuesdays (meet the artist) and Thursdays (meet this issue’s artists)
 
 **https://teia.art/thetickle**
+
+### Mina
+Art magazine about the work of women artists, focusing on photography and visual arts
+
+**https://teia.art/collab/mina.artmag**
+
+### helix
+A photography zine to be a source of inspiration for each other and to discover new ways of creative thinking.
+**https://teia.art/helix**
+
+### cryptofago  
+“Cryptofago is an art zine about NFT Brazilian artists.”    
+Portuguese and English versions. Minted as a teia objkt. Detailed articles on selected artists. On issue 2 currently.
+
+**https://teia.art/cryptofago**
+
+## Web Formats
 
 ### i.illucid  
 The writings and interviews of Marcelo Soria-Rodriguez   @msoriaro
@@ -28,26 +47,13 @@ Artnome initiated venture with quality articles on art, artists, interviews. Joi
 ### Gatherart
 **https://gatherart.org/**
 
-### cryptofago  
-“Cryptofago is an art zine about NFT Brazilian artists.”    
-Portuguese and English versions. Minted as a teia objkt. Detailed articles on selected artists. On issue 2 currently.
-
-### https://teia.art/cryptofago
-
 ### dpznft.com       
 DeadPanZoom web-based interviews, blog, gallery etc
 
 **https://dpznft.com/**
 
 
-### Mina
-Art magazine about the work of women artists, focusing on photography and visual arts
-
-**https://teia.art/collab/mina.artmag**
-
-
-
-**Past productions and occasional outings**
+## Past productions and occasional outings**
 
 ### @coNFersaTionS  
 interviews with artists via a series of questions on twitter. Archived on Instagram 
