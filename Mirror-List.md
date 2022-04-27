@@ -39,7 +39,7 @@ _Manitcors testing copy of teia_
 - URL: https://hicetnunc.tez.page/
 - Maintainer: [hicetnunc2000 lab](https://twitter.com/hicetnunc2000)
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
-
+***
 ### hecticnun.xyz
 _A GLITCHY MIRROR OF HEN_
 - **This mirrors indexer that is currently unstable** 
@@ -98,11 +98,11 @@ _Alternative Marketplace UI for OBJKTs with extended funcionality_
 - Maintainer: [Gwendall](https://twitter.com/gwendall) 
 - Indexer: Can be Choosen (Teia swaps not yet supported)
 - no teia swaps
-
+***
 ### Henext
 - https://www.henext.xyz/
 - no teia swaps (yet)
-
+***
 ### tbc
 
 ## Discontinued/Currently unreachable Mirrors
