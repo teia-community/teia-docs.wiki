@@ -36,18 +36,10 @@ _Manitcors testing copy of teia_
 
 ### hicetnunc.tez.page
 - _clone of original hicetnunc that is still online_
-- **This mirrors indexer that is currently unstable** 
+- **indexer currently unstable**  
 - URL: https://hicetnunc.tez.page/
 - Maintainer: [hicetnunc2000 lab](https://twitter.com/hicetnunc2000)
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
-***
-### hecticnun.xyz
-_A GLITCHY MIRROR OF HEN_
-- **This mirrors indexer that is currently unstable** 
-- URL: https://hecticnun.xyz/
-- Maintainer: [Matthew Plummer-Fernández](https://twitter.com/m_PF)
-- Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
-- no teia swaps (yet)
 ***
 ### hicetnunc.miami
 _Alternative spin to the classic hicetnunc UI with added functionality_
@@ -57,8 +49,16 @@ _Alternative spin to the classic hicetnunc UI with added functionality_
 - does not support teia swaps but adds mouseover info, collab contract support, background colors, links to other ecosystem places
 - no teia swaps (yet)
 ***
+### hecticnun.xyz
+_A GLITCHY MIRROR OF HEN_
+- **indexer currently unstable** 
+- URL: https://hecticnun.xyz/
+- Maintainer: [Matthew Plummer-Fernández](https://twitter.com/m_PF)
+- Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
+- no teia swaps (yet)
+***
 ### thenandnow.dev
-- **This mirrors indexer that is currently unstable** 
+- **indexer currently unstable** 
 - URL: https://thenandnow.dev/
 - Maintainer: [violet forest](https://twitter.com/violet_forest)
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
@@ -67,7 +67,7 @@ _Alternative spin to the classic hicetnunc UI with added functionality_
 ***
 ### hen.hicathon.xyz
 _community mirror set up around hicetnuncs discontinuation_
-- **This mirrors indexer that is currently unstable** 
+- **indexer currently unstable** 
 - URL: https://hen.hicathon.xyz/
 - Maintainer: Dead Pixel
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
@@ -75,7 +75,7 @@ _community mirror set up around hicetnuncs discontinuation_
 - no teia swaps (yet)
 ***
 ### glry.art
-- **This mirrors indexer that is currently unstable** 
+- **indexer currently unstable** 
 - URL: https://glry.art/
 - Maintainer: [glryxyz](https://twitter.com/glryxyz)
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
