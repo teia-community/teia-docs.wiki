@@ -35,6 +35,7 @@ _Manitcors testing copy of teia_
 ## trusted hicetnunc mirrors
 
 ### hicetnunc.tez.page
+- _clone of original hicetnunc that is still online_
 - **This mirrors indexer that is currently unstable** 
 - URL: https://hicetnunc.tez.page/
 - Maintainer: [hicetnunc2000 lab](https://twitter.com/hicetnunc2000)
