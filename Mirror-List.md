@@ -28,27 +28,25 @@ _Manitcors testing copy of teia_
 - Maintainer: Manitcor of [Teztools](https://twitter.com/TezTools)
 - Indexer: `api.teia.art` (Manitcors teia instance of hicdex)
 ***
-### teia.gltch.tech
-_experimental UI mirror_
-- URL: https://teia.gltch.tech
-- Maintainer: [Slinkous](https://twitter.com/slinkousart)
-- Indexer: `api.teia.art` (Manitcors teia instance of hicdex)
-- personal mirror of slinkous (UI/Frontend dev for Teia community) for testing and experimentation purposes 
+
 
 
 
 ## trusted hicetnunc mirrors
 
-### hicetnunc.xyz/hicetnunc.art
-_Official hicetnunc site_
+### hicetnunc.tez.page
+- **This mirrors indexer that is currently unstable** 
+- URL: https://hicetnunc.tez.page/
 - Maintainer: [hicetnunc2000 lab](https://twitter.com/hicetnunc2000)
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
-***
+
 ### hecticnun.xyz
 _A GLITCHY MIRROR OF HEN_
+- **This mirrors indexer that is currently unstable** 
 - URL: https://hecticnun.xyz/
 - Maintainer: [Matthew Plummer-Fernández](https://twitter.com/m_PF)
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
+- no teia swaps (yet)
 ***
 ### hicetnunc.miami
 _Alternative spin to the classic hicetnunc UI with added functionality_
@@ -56,36 +54,41 @@ _Alternative spin to the classic hicetnunc UI with added functionality_
 - URL: https://www.hicetnunc.miami/
 - Indexer: `api.teia.art` (Manitcors teia instance of hicdex)
 - does not support teia swaps but adds mouseover info, collab contract support, background colors, links to other ecosystem places
+- no teia swaps (yet)
 ***
 ### thenandnow.dev
+- **This mirrors indexer that is currently unstable** 
 - URL: https://thenandnow.dev/
 - Maintainer: [violet forest](https://twitter.com/violet_forest)
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
 - Violets personal mirror with some additional fuctionality like friends feed and different display of information
+- no teia swaps (yet)
 ***
 ### hen.hicathon.xyz
 _community mirror set up around hicetnuncs discontinuation_
+- **This mirrors indexer that is currently unstable** 
 - URL: https://hen.hicathon.xyz/
 - Maintainer: Dead Pixel
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
 - mirror created around the hicetnunc discontinuation, copy of hicetnunc.xyz
+- no teia swaps (yet)
 ***
 ### glry.art
+- **This mirrors indexer that is currently unstable** 
 - URL: https://glry.art/
 - Maintainer: [glryxyz](https://twitter.com/glryxyz)
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
 - mirror created around the hicetnunc discontinuation, copy of hicetnunc.xyz
+- no teia swaps (yet)
 ***
 ### hen.teztools.io
 _Manitcors testing copy of teia_
 - Maintainer: Manitcor of [Teztools](https://twitter.com/TezTools)
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
 - Copy of hicetnunc.xyz UI and funcionality
+- no teia swaps (yet)
 ***
-### hicetnunc.tez.page
-- URL: https://hicetnunc.tez.page/
-- Maintainer: [hicetnunc2000 lab](https://twitter.com/hicetnunc2000)
-- Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
+
 
 ## Trusted hicetnunc spin-offs
 
@@ -94,11 +97,27 @@ _Alternative Marketplace UI for OBJKTs with extended funcionality_
 - URL: https://hic.af/
 - Maintainer: [Gwendall](https://twitter.com/gwendall) 
 - Indexer: Can be Choosen (Teia swaps not yet supported)
+- no teia swaps
 
 ### Henext
 - https://www.henext.xyz/
+- no teia swaps (yet)
 
 ### tbc
+
+## Discontinued/Currently unreachable Mirrors
+
+### hicetnunc.xyz/hicetnunc.art
+_Official hicetnunc site_
+- not operational anymore
+***
+### teia.gltch.tech
+_experimental UI mirror_
+- **This mirrors indexer that is currently unstable** 
+- URL: https://teia.gltch.tech
+- Maintainer: [Slinkous](https://twitter.com/slinkousart)
+- Indexer: `api.teia.art` (Manitcors teia instance of hicdex)
+- personal mirror of slinkous (UI/Frontend dev for Teia community) for testing and experimentation purposes 
 
 
 
