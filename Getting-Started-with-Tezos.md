@@ -20,7 +20,7 @@ Please fill out this google form:
 * After filling out the form, please send us a message in the #fountain channel on the Discord saying that you filled out the form.
 
 ### ⛲ Volunteering as a Sponsor
-If you make some sales and would like to support other new artists you can send XTZ donations to `tz1eggoxCes1qYRGLc3E1bg4uzuCUUuuQBb9` or `fountain.tez`
+If you make some sales and would like to support other new artists you can send XTZ donations to **TBA**
 
 **Common wallet errors**
 
