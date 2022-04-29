@@ -72,7 +72,7 @@ This is currently being developed. We are not taking any pull requests at the mo
 ## Do you support multiple languages?
 We are working on multiple language support on Teia. we also try to translate as many documents as possible to keep everything accessible. But currently teia.art is only available in English.
 
-## General Tips for participating in milestone/minting events
+## General tips for participating in minting events
 
 Of course, everyone is welcome to celebrate however they want (provided that they stay within our [rules and code of conduct](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions)) but here are some voluntary guidelines and learnings from the past milestone events:
 
