@@ -71,3 +71,14 @@ This is currently being developed. We are not taking any pull requests at the mo
 
 ## Do you support multiple languages?
 We are working on multiple language support on Teia. we also try to translate as many documents as possible to keep everything accessible. But currently teia.art is only available in English.
+
+## General Tips for participating in milestone/minting events
+
+Of course, everyone is welcome to celebrate however they want (provided that they stay within our [rules and code of conduct](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions)) but here are some voluntary guidelines and learnings from the past milestone events:
+
+- Don't feel pressured into participating - it is supposed to be fun!
+- Use the event tag without the hashtag in the tags when minting (e.g. “700kOBJKTs” or “objkt4objkt4”), so that your pieces will show up in the event filters of tools like [nftbiker.xyz](https://nftbiker.xyz/)
+- use the event hashtag when tweeting out your piece on twitter
+- **Open edition size and prices**: Generally, milestone events tend to work well with high edition numbers and low prices, but of course that's totally up to the artistalso for freebies using [hicetdono](https://dono.xtz.tools/) can be used to prevent hoarding
+- Share your favorite pieces with artist and collector friends
+- Collect 2 or 3 copies max of a particular mint so that as many people as possible can collect
