@@ -49,7 +49,7 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 ## Selling Tools
 
-* [hictory](https://hictory.glitch.me/#tz2HwP1JKEjEy4H8RxPMkoHWuSzUWZsRSC3R) by [Leith Ben Abdessalem](https://twitter.com/LeithBA) - An easy to read transaction history. Shows sales in chronological order.
+* [hictory](https://hictory.glitch.me/) by [Leith Ben Abdessalem](https://twitter.com/LeithBA) - An easy to read transaction history. Shows sales in chronological order.
 
 * [Cryptonoises Bot](https://cryptonoises.com/): Telegram message for sales and collects made by @andriibakulin.
 
