@@ -2,7 +2,7 @@
 
 First of all, congratulations. 
 
-You can use the [hictory.glitch.me](https://hictory.glitch.me/) to check your sales, just add your wallet address or sync your wallet and you will get a sales history of your NFTs
+You can use the [hictory.glitch.me](https://hictory.glitch.me/) to check your sales, just add your wallet address and you will get a sales history of your NFTs.
 
 you can find more selling/notification tools on this [wiki article on community tools](https://github.com/teia-community/teia-docs/wiki/Tools-made-by-the-community#selling-tools)
 
