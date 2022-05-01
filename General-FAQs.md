@@ -23,24 +23,34 @@ Yes, currently (March 2022) the file size limit is 100MB. Some have noted proble
 ## I have an idea for a new feature or an improvement! Where can I submit it?
 The official way to submit features to the developers is on the [github issues](https://github.com/teia-community/teia-ui/issues). There is also the #feature-requests channel in the [Teia Discord](https://discord.gg/94mdtxcY).
 
-## Why does my swap not appear on objkt.com/hic.af/other marketplaces?
+## Why does my swap not appear on other marketplaces/mirrors like hic.af?
 
-Since we switched to the Teia marketplace contract for new swaps on teia, in order for those swaps to appear on other platforms, those platforms need to index the Teia swaps. We are currently working towards getting as many marketplaces as possible to support teia swaps. Objkt.com told us they will support Teia swaps soon.
+Since we switched to the Teia marketplace contract for new swaps on teia, in order for those swaps to appear on other platforms, those platforms need to index the Teia swaps. We are currently working towards getting as many marketplaces as possible to support teia swaps. Hic.af plans to support teia swaps soon.
+
 See also: [visibility of Teias swaps](https://github.com/teia-community/teia-docs/wiki/Visibility-of-Teia-swaps)
 
 ## Can I sell my OBJKTs on Opensea/Rarible?
-Opensea - no. Rarible - yes. Opensea announced in February 2021 that they will be working with Tezos. They haven't announced any news since then. We can only hope this will be an option in the future.
+**Opensea** - No. 
+Opensea announced in February 2021 that they will be working with Tezos. They haven't announced any news since then. We can only hope this will be an option in the future.
 
-## Can I sell my objktcom collection on teia (objktcom)? 
-If you minted a collection on objkt.com it will only be visible and tradeable on objkt.com
+**Rarible** - Yes, you can trade OBJKTs on Rarible. 
+
+## Can I sell my objktcom collection on teia (objktcom)?
+ 
+If you minted a collection on objkt.com it will only be visible and tradeable on objkt.com since it uses a different minting contract than Teia and Teia is currently only indexing OBJKTs minted with the hicetnunc minting contract (on objkts these OBJKTs appear as the "hicetnunc" collection)
 
 ## What's the difference between hicetnunc and teia? 
+
 Hicetnunc (hen) is the first tezos nft platform and commenced officially on the first of March 2021. On the 11th of November, due to a number of reasons it was discontinued. A number of mirrors quickly appeared, using the open source code for hen. A team that has come to be called the teia community were given use of the mirror that used the domain hicetnunc.art. After much discussion it was agreed that the original name should not be used or referenced, and that a new name and an open source fork of the hen code would be pursued. A two month long naming process with several voting stages eventuated with the name Teia, and the domain teia.art went live on the second of February 2022. The original hen - hicetnunc.xyz - came back online on the 25th January 2022. The domain hicetnunc.art now points to the original hen site. [hen history](https://github.com/i3games/hen-timeline/blob/main/timeline.md)
 
 ## Why is my OBJKT not showing up on the latest feed?
-You need to have registered/updated a profile and/or hold some hDAO tokens to be shown on the feed. How much hDAO you need is relative to how much your mint and the current market price. If you have an updated profile you may mint ~7 OBJKTs per week window, beyond that you will need the minimum of (0.5tez, $1 or 0.1hDAO), in hDAO, per OBJKT, beyond your 7 free ones, furthermore, if you mint a lot in a 3-hour span, that threshold is fed through an exponential within that 3-hour window.
-You may acquire hDAO through tips or by purchasing it via swap markets like [Quipuswap](https://quipuswap.com/swap).
-This was implemented to combat copyminters and shouldn't affect regular users.
+
+You need to have registered/updated a profile. the current default feed shows the last OBJKTs purchased.
+
+## I want to report a copyminter
+
+Currently all copyminter operations are handled via the hicetnunc account banlist.
+The fastest way to report a copyminter is to note the details, including the wallet address in [hicetnuncs discord](https://discord.gg/Yx6UN5SkCd) in the #report-copyminters channel. (see also: [About restricted accounts](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#3-terms-and-conditions---account-restrictions))
 
 ## How to avoid copyminters
 
@@ -55,10 +65,6 @@ If the work seems very professional, has obvious signs of artistic effort and th
 
 **Artists** - to make it easier for collectors, please [verify your profile](https://github.com/teia-community/teia-docs/wiki/Edit-your-profile#tezos-profiles-optional). Leave a link to any social profile or website in the description of your artwork, so potential buyers can validate the authenticity. 
 
-## I want to report a copyminter
-Currently all copyminter operations are handled via the hicetnunc account banlist.
-The fastest way to report a copyminter is to note the details, including the wallet address in [hicetnuncs discord](https://discord.gg/Yx6UN5SkCd) in the #report-copyminters channel. (see also: [About restricted accounts](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#3-terms-and-conditions---account-restrictions))
-
 ## How can I promote my NFT or my NFT exhibition?
 On the Teia Discord please only use the channel #shill for self-promotion. If you shill in other channels a big black cloud will descend on you (and your post will be deleted, possibly with unsmiling emojis).
 
@@ -66,6 +72,7 @@ On the Teia Discord please only use the channel #shill for self-promotion. If yo
 https://nftbiker.xyz/stats/marketplace
 
 ## I want to create my own gallery. How do I do it?
+
 This is currently being developed. We are not taking any pull requests at the moment to have a gallery featured but you will be able to make your own in the future. Meanwhile have a look at the various tools [Tools/Gallery Tools](https://github.com/teia-community/teia-docs/wiki/Tools-made-by-the-community#gallery-tools), some might need coding knowledge.
 
 ## Do you support multiple languages?
@@ -81,3 +88,13 @@ Of course, everyone is welcome to celebrate however they want (provided that the
 - **Open edition size and prices**: Generally, milestone events tend to work well with high edition numbers and low prices, but of course that's totally up to the artistalso for freebies using [hicetdono](https://dono.xtz.tools/) can be used to prevent hoarding
 - Share your favorite pieces with artist and collector friends
 - Collect 2 or 3 copies max of a particular mint so that as many people as possible can collect
+
+## I want to do a OBJKT giveaway, what is the best way to do it?
+
+Here are three suggested options for setting up giveaways:
+
+- https://dono.xtz.tools - a tool that allows you to put up editions for free that can be claimed on dono.xtz.tools. The big advantage with this is that every wallet can only claim 1 edition (preventing hoarding) and you dont have to send the editions around. Those editions can only be claimed on dono.xtz.tools
+
+- If you want to send giveaways to a number of wallet adresses, you can use [nftbikers giveaway tool](https://nftbiker.xyz/giveaway). You just have to put the adresses in the form and then it sends 1 edition from your wallet to all of the adresses.  
+
+- You could just swap editions for 0 tez or a little bit like 0.01 tez on teia directly. The advantage here is that it can be collected on teia and objktcom directly, but if people want they can grab more than 1 edition, sometimes resulting in hoarding of free pieces.
