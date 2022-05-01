@@ -1,5 +1,5 @@
 
-Due to the open source nature of Teia/hicetnunc, a lot of tools have been build around the Tezos NFT exosystem. Here we try to commpile a list of community build tools especially around the OBJKT Token standard. Please note that moost of these tools are experimental and some might not be maintained or use outdated data.
+Due to the open source nature of Teia/hicetnunc, a lot of tools have been build around the Tezos NFT ecosystem. Here we try to commpile a list of community build tools especially around the OBJKT Token standard. Please note that moost of these tools are experimental and some might not be maintained or use outdated data.
 
 ## Discovery Tools
 
