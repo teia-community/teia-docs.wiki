@@ -12,7 +12,8 @@ This page collects resources and guidelines for avoding scammers and common scam
 ## In Discord:
 - Turn Off DMs in servers in your server settings to avoid DM scams.
 - Do not click on suspicious links, especially in DMs and in Email. 
-- Do not download or open suspicious files.
+- Do not download or open files sent to you by strangers.
+- We have also seen people from our server that have seemingly legit profiles on discord sent malware to other members, before opening files, it would be best to ask around or carefully check if the person is trustworthy.
 - If you are being harassed, please inform the Mods.
 - Keep up to date with the #⛔scam-discussions and warn others about suspicious activity.
 - Discord Captcha Bot, Arcane Bot and Ticket Tool Bot have been compromised. If you have used these in any server, please immediately revoke access to it by going to: `User Settings > Authorized Apps` and remove these Bots. Teia server previously used Captcha Bot, but no longer does so. Please make sure to remove access in your settings. Each user should disable the permissions in their account.
