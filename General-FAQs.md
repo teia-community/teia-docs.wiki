@@ -2,10 +2,9 @@
 
 First of all, congratulations. 
 
-You can use [NFTBikers Wallet activity tool](https://nftbiker.xyz/activity?) to check your sales, just add your wallet address or sync your wallet and click on "sales"
+You can use the [Hictory](https://hictory.glitch.me/) tool to check your sales, just add your wallet address or sync your wallet and you will get a sales history of your NFTs
 
-![nftbikersales](https://user-images.githubusercontent.com/97635650/159657092-b739814f-5a30-47e3-8fae-8350b0254ccc.JPG)
-
+you can find more selling/notification tools on this [wiki article on community tools](https://github.com/teia-community/teia-docs/wiki/Tools-made-by-the-community#selling-tools)
 
 ## How do I get a notification when something sells?
 You can use the telegram notification bot or Cryptonoises bot that we have listed in the [Tools/Selling Tools](https://github.com/teia-community/teia-docs/wiki/Tools-made-by-the-community#selling-tools) section
