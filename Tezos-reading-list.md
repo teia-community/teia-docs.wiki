@@ -27,6 +27,11 @@ Portuguese and English versions. Minted as a teia objkt. Detailed articles on se
 
 **https://teia.art/cryptofago**
 
+### Sloth
+Monthly Clean NFT Comic Zine!
+
+https://teia.art/slothzine
+
 ## Web Formats
 
 ### i.illucid  
