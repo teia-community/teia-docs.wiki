@@ -49,8 +49,12 @@ You need to have registered/updated a profile. the current default feed shows th
 
 ## I want to report a copyminter
 
-Currently all copyminter operations are handled via the hicetnunc account banlist.
-The fastest way to report a copyminter is to note the details, including the wallet address in [hicetnuncs discord](https://discord.gg/Yx6UN5SkCd) in the #report-copyminters channel. (see also: [About restricted accounts](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#3-terms-and-conditions---account-restrictions))
+Report a copyminter in the Teia [#report-copyminters](https://discord.gg/TKeybhYhNe) channel. Provide the following information for the copyminting team to investigate:
+* A link to the offending account with the OBJKT in question.
+* A link to the original artwork.
+
+All copyminter operations are handled via the Teia account [restricted list](https://github.com/teia-community/teia-report/commits/main/restricted.json).
+(see also: [About restricted accounts](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#3-terms-and-conditions---account-restrictions))
 
 ## How to avoid copyminters
 
