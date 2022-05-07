@@ -24,7 +24,11 @@ To cover the infra costs (indexer, server etc) that are run by manitcor/teztools
 
 This wallet was set up by manitcor/Teztools to collect funds for their operations and the funds there will go into upkeeping costs. you can also donate NFTs to that wallet.
 
-The wallet above is a new, cold ledger wallet. Before, we asked for donations to this hot temple wallet: [https://tzkt.io/tz1VsAWHavM8PvJZpedLr5BWuveypGxSVJUf/operations/](tz1VsAWHavM8PvJZpedLr5BWuveypGxSVJUf). this one is still owned by manitcor and will also be used for donations but the cold wallet is the preferred one.
+The wallet above is a new, cold ledger wallet. Before, we asked for donations to this **hot temple wallet**: 
+
+[tz1VsAWHavM8PvJZpedLr5BWuveypGxSVJUf](https://tzkt.io/tz1VsAWHavM8PvJZpedLr5BWuveypGxSVJUf/operations/)
+
+This one is still owned by manitcor and will also be used for donations but the cold wallet is the preferred one.
 
 Check out the NFTs that have been donated to the wallet and are up for sale here :
 [https://objkt.com/profile/hereandnow-fund/owned](https://objkt.com/profile/hereandnow-fund/owned)
