@@ -47,6 +47,19 @@ There is also a (partly outdated) [working doc on the tokenomics](https://docs.g
 
 One big point of discussion is: Should hDAO holders be eligible to claim an amount Teia governance Tokens relative to the amount of hDAO they hold? There seem to be two opposing views on the subject: On the one Hand, hDAO is fairly well distributed among hicetnunc OGs and Teia has devinite ties to the history of hicetnunc, on the other hand there is the argument that hDAOs where not distributed by the Teia community and should be viewed as not relevant to the Teia governance The community will have to decide on that. currently the soft consensus seems to tend towards rewarding hDAO holders.
 
+## Open Questions and Tasks for the DAO implementation
+
+The next big challenge will be setting the above mentioned parameters in the main DAO governance contract. 
+A lot of important questions need to be answered, such as:
+
+- decide on a roadmap for the DAO launch and voting on the registration and the first budget along with the roadmap (s working doc: https://docs.google.com/document/d/1bdg8_jPRuK-6Q6r6xj6zgEiHDNR9fcsj8hNsu8zS2Ho/edit?usp=sharing)
+- Deciding on the distribution models (see above) and doing the drop
+- Improving the User Interfaces for all DAO sites (looking for frontend DEVs)
+- Should we use a [quadratic voting](https://en.wikipedia.org/wiki/Quadratic_voting) model to avoid people with a lot of tokens from having too much voting power? If so how do we avoid possible [sibyl attacks](https://en.wikipedia.org/wiki/Sybil_attack)
+- Which fraction of the votes will go to the equity representatives, and how is that list determined/updated? (proposed: about 30%)
+- What should be the max amount of tokens one wallet can hold? (see above, to avoid requiring KYC if registering the DAO in the Marshall Islands)
+- how "binding" are voted on proposals if they vote in favor of something that requires dev ressources the volunteers can't or dont want to donate to the project? should we hire developers? If we hire, that could be a problem for volunteer workers. Should we implement a bounty system?
+
 ## DAO Smart-Contract Development
 
 Smart contract developer [Jagracar](https://twitter.com/jagracar) currently leads the smart-contract development needed for the tech side of Teia DAO, and the #smart-contract working group in Discord is currently discussing and improving those contract codes.
@@ -166,23 +179,10 @@ That could happen by sending a sybill attach or taking advantage of a period whe
 The DAO guardians contract is the same as the Teia multisig contract that we are already using. In order to cancel a proposal, guardians need to create a proposal in the multisig and execute it.
 
 
-## Open Questions and Tasks for the DAO implementation
-
-The next big challenge will be setting the above mentioned parameters in the main DAO governance contract. 
-A lot of important questions need to be answered, such as:
-
-- Improving the User Interfaces
-- How many Tokens will be minted (maybe around 1 million?)
-- How exactly will the tokens be distributed? How do we transalte Teia/Hicetnunc activity to Token claims? Which role will hDAO play in that? (see below)
-- Setting the above mentioned parameters in the governace contract
-- Should we use a [quadratic voting](https://en.wikipedia.org/wiki/Quadratic_voting) model to avoid people with a lot of tokens from having too much voting power? If so how do we avoid possible [sibyl attacks](https://en.wikipedia.org/wiki/Sybil_attack)
-- Which fraction of the votes will go to the equity representatives, and how is that list determined/updated? (proposed: about 30%)
-- What should be the max amount of tokens one wallet can hold? (see above, to avoid requiring KYC if registering the DAO in the Marshall Islands)
 
 
 
-
-## Governance before a DAO is formed
+## Governance before the DAO is formed
 
 Until the DAO is formally created, a multisig wallet with ~15 rotating people has control of the platform’s funds gained via the [marketplace fee](https://github.com/teia-community/teia-docs/wiki/Marketplace-Fees) (with a quorum required to complete transactions). This group is not in place to form decisions, but exists to implement the will of the community.
 
