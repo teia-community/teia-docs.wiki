@@ -81,6 +81,24 @@ We still need to develop the webpage to claim the DAO tokens. It's not as simple
 We can base our webpage in the following template by AnshuJalan 
 https://github.com/AnshuJalan/token-drop-template/tree/master/frontend
 
+
+## Tokenomics/distribution
+
+The Teia DAO Tokens will be distributet in multiple drops. the main drop will be the initial drop and will happen as soon as we have decided on a token distribution model. It will reward activity in the Teia/hicetnunc ecosystem mostly and hDAO posession to some extend. 
+
+We are in the process of testing and discussing some possible distribution models with different rewarding calculations based on activity in the ecosystem.
+find the current distribution proposals with a drop simulation on the teia discourse forum:
+
+https://discourse.hencommunity.quest/t/teia-dao-token-distribution-discussion/605
+
+-> If you want to voive your opinions or suggestions please write them dwn under this discourse thread or in the #general-dao channel of the teia discord server
+
+There is also a (partly outdated) [working doc on the tokenomics](https://docs.google.com/document/d/19e-UrTX5ME5ZUVpyc7ZunrTckJgei5UQsCeCHfB0nnk/edit#) and a [discourse thread](https://discourse.hencommunity.quest/t/the-hic-et-nunc-dao-implementation-discussion/286/21), the model will need to be adjusted along the [legal discusion](https://discourse.hencommunity.quest/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1) the current prototype follows the FA2 standard and includes many on-chain views + an integrated token balance history via checkpoints
+
+### To hDAO or not to hDAO?
+
+One big open Question is: Should hDAO holders be eligible to claim an amount Teia governance Tokens relative to the amount of hDAO they hold? There seem to be two opposing viewes on the subject: On the one Hand, hDAO is fairly well distributed among hicetnunc OGs and Teia has devinite ties to the history of hicetnunc, on the other hand there is the argument that hDAOs where not distributed by the Teia community and should be viewed as not relevant to the Teia governance The community will have to decide on that.
+
 ### Treasury contract
 
 code: https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/daoTreasury.py
@@ -175,18 +193,9 @@ A lot of important questions need to be answered, such as:
 - Which fraction of the votes will go to the equity representatives, and how is that list determined/updated? (proposed: about 30%)
 - What should be the max amount of tokens one wallet can hold? (see above, to avoid requiring KYC if registering the DAO in the Marshall Islands)
 
-### To hDAO or not to hDAO?
-
-One big open Question is: Should hDAO holders be eligible to claim an amount Teia governance Tokens relative to the amount of hDAO they hold? There seem to be two opposing viewes on the subject: On the one Hand, hDAO is fairly well distributed among hicetnunc OGs and Teia has devinite ties to the history of hicetnunc, on the other hand there is the argument that hDAOs where not distributed by the Teia community and should be viewed as not relevant to the Teia governance The community will have to decide on that.
 
 
-### Tokenomics/distribution
 
-We are currently working in discussing the initial Token distribution/claim parameters. Currently we are aiming for rewarding both activity on teia/hicetnunc and participation in teia votes and the hicathon with DAO tokens as well as proposing a way for hDAO holders to claim Teia tokens for their hDAO. a few different models will probably be put up for a vote.
-
-If you want to take part in this discussion, please joint the discussion in the #general-dao channel on the teia discord.
-
-There is also a (partly outdated) [working doc on the tokenomics](https://docs.google.com/document/d/19e-UrTX5ME5ZUVpyc7ZunrTckJgei5UQsCeCHfB0nnk/edit#) and a [discourse thread](https://discourse.hencommunity.quest/t/the-hic-et-nunc-dao-implementation-discussion/286/21), the model will need to be adjusted along the [legal discusion](https://discourse.hencommunity.quest/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1) the current prototype follows the FA2 standard and includes many on-chain views + an integrated token balance history via checkpoints
 
 
 
