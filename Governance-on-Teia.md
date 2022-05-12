@@ -28,21 +28,24 @@ included in governance. We understand that now is the time to take a novel, genu
 Leaders within these groups are being nominated by the community and [will 
 be included in the weaving of the new Teia DAO](https://github.com/teia-community/teia-docs/wiki/Governance-on-Teia#representatives-contract).
 
-## Governance before a DAO is formed
+## Teia DAO Token Distribution
 
-Until the DAO is formally created, a multisig wallet with ~15 rotating people has control of the platform’s funds gained via the [marketplace fee](https://github.com/teia-community/teia-docs/wiki/Marketplace-Fees) (with a quorum required to complete transactions). This group is not in place to form decisions, but exists to implement the will of the community.
+The Teia DAO Tokens will be distributet in multiple drops. the main drop will be the initial drop and will happen as soon as we have decided on a token distribution model. It will reward activity in the Teia/hicetnunc ecosystem mostly and hDAO posession to some extend. The next drops will use the remaining (including unclaimed ones) tokens and distribute those based on activity in the ecosystem only
 
-Take a look at the Multisig here:
-https://teia-multisig.onrender.com/
+The Tokens wont be airdropped. Instead there will be a website that lets community members claim the tokens based on the distribution model.
 
-We will probably soon register Teia as an official DAO legal entity in the Republic of Marshal Islands that recognizes DAOs as legal entity with members being wallet adresses on the Blockchain. The initial model of the DAO will be a very simple one to gurantee a soft transition towards the fully formed DAO with broad distribution of the governance tokens. [**for more info on the DAO registration see also the current legal roadmap discourse thread**](https://discourse.hencommunity.quest/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1)
+We are in the process of testing and discussing some possible distribution models with different rewarding calculations based on activity in the ecosystem.
+find the current distribution proposals with a drop simulation on the teia discourse forum:
 
+https://discourse.hencommunity.quest/t/teia-dao-token-distribution-discussion/605
 
-The intermediate ways how community wide consesnus is formed are via discussions with soft consensus, discord polls for small decisions and for bigger decisions we use on-chain voting via the [Teia Vote Tool](https://vote.hencommunity.quest/), where everybody with a TEIA account (wallet) created before a set date has the right to vote. Votes cast on the website are recorded on the blockchain, and a script tallies and displays the votes on the website after the voting period ends. These results can be independently verified by the voters using the unchangeable blockchain data. 
+-> If you want to voive your opinions or suggestions please write them dwn under this discourse thread or in the #general-dao channel of the teia discord server
 
-Currently, all major proposals and questions are discussed at the [Teia Community Discord Server](https://discord.gg/bXyTPRx2) and the [Community Discourse Forum](https://discourse.hencommunity.quest/) before being put up for a vote. Whoever wants to submit a proposal can access the TEIA Discord Channel where the proposal will be discussed by the entire community and taken to vote. 
+There is also a (partly outdated) [working doc on the tokenomics](https://docs.google.com/document/d/19e-UrTX5ME5ZUVpyc7ZunrTckJgei5UQsCeCHfB0nnk/edit#) and a [discourse thread](https://discourse.hencommunity.quest/t/the-hic-et-nunc-dao-implementation-discussion/286/21), the model will need to be adjusted along the [legal discusion](https://discourse.hencommunity.quest/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1) the current prototype follows the FA2 standard and includes many on-chain views + an integrated token balance history via checkpoints
 
-![teiavote](https://user-images.githubusercontent.com/97635650/159079191-a87b08dd-7b13-4efc-8df5-3710d651bc22.png)
+### To hDAO or not to hDAO?
+
+One big point of discussion is: Should hDAO holders be eligible to claim an amount Teia governance Tokens relative to the amount of hDAO they hold? There seem to be two opposing views on the subject: On the one Hand, hDAO is fairly well distributed among hicetnunc OGs and Teia has devinite ties to the history of hicetnunc, on the other hand there is the argument that hDAOs where not distributed by the Teia community and should be viewed as not relevant to the Teia governance The community will have to decide on that. currently the soft consensus seems to tend towards rewarding hDAO holders.
 
 ## DAO Smart-Contract Development
 
@@ -81,23 +84,6 @@ We still need to develop the webpage to claim the DAO tokens. It's not as simple
 We can base our webpage in the following template by AnshuJalan 
 https://github.com/AnshuJalan/token-drop-template/tree/master/frontend
 
-
-## Tokenomics/distribution
-
-The Teia DAO Tokens will be distributet in multiple drops. the main drop will be the initial drop and will happen as soon as we have decided on a token distribution model. It will reward activity in the Teia/hicetnunc ecosystem mostly and hDAO posession to some extend. 
-
-We are in the process of testing and discussing some possible distribution models with different rewarding calculations based on activity in the ecosystem.
-find the current distribution proposals with a drop simulation on the teia discourse forum:
-
-https://discourse.hencommunity.quest/t/teia-dao-token-distribution-discussion/605
-
--> If you want to voive your opinions or suggestions please write them dwn under this discourse thread or in the #general-dao channel of the teia discord server
-
-There is also a (partly outdated) [working doc on the tokenomics](https://docs.google.com/document/d/19e-UrTX5ME5ZUVpyc7ZunrTckJgei5UQsCeCHfB0nnk/edit#) and a [discourse thread](https://discourse.hencommunity.quest/t/the-hic-et-nunc-dao-implementation-discussion/286/21), the model will need to be adjusted along the [legal discusion](https://discourse.hencommunity.quest/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1) the current prototype follows the FA2 standard and includes many on-chain views + an integrated token balance history via checkpoints
-
-### To hDAO or not to hDAO?
-
-One big open Question is: Should hDAO holders be eligible to claim an amount Teia governance Tokens relative to the amount of hDAO they hold? There seem to be two opposing viewes on the subject: On the one Hand, hDAO is fairly well distributed among hicetnunc OGs and Teia has devinite ties to the history of hicetnunc, on the other hand there is the argument that hDAOs where not distributed by the Teia community and should be viewed as not relevant to the Teia governance The community will have to decide on that.
 
 ### Treasury contract
 
@@ -196,7 +182,21 @@ A lot of important questions need to be answered, such as:
 
 
 
+## Governance before a DAO is formed
 
+Until the DAO is formally created, a multisig wallet with ~15 rotating people has control of the platform’s funds gained via the [marketplace fee](https://github.com/teia-community/teia-docs/wiki/Marketplace-Fees) (with a quorum required to complete transactions). This group is not in place to form decisions, but exists to implement the will of the community.
+
+Take a look at the Multisig here:
+https://teia-multisig.onrender.com/
+
+We will probably soon register Teia as an official DAO legal entity in the Republic of Marshal Islands that recognizes DAOs as legal entity with members being wallet adresses on the Blockchain. The initial model of the DAO will be a very simple one to gurantee a soft transition towards the fully formed DAO with broad distribution of the governance tokens. [**for more info on the DAO registration see also the current legal roadmap discourse thread**](https://discourse.hencommunity.quest/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1)
+
+
+The intermediate ways how community wide consesnus is formed are via discussions with soft consensus, discord polls for small decisions and for bigger decisions we use on-chain voting via the [Teia Vote Tool](https://vote.hencommunity.quest/), where everybody with a TEIA account (wallet) created before a set date has the right to vote. Votes cast on the website are recorded on the blockchain, and a script tallies and displays the votes on the website after the voting period ends. These results can be independently verified by the voters using the unchangeable blockchain data. 
+
+Currently, all major proposals and questions are discussed at the [Teia Community Discord Server](https://discord.gg/bXyTPRx2) and the [Community Discourse Forum](https://discourse.hencommunity.quest/) before being put up for a vote. Whoever wants to submit a proposal can access the TEIA Discord Channel where the proposal will be discussed by the entire community and taken to vote. 
+
+![teiavote](https://user-images.githubusercontent.com/97635650/159079191-a87b08dd-7b13-4efc-8df5-3710d651bc22.png)
 
 
 
