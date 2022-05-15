@@ -131,13 +131,12 @@ Various other Tezos marketplaces also use the Hicetnunc/Teia restricted list of 
 
 The copymint team operates on the following Terms and work voluntarily to keep TEIA free of copymints and keep collectors and artists happy. Please understand their role and that processes like this do generate mistakes. The team investigates when alerted through the #report-copyminters channel on the [Teia Discord server](https://discord.gg/8hrBQjdy).  It is important to note that we do not tolerate harassment of any kind and using the site to harass others can result in restrictions in your teia/hicetnunc profile and your Discord account.
 
-### Reasons for an account restriction:
+### Possible reasons for an account restriction:
 
 - Copymint: minting another artist(s) work without their consent or minting your identical work more than once. Copyminting can also include OBJKTs based on another artist's work, with minimal filters or modifications applied.
 - Duplicate mints across marketplaces: if you mint the same work more than once without artistic merit or an apparent reference for prospective buyers.
-- Infringed copyright: the use of artists' work in part or whole where the artist explicitly forbids third party use.
-- Funding from a confirmed restricted account.
-- Funding of confirmed restricted accounts.
+- Infringed copyright - for example the use of artists' work in part or whole where the artist explicitly forbids third party use.
+- Association with confirmed restricted accounts - for example Funding from a confirmed restricted account, Funding of confirmed restricted accounts or other clear evidence of association with restricted accounts.
 - Wash trading: market manipulation through buying own OBJKTs directly or indirectly.
 - Minting material that glorifies human rights violations or is soley pornographic without any artistic expression. This applies especially but is not limited to cases of copied or filtered pornographic content stolen from third parties. (note that NSFW material is generally allowed for artistic expression)
 - Violates the CoC in other ways: mainly if it is overtly abusive to another group, invokes violence, or intimidates or harasses.
