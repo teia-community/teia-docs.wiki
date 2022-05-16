@@ -41,6 +41,15 @@ https://discourse.hencommunity.quest/t/teia-dao-token-distribution-discussion/60
 
 -> If you want to voive your opinions or suggestions please write them dwn under this discourse thread or in the #general-dao channel of the teia discord server
 
+- Active users receive TEIA tokens based on their activity interacting with teias/hicetnuncs smartcontracts. To receive tokens they need to have been active on H=N + teia for at least 7 days. Users with less than 7 active days do not receive any tokens (unless they had some hDAOs). This should remove dead wallets, and most of the bot accounts.
+- hDAO holders get 1 TEIA token for each hDAO they owned at the snapshot (the actual snapshot time is still TBD). It could be in the past or in the future). 
+- Restricted wallets will be excluded from the drop.
+- Wallets that clearly washtraded in order to receive hDAO will also be excluded from the drop
+- We will probably add a list of contributors to the project (i.e. tool developers, teia github contributors, active discord members and community managers that will receive additional Teia Tokens (not more than 5% of drop supply)
+- The Teia DAO Tokens will have a fixed total supply. We would deploy a DAO token smart contract with the full supply initially assigned to the drop contract and no tokens can be minted after the inital mint.
+- The Token claim will happen within a fixed period (tbd). Unclaimed tokens after that period will be transferred to the DAO treasury along with a fixed amount for future drops. (we don't expect every wallet to claim their DAO Tokens). A second drop (only rewarding activity) could happen for example one year after the first drop to distribute some tokens for active users of the "early teia DAO"
+- The treasury can transfer/distribute Tokens only via a proper DAO proposal.
+
 There is also a (partly outdated) [working doc on the tokenomics](https://docs.google.com/document/d/19e-UrTX5ME5ZUVpyc7ZunrTckJgei5UQsCeCHfB0nnk/edit#) and a [discourse thread](https://discourse.hencommunity.quest/t/the-hic-et-nunc-dao-implementation-discussion/286/21), the model will need to be adjusted along the [legal discusion](https://discourse.hencommunity.quest/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1) the current prototype follows the FA2 standard and includes many on-chain views + an integrated token balance history via checkpoints
 
 ### To hDAO or not to hDAO?
