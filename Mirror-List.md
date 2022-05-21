@@ -89,7 +89,13 @@ _Manitcors testing copy of teia_
 - Copy of hicetnunc.xyz UI and funcionality
 - no teia swaps (yet)
 ***
-
+### oxxxo.xyz
+_independently run mirror_
+- URL: https://oxxxo.xyz/
+- Maintainer: [quepri.xyz](https://twitter.com/Qepri_xyz)
+- Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
+- Copy of hicetnunc.art UI and funcionality (including collab)
+- no teia swaps (yet)
 
 ## Trusted hicetnunc spin-offs
 
