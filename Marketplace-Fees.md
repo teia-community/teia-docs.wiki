@@ -20,7 +20,7 @@ To find out more about the expected monthly and one time expenses that will help
 
 To cover the infra costs (indexer, server etc) that are run by manitcor/teztools we ask the community for donations into the following wallet:
 
-[tz1Q7fCeswrECCZthfzx2joqkoTdyin8DDg8](https://tzkt.io/tz1Q7fCeswrECCZthfzx2joqkoTdyin8DDg8/operations/) 
+[tz1Q7fCeswrECCZthfzx2joqkoTdyin8DDg8](https://tzkt.io/tz1Q7fCeswrECCZthfzx2joqkoTdyin8DDg8/operations/) (teiaescrow.tez)
 
 This wallet was set up by manitcor/Teztools to collect funds for their operations and the funds there will go into upkeeping costs. you can also donate NFTs to that wallet.
 
