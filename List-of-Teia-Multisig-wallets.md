@@ -1,4 +1,6 @@
-use https://multisign.onrender.com/ to check for more info about those wallets and to see who currently holds the keys
+use https://multisign.onrender.com/ to check for more info about those wallets and to see who currently holds the keys.
+
+For more info about the multisig smartcontract read the [multisig documentation](https://github.com/jagracar/multisign-app/blob/main/documentation.md)
 
 ## Teia Fountain
 
