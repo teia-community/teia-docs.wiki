@@ -20,7 +20,7 @@ Please fill out this google form:
 * After filling out the form, please send us a message in the #fountain channel on the Discord saying that you filled out the form.
 
 ### ⛲ Volunteering as a Sponsor
-If you make some sales and would like to support other new artists you can send XTZ donations to the [fountain multisig address](https://github.com/teia-community/teia-docs/wiki/Teia-Multisig-wallets) **KT1EsvmkijLKPQmcJMbjDeKRXdwky1LWvwpG **
+If you make some sales and would like to support other new artists you can send XTZ donations to the [fountain multisig address](https://github.com/teia-community/teia-docs/wiki/Teia-Multisig-wallets) **KT1EsvmkijLKPQmcJMbjDeKRXdwky1LWvwpG**
 
 **Common wallet errors**
 
