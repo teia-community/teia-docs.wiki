@@ -1,4 +1,5 @@
-use https://multisign.onrender.com/ to check for more info about those wallets and to see who currently holds the keys.
+use https://multisign.onrender.com/ to see the wallets that currently hold the keys to the multisig wallets/contracts.
+and for more info about the voting proposals, parameters, etc.
 
 For more info about the multisig smartcontract read the [multisig documentation](https://github.com/jagracar/multisign-app/blob/main/documentation.md)
 
@@ -7,8 +8,10 @@ For more info about the multisig smartcontract read the [multisig documentation]
 **KT1EsvmkijLKPQmcJMbjDeKRXdwky1LWvwpG** [(on tzkt)](https://tzkt.io/KT1EsvmkijLKPQmcJMbjDeKRXdwky1LWvwpG)
 
 Fountain Squad Multisig address
-can be used for donations towards the fountains
-funds will be used to fund new artists that want to mint their first pieces and need initial tez
+
+can be used for donations towards the fountains.
+
+Funds will be used to fund new artists that need their first tezos to start minting.
 
 
 ## Representatives Donation wallet
