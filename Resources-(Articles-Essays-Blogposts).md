@@ -25,6 +25,7 @@
 * [Minters for Hic Et Nunc](https://leonnicholls.medium.com/minters-for-hic-et-nunc-8b244b3d7ce0) by Leon Nicholls
 * [Hic Et Nunc Metadata](https://leonnicholls.medium.com/hic-et-nunc-metadata-40e594530e31) by Leon Nicholls
 * [hen dev resources list](https://github.com/i3games/hen-dev-resources/blob/main/list.md) by [crcdng](https://twitter.com/crcdng)
+* [Documentation on Fees on the Tezos Blockchain](https://opentezos.com/tezos-basics/economics-and-rewards/) on OpenTezos.com
 ***
 
 ## Hicetnunc history/articles
