@@ -3,11 +3,18 @@ and for more info about the voting proposals, parameters, etc.
 
 For more info about the multisig smartcontract read the [multisig documentation](https://github.com/jagracar/multisign-app/blob/main/documentation.md)
 
+## Main Multisig
+
+**KT1PKBTVmdxfgkFvSeNUQacYiEFsPBw16B4P** [(on tzkt)](https://tzkt.io/KT1PKBTVmdxfgkFvSeNUQacYiEFsPBw16B4P)
+Was set up to manage the incoming fees. 
+
+Will probably not be used for that since the contributors decided to only activate the fees once the DAO is launched.
+
 ## Teia Fountain
 
 **KT1EsvmkijLKPQmcJMbjDeKRXdwky1LWvwpG** [(on tzkt)](https://tzkt.io/KT1EsvmkijLKPQmcJMbjDeKRXdwky1LWvwpG)
 
-Fountain Squad Multisig address
+Fountain Squad Multisig address.
 
 can be used for donations towards the fountains.
 
