@@ -45,7 +45,7 @@ _Manitcors testing copy of teia_
 _Alternative spin to the classic hicetnunc UI with added functionality_
 - Maintainer: https://twitter.com/tezosmiami
 - URL: https://www.hicetnunc.miami/
-- Indexer: `api.hicdex.com` (original hicdex)
+- Indexer: `api.hicdex.com` (original hicdex, teia swaps not supported)
 - does not support teia swaps but adds mouseover info, collab contract support, background colors, links to other ecosystem places
 - no teia swaps (yet)
 ***
