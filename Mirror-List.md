@@ -51,7 +51,7 @@ _Alternative spin to the classic hicetnunc UI with added functionality_
 ***
 ### hecticnun.xyz
 _A GLITCHY MIRROR OF HEN_
-- **indexer currently unstable** 
+- **indexer stuck in time** 
 - URL: https://hecticnun.xyz/
 - Maintainer: [Matthew Plummer-Fernández](https://twitter.com/m_PF)
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
