@@ -91,6 +91,7 @@ _Manitcors testing copy of teia_
 ***
 ### oxxxo.xyz
 _independently run mirror_
+- *Indexer stuck in time*
 - URL: https://oxxxo.xyz/
 - Maintainer: [quepri.xyz](https://twitter.com/Qepri_xyz)
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
