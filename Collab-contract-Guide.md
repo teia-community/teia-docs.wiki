@@ -67,5 +67,9 @@ The OBJKT is now swapped and ready to be collected.
 
 
 
+## Further info
 
+more detailed write ups about the contract:
+Here is the hicathon write up https://docs.hicathon.xyz/wg-32-sales-improvement-split-sales-and-royalties
+This is a link to all the WG docs https://docs.hicathon.xyz/ 
 
