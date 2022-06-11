@@ -36,7 +36,7 @@ _Manitcors testing copy of teia_
 
 ### hicetnunc.tez.page
 - _clone of original hicetnunc that is still online_
-- **indexer currently unstable**  
+- **indexer stuck in time**  
 - URL: https://hicetnunc.tez.page/
 - Maintainer: [hicetnunc2000 lab](https://twitter.com/hicetnunc2000)
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
@@ -45,7 +45,7 @@ _Manitcors testing copy of teia_
 _Alternative spin to the classic hicetnunc UI with added functionality_
 - Maintainer: https://twitter.com/tezosmiami
 - URL: https://www.hicetnunc.miami/
-- Indexer: `api.teia.art` (Manitcors teia instance of hicdex)
+- Indexer: `api.hicdex.com` (original hicdex)
 - does not support teia swaps but adds mouseover info, collab contract support, background colors, links to other ecosystem places
 - no teia swaps (yet)
 ***
