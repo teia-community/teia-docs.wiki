@@ -28,6 +28,7 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 ## Batch operations (Swap, Cancel, send)
 
+* [Batch Unswap/Reswap Tool (open)](https://nftbiker.xyz/swap/reswap) by [NFTBiker](https://twitter.com/NFTBiker) - batch cancel or migrate your swaps from various marketplace contracts.
 
 * [Order and Chaos tools](https://tools.orderandchaos.xyz/) by [@__orderandchaos](https://twitter.com/__orderandchaos)
  Older tool but now swaps on teia.art.   "Now swaps on Teia instead of H=N.  So… if you still have H=N swaps you could batch cancel, then batch swap on Teia"  The tool also allows you to select multiple from one wallet and send to another wallet.
@@ -52,9 +53,9 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 * [Telegram Notifier Bot](https://tzsnt.fr/): Get a telegram message for activity in your wallet.
 
-* [Token history](https://nftbiker.xyz/history) Retrieve transactions history for a Tezos NFT by [NFTBiker](https://twitter.com/NFTBiker) 
+* [Token history (open)](https://nftbiker.xyz/history) Retrieve transactions history for a Tezos NFT by [NFTBiker](https://twitter.com/NFTBiker) 
 
-* [Artist summary](https://nftbiker.xyz/artist) by [NFTBiker](https://twitter.com/NFTBiker) 
+* [Artist summary (open)](https://nftbiker.xyz/artist) by [NFTBiker](https://twitter.com/NFTBiker) 
 
 ***
 
@@ -77,9 +78,11 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 * [copyminter.xyz](https://copyminter.xyz/) - contains various tools to find copyminters and check reasons for restrictions.
 
-* [Banned artworks](https://nftbiker.xyz/ban) by [NFTBiker](https://twitter.com/NFTBiker)  - check for restricted/banned artworks in your or any other wallet
+* [Banned artworks (open)](https://nftbiker.xyz/ban) by [NFTBiker](https://twitter.com/NFTBiker)  - check for restricted/banned artworks in your or any other wallet
 
 ## IPFS Pinning
+
+* [Pinning tool (open)](https://nftbiker.xyz/pin) by [NFTBiker](https://twitter.com/NFTBiker) 
 
 * [Hicetnunc IPFS Pinning](https://gist.github.com/mattdesl/47f4ea12ea131eed8401bdacf95a1f47) by Matt DesLauriers
 
@@ -151,6 +154,4 @@ Not public anymore
 
 * [Follow Tool](https://nftbiker.xyz/follow) by [NFTBiker](https://twitter.com/NFTBiker)  
 
-* [Batch Unswap/Reswap Tool](https://nftbiker.xyz/swap/reswap) by [NFTBiker](https://twitter.com/NFTBiker) - batch cancel or migrate your swaps from various marketplace contracts.
 
-* [Pinning tool](https://nftbiker.xyz/pin?follow=all&type=1&wallet=tz1MrSstDn96CnAKvmnfNspVXpqZKX1moKdx) by [NFTBiker](https://twitter.com/NFTBiker) 
