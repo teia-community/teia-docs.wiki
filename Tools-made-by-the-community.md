@@ -3,8 +3,6 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 ## Discovery Tools
 
-* [Live feed](https://nftbiker.xyz/live?follow=all) by [NFTBiker](https://twitter.com/NFTBiker) 
-
 * [HEO Catalog](https://heo.zmnv.art/) A catalogue of all .glb/.gltf OBJKTs minted on Hicetnunc/Teia 
 
 * [here or there](https://here-or-there.glitch.me/) a visual map of all OBJKTs by Quasimondo
@@ -30,7 +28,6 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 ## Batch operations (Swap, Cancel, send)
 
-* [Batch Unswap/Reswap Tool](https://nftbiker.xyz/swap/reswap) by [NFTBiker](https://twitter.com/NFTBiker) - batch cancel or migrate your swaps from various marketplace contracts.
 
 * [Order and Chaos tools](https://tools.orderandchaos.xyz/) by [@__orderandchaos](https://twitter.com/__orderandchaos)
  Older tool but now swaps on teia.art.   "Now swaps on Teia instead of H=N.  So… if you still have H=N swaps you could batch cancel, then batch swap on Teia"  The tool also allows you to select multiple from one wallet and send to another wallet.
@@ -41,11 +38,11 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 * [mmmints.xyz](https://mmm.mmmints.xyz/) by [secondcass](https://twitter.com/secondcass) - view the newest mints from tezos artists that you've collected (teia, objkt, 8bidou, versum and possibly more). If you collect a lot, you may get a big results page. For Hicetnunc activity only you can use [hennycomp](https://hennycomb.glitch.me/)
 
-* [Follow Tool](https://nftbiker.xyz/follow) by [NFTBiker](https://twitter.com/NFTBiker) 
+* [Henext.xyz](www.henext.xyz) by [xfunct](https://twitter.com/xsfunc) has a following feature
 
 ***
 
-* [hic.af](https://hic.af/) by [Gwendall](https://twitter.com/gwendall) supports following artists **Teia swaps not yet supported!**
+* [hic.af](https://hic.af/) by  [Gwendall](https://twitter.com/gwendall) supports following artists **Teia swaps not yet supported!**
 
 ## Selling Tools
 
@@ -85,8 +82,6 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 ## IPFS Pinning
 
 * [Hicetnunc IPFS Pinning](https://gist.github.com/mattdesl/47f4ea12ea131eed8401bdacf95a1f47) by Matt DesLauriers
-
-* [Pinning tool](https://nftbiker.xyz/pin?follow=all&type=1&wallet=tz1MrSstDn96CnAKvmnfNspVXpqZKX1moKdx) by [NFTBiker](https://twitter.com/NFTBiker) 
 
 * [Running IPFS node to pin content](https://twitter.com/antic/status/1374417104489697283?s=20) by Adam Eivy
 
@@ -151,4 +146,11 @@ If your tool relies on older Indexer instances like hicdex.com the new Teia swap
 
 
 
+Not public anymore
+* [Live feed](https://nftbiker.xyz/live?follow=all) by [NFTBiker](https://twitter.com/NFTBiker)
 
+* [Follow Tool](https://nftbiker.xyz/follow) by [NFTBiker](https://twitter.com/NFTBiker)  
+
+* [Batch Unswap/Reswap Tool](https://nftbiker.xyz/swap/reswap) by [NFTBiker](https://twitter.com/NFTBiker) - batch cancel or migrate your swaps from various marketplace contracts.
+
+* [Pinning tool](https://nftbiker.xyz/pin?follow=all&type=1&wallet=tz1MrSstDn96CnAKvmnfNspVXpqZKX1moKdx) by [NFTBiker](https://twitter.com/NFTBiker) 
