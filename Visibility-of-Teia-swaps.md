@@ -54,7 +54,7 @@ The Teia community is currently in touch with other marketplaces that list OBJKT
 
 ## Objktcom and Teia now support each others swaps
 
-In the recent [community vote for mutual Teia/objkt.com listings](https://vote.hencommunity.quest/vote/QmPDYWmGdxae8gUxqiPa4rkuQCc8P6sggLvUi5HQrrCzug) the Teia community decided that it wants to show swaps done on objktcom on teia.art as long as objktcom supports teia swaps.
+In the [community vote for mutual Teia/objkt.com listings](https://vote.hencommunity.quest/vote/QmPDYWmGdxae8gUxqiPa4rkuQCc8P6sggLvUi5HQrrCzug) the Teia community decided that it wants to show swaps done on objktcom on teia.art as long as objktcom supports teia swaps.
 Since March 9th, 2022 mutual swap support for teia and objktcom is live
 
 ## which marketplace currently supports which swaps?
@@ -66,21 +66,20 @@ Since March 9th, 2022 mutual swap support for teia and objktcom is live
 - teia.art
 - nftbiker.xyz/ (live feed and other tools)
 - Objkt.com
-
-#### coming soon: 
 - hic.af
+- henext.xyz
 
 #### tbd
 - versum
-- henext.xyz
 - others
 
-### if you swap on *hicetnunc.xyz* or hic.af (hicetnunc v2 marketplace contract)
+### if you swap on henext.xyz or hic.af (hicetnunc v2 marketplace contract)
 
 #### your listings will appear on:
 - teia.art
 - nftbiker.xyz (live feed and other tools)
 - hic.af
+- henext.xyz
 
 ### if you swap on *objkt.com* 
 
