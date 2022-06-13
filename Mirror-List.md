@@ -15,11 +15,18 @@ _Main alternative mirror_
 - exact copy of teia.art UI and funcionality
 - Set up without any geoblocking
 ***
+### hic.af
+_Alternative Marketplace/UI for OBJKT Tokens with extended functionality_
+- URL: https://hic.af/
+- Maintainer: [Gwendall](https://twitter.com/gwendall) 
+- Indexer: Can be Choosen (Teia swaps supported)
+- teia swaps supported
+***
 ### Henext
-_Alternative Marketplace/UI for OBJKT Tokens with extended functionality plus teia swap support_
+_Alternative Marketplace/UI for OBJKT Tokens with extended functionality_
 - URL: https://www.henext.xyz/
 - Maintainer: [xfunct](https://twitter.com/xsfunc)
-- Indexer 'hicdex.com' (?)
+- Indexer `api.hicdex.com` (?)
 - supports Teia swaps
 ***
 ### hen.nftbiker.xyz
@@ -36,13 +43,6 @@ _Manitcors testing copy of teia_
 
 ## Hicetnunc swaps only, but stable
 
-### HIC.AF
-_Alternative Marketplace UI for OBJKTs with extended funcionality_
-- URL: https://hic.af/
-- Maintainer: [Gwendall](https://twitter.com/gwendall) 
-- Indexer: Can be Choosen (Teia swaps not yet supported)
-- no teia swaps
-***
 ### hicetnunc.miami
 _Alternative spin to the classic hicetnunc UI with added functionality_
 - Maintainer: https://twitter.com/tezosmiami
@@ -58,6 +58,13 @@ _Alternative spin to the classic hicetnunc UI with added functionality_
 _Official hicetnunc site_
 - not operational anymore
 ***
+### hicetnunc.tez.page
+- _clone of original hicetnunc that is still online_
+- **indexer stuck in time**  
+- URL: https://hicetnunc.tez.page/
+- Maintainer: [hicetnunc2000 lab](https://twitter.com/hicetnunc2000)
+- Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
+***
 ### teia.gltch.tech
 _experimental UI mirror_
 - **This mirrors indexer that is currently unstable** 
@@ -65,7 +72,6 @@ _experimental UI mirror_
 - Maintainer: [Slinkous](https://twitter.com/slinkousart)
 - Indexer: `api.teia.art` (Manitcors teia instance of hicdex)
 - personal mirror of slinkous (UI/Frontend dev for Teia community) for testing and experimentation purposes 
-
 ***
 ### oxxxo.xyz
 _independently run mirror_
@@ -78,15 +84,15 @@ _independently run mirror_
 ***
 ### hen.teztools.io
 _Manitcors testing copy of teia_
+- **Indexer stuck in time**
 - Maintainer: Manitcor of [Teztools](https://twitter.com/TezTools)
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
 - Copy of hicetnunc.xyz UI and funcionality
 - no teia swaps (yet)
-
 ***
 ### hen.hicathon.xyz
 _community mirror set up around hicetnuncs discontinuation_
-- **indexer currently unstable** 
+- **Indexer stuck in time**
 - URL: https://hen.hicathon.xyz/
 - Maintainer: Dead Pixel
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
@@ -94,7 +100,7 @@ _community mirror set up around hicetnuncs discontinuation_
 - no teia swaps (yet)
 ***
 ### glry.art
-- **indexer currently unstable** 
+- **Indexer stuck in time**
 - URL: https://glry.art/
 - Maintainer: [glryxyz](https://twitter.com/glryxyz)
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
@@ -110,20 +116,13 @@ _A GLITCHY MIRROR OF HEN_
 - no teia swaps (yet)
 ***
 ### thenandnow.dev
-- **indexer currently unstable** 
+- **indexer stuck in time** 
 - URL: https://thenandnow.dev/
 - Maintainer: [violet forest](https://twitter.com/violet_forest)
 - Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
 - Violets personal mirror with some additional fuctionality like friends feed and different display of information
 - no teia swaps (yet)
-***
-### hicetnunc.tez.page
-- _clone of original hicetnunc that is still online_
-- **indexer stuck in time**  
-- URL: https://hicetnunc.tez.page/
-- Maintainer: [hicetnunc2000 lab](https://twitter.com/hicetnunc2000)
-- Indexer: `hdapi.teztool.io` (Manitcors hicetnunc instance of hicdex, Teia swaps not supported)
-***
+
 
 
 
