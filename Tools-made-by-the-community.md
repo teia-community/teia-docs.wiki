@@ -129,6 +129,8 @@ This can be combined with Hic et Nunc API CDK to fetch and generate thumbs from 
 
 ## Misc
 
+* [Tax Declaration Software](https://github.com/datcsv/tez-tax) by [datcsv](https://twitter.com/datcsv)
+
 * [redirect browser plugin](https://einaregilsson.com/redirector/) - can be used to change dead mirror links (like hicetnunc.xyz/hicetnunc.art) to funcional ones. for instructions see [sableRaph Tweet](https://twitter.com/sableRaph/status/1524120761539174401?s=20&t=IgL9b5WexlHFxCkGNIBCrQ) - or import this file https://github.com/teia-community/teia-docs/blob/main/DocumentArchive/henmirrorredirector.json
 
 * [TZComet Token Viewer](https://tzcomet.io/#/token/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/6291%3Falways-show-multimedia%3Dtrue) a tool to view all metadata and media data of OBJKTs (even banned ones). Simply paste the OBJKTs ID on top right and press Go.
