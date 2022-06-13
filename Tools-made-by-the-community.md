@@ -5,6 +5,8 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 * [HEO Catalog](https://heo.zmnv.art/) A catalogue of all .glb/.gltf OBJKTs minted on Hicetnunc/Teia 
 
+* [random artists](https://henstorefront.xyz/) included in henstorefront.xyz by [homeworkpunks](https://twitter.com/homeworkpunks)
+
 * [here or there](https://here-or-there.glitch.me/) a visual map of all OBJKTs by Quasimondo
 
 * [singulare.xyz](https://www.singulare.xyz/) by [Tezos Miami](https://twitter.com/tezosmiami) and [ahamartist](https://twitter.com/ahamartist) - a NFT explorer for 1/1 pieces on Tezos (hicetnunc, Teia, objktcom, versum)
@@ -29,6 +31,8 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 ## Batch operations (Swap, Cancel, send)
 
 * [Batch Unswap/Reswap Tool (open)](https://nftbiker.xyz/swap/reswap) by [NFTBiker](https://twitter.com/NFTBiker) - batch cancel or migrate your swaps from various marketplace contracts.
+
+* [batch minting tool](https://henstorefront.xyz/) included in henstorefront.xyz by [homeworkpunks](https://twitter.com/homeworkpunks)
 
 * [Order and Chaos tools](https://tools.orderandchaos.xyz/) by [@__orderandchaos](https://twitter.com/__orderandchaos)
  Older tool but now swaps on teia.art.   "Now swaps on Teia instead of H=N.  So… if you still have H=N swaps you could batch cancel, then batch swap on Teia"  The tool also allows you to select multiple from one wallet and send to another wallet.
