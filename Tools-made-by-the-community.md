@@ -39,11 +39,9 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 * [mmmints.xyz](https://mmm.mmmints.xyz/) by [secondcass](https://twitter.com/secondcass) - view the newest mints from tezos artists that you've collected (teia, objkt, 8bidou, versum and possibly more). If you collect a lot, you may get a big results page. For Hicetnunc activity only you can use [hennycomp](https://hennycomb.glitch.me/)
 
-* [Henext.xyz](www.henext.xyz) by [xfunct](https://twitter.com/xsfunc) has a following feature
+* [hic.af](https://hic.af/) by  [Gwendall](https://twitter.com/gwendall) supports following artists 
 
-***
-
-* [hic.af](https://hic.af/) by  [Gwendall](https://twitter.com/gwendall) supports following artists **Teia swaps not yet supported!**
+* [Henext.xyz](www.henext.xyz) by [xfunct](https://twitter.com/xsfunc) supports following artists 
 
 ## Selling Tools
 
