@@ -35,26 +35,24 @@ The Teia DAO Tokens will be distributet in multiple drops. the main drop will be
 The Tokens wont be airdropped. Instead there will be a website that lets community members claim the tokens based on the distribution model.
 
 We are in the process of testing and discussing some possible distribution models with different rewarding calculations based on activity in the ecosystem.
-find the current distribution proposals with a drop simulation on the teia discourse forum:
 
+here is a general article on the DAO development on our Blog:
+https://blog.teia.art/blog/dao-development-update-01
+
+Here is a thread further discussing, rendering the token distribution
+https://twitter.com/TeiaCommunity/status/1530616482387791873?s=20&t=B34uVYF7hwr8XHEjzhRmWw
+
+based on the latest feedback we simulated the following distribution model:
+https://docs.google.com/spreadsheets/d/1-BzSWTdz5pH9xlEVScEPVeFB5DTpenwn5eIYMJFg4X8/edit?usp=sharing
+
+find the some more distribution proposals with a drop simulation on the teia discourse forum:
 https://discourse.hencommunity.quest/t/teia-dao-token-distribution-discussion/605
 
 -> If you want to voive your opinions or suggestions please write them dwn under this discourse thread or in the #general-dao channel of the teia discord server
 
-- Active users receive TEIA tokens based on their activity interacting with teias/hicetnuncs smartcontracts. To receive tokens they need to have been active on H=N + teia for at least 7 days. Users with less than 7 active days do not receive any tokens (unless they had some hDAOs). This should remove dead wallets, and most of the bot accounts.
-- hDAO holders get 1 TEIA token for each hDAO they owned at the snapshot (the actual snapshot time is still TBD). It could be in the past or in the future). 
-- Restricted wallets will be excluded from the drop.
-- Wallets that clearly washtraded in order to receive hDAO will also be excluded from the drop
-- We will probably add a list of contributors to the project (i.e. tool developers, teia github contributors, active discord members and community managers that will receive additional Teia Tokens (not more than 5% of drop supply)
-- The Teia DAO Tokens will have a fixed total supply. We would deploy a DAO token smart contract with the full supply initially assigned to the drop contract and no tokens can be minted after the inital mint.
-- The Token claim will happen within a fixed period (tbd). Unclaimed tokens after that period will be transferred to the DAO treasury along with a fixed amount for future drops. (we don't expect every wallet to claim their DAO Tokens). A second drop (only rewarding activity) could happen for example one year after the first drop to distribute some tokens for active users of the "early teia DAO"
-- The treasury can transfer/distribute Tokens only via a proper DAO proposal.
+
 
 There is also a (partly outdated) [working doc on the tokenomics](https://docs.google.com/document/d/19e-UrTX5ME5ZUVpyc7ZunrTckJgei5UQsCeCHfB0nnk/edit#) and a [discourse thread](https://discourse.hencommunity.quest/t/the-hic-et-nunc-dao-implementation-discussion/286/21), the model will need to be adjusted along the [legal discusion](https://discourse.hencommunity.quest/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1) the current prototype follows the FA2 standard and includes many on-chain views + an integrated token balance history via checkpoints
-
-### To hDAO or not to hDAO?
-
-One big point of discussion is: Should hDAO holders be eligible to claim an amount Teia governance Tokens relative to the amount of hDAO they hold? There seem to be two opposing views on the subject: On the one Hand, hDAO is fairly well distributed among hicetnunc OGs and Teia has devinite ties to the history of hicetnunc, on the other hand there is the argument that hDAOs where not distributed by the Teia community and should be viewed as not relevant to the Teia governance The community will have to decide on that. currently the soft consensus seems to tend towards rewarding hDAO holders.
 
 ## Open Questions and Tasks for the DAO implementation
 
@@ -64,9 +62,7 @@ A lot of important questions need to be answered, such as:
 - decide on a roadmap for the DAO launch and voting on the registration and the first budget along with the roadmap (s working doc: https://docs.google.com/document/d/1bdg8_jPRuK-6Q6r6xj6zgEiHDNR9fcsj8hNsu8zS2Ho/edit?usp=sharing)
 - Deciding on the distribution models (see above) and doing the drop
 - Improving the User Interfaces for all DAO sites (looking for frontend DEVs)
-- Should we use a [quadratic voting](https://en.wikipedia.org/wiki/Quadratic_voting) model to avoid people with a lot of tokens from having too much voting power? If so how do we avoid possible [sibyl attacks](https://en.wikipedia.org/wiki/Sybil_attack)
-- Which fraction of the votes will go to the equity representatives, and how is that list determined/updated? (proposed: about 30%)
-- What should be the max amount of tokens one wallet can hold? (see above, to avoid requiring KYC if registering the DAO in the Marshall Islands)
+k)
 - how "binding" are voted on proposals if they vote in favor of something that requires dev ressources the volunteers can't or dont want to donate to the project? should we hire developers? If we hire, that could be a problem for volunteer workers. Should we implement a bounty system?
 
 ## DAO Smart-Contract Development
