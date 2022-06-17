@@ -9,7 +9,10 @@ https://tzkt.io/KT1PHubm9HtyQEJ4BBpMTVomq6mhbfNZ9z5w/storage/
 
 ### collab contract swaps
 
-currently collab contract swaps on teia.art will still be onto hicetnunc v2 marketplace contract for technical reasons. The dev team works on bringig collab contract swaps to the new teia marketplace contract
+Update: since 14th of June 2022 contract swaps get swapped onto the Teia marketplace contract, too.
+Before that, collab swaps happened onto the hen v2 contract
+If you want to bring your old collab swaps onto the teia marketrplace contract, simply cancel and reswap them.
+
 
 ## infra cost donations
 
