@@ -36,10 +36,15 @@ index_name is now name
 Whenever the is hic_et_nunc just remove it like so:
 
 `hic_et_nunc_holder`-> `holder`
+
 `hic_et_nunc_trade`-> `trade`
+
 `hic_et_nunc_shareholder`-> `shareholder`
+
 `hic_et_nunc_splitcontract` -> `splitcontract`
+
 `hic_et_nunc_token_by_pk`-> `token_by_pk`
+
 `hic_et_nunc_swap`-> `swap`
 
 Adds a new OPID field with the tx ID
