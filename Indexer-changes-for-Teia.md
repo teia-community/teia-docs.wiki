@@ -31,7 +31,9 @@ Note that the swap.id property remains as before and still contains the id recei
 ### Updating from the old api schema (hicdex) to the new:
 
 `hic_et_nunc_dipdup_state`-> `dipdup_index`
+
 index_name is now name 
+
 
 Whenever the is hic_et_nunc just remove it like so:
 
@@ -46,5 +48,6 @@ Whenever the is hic_et_nunc just remove it like so:
 `hic_et_nunc_token_by_pk`-> `token_by_pk`
 
 `hic_et_nunc_swap`-> `swap`
+
 
 Adds a new OPID field with the tx ID
