@@ -6,6 +6,11 @@ As an artist creating new work or as a collector buying artistic work, certain r
 These rights vary in different legal jurisdictions, since countries make different laws on copyright, but this document will attempt to give a general overview.
 
 Generally, an artist will have full rights to their own work unless it was made in the course of working for someone else (eg if you designed something for your  workplace or created art (or code) in the course of your job).
+
+After a certain period after the orignal creator has died (varies from legislation to legislation, often between 70-90 years) the rights of a creations become public domain, meaning they can be used freely. (please note that even thogh something is in public domain, we encourage fair attribution, the fact that something is in public domain does not mean you can plagiarise the work)
+
+At all times please check also the code of conduct:
+https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#copyright-and-intellectual-property
  
  
 ### Artists
@@ -14,13 +19,6 @@ Whenever someone creates any kind of creative work, all rights soleley belong to
 The creator may or may not choose to put their creation under a specific license afterwards, that might change the availability of the intellectual property to others but the creator still holds the intellectual property to the work.
 
 A license can specify how others are allowed to use the content: For example it can be put into public domain, meaning everyone is now allowed to use, remix, transform the content without limits. If no license is specified by the creator, the rights to the content remain reserved.
-
-
-
-After a certain period after the orignal creator has died (varies from legislation to legislation) the rights of a creations become public domain, meaning they can be used freely. (please note that even tho something is in public domain, we encourage fair attribution, the fact that something is in public domain does not mean you can plagiarise the work)
-
-At all times please check also the code of conduct:
-https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#copyright-and-intellectual-property
 
 
 #### Licensing options available upon mint
