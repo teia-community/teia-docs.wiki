@@ -66,7 +66,6 @@ Since March 9th, 2022 mutual swap support for teia and objktcom is live
 - teia.art
 - nftbiker.xyz/ (live feed and other tools)
 - Objkt.com
-- hic.af
 - henext.xyz
 
 #### tbd
@@ -80,6 +79,7 @@ Since March 9th, 2022 mutual swap support for teia and objktcom is live
 - nftbiker.xyz (live feed and other tools)
 - hic.af
 - henext.xyz
+- hic.af
 
 ### if you swap on *objkt.com* 
 
