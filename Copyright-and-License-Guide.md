@@ -31,9 +31,9 @@ Teia.art now has a dropdown to select the license under which you want to place 
 
 If you don’t select anything, or select None (all rights reserved), your collectors have ownership of your work and are allowed to put it up for resale, but they do not gain any copyright or rights to reuse or rework your original.
 
-In the dropdown menue, you can assign more liberal rights.
+## In the dropdown menue, you can assign more liberal rights.
 
-## NONE
+### NONE
 
 You reserve all rights - as sated above this is the default with any creation. if not specified otherwise the creator holds all right until specified otherwise.
  
