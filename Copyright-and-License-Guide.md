@@ -15,20 +15,29 @@ The creator may or may not choose to put their creation under a specific license
 
 A license can specify how others are allowed to use the content: For example it can be put into public domain, meaning everyone is now allowed to use, remix, transform the content without limits. If no license is specified by the creator, the rights to the content remain reserved.
 
+
+
+After a certain period after the orignal creator has died (varies from legislation to legislation) the rights of a creations become public domain, meaning they can be used freely. (please note that even tho something is in public domain, we encourage fair attribution, the fact that something is in public domain does not mean you can plagiarise the work)
+
+At all times please check also the code of conduct:
+https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#copyright-and-intellectual-property
+
+
+#### Licensing options available upon mint
+
 When you mint and swap a work, it becomes available for collectors. Teia.art now has a dropdown to select the license under which you want to place your work.
 
 If you don’t select anything, or select None (all rights reserved), your collectors have ownership of your work and are allowed to put it up for resale, but they do not gain any copyright or rights to reuse or rework your original.
 
-> For more detail see[ https://creativecommons.org/licenses](https://creativecommons.org/licenses)
-
-#### Licenses available upon mint
+> For more details on the licensing options, see[ https://creativecommons.org/licenses](https://creativecommons.org/licenses)
 
 With the dropdown, you can assign more liberal rights. With CC (Creative Commons) licences you can give people the right to reuse your work in various ways:
 
+- **NONE** you reserve all rights - as sated above this is the default with any creation. if not specified otherwise the creator holds all right until specified otherwise
 - **CC aka Creative Commons**: work is offered for reuse,  including commercially unless the licence states otherwise
 - **Attribution** means that anyone reusing the work must give credit to the originator
 - **Sharealike** means reuse must be done applying the same licence
-- **NONE** you reserve all rights
+
 
 - **CC- BY-4.0 (Attribution)** you give rights to share / adapt
 - **CC- BY-SA 4.0 (Attribution Sharealike)** you give rights to share etc with same licence applying
