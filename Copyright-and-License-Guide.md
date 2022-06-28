@@ -1,5 +1,3 @@
-## Rights, copyright, permissions and restrictions
-
 _Use this as a guide for rights and licensing for minted and collected works on Teia and other nft platforms as well as creating art in general._
 
 As an artist creating new work or as a collector buying artistic work, certain rights to display and re-use apply.
@@ -13,38 +11,63 @@ At all times please check also the code of conduct:
 https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#copyright-and-intellectual-property
  
  
-### Artists
+## Artists
 
 Whenever someone creates any kind of creative work, all rights soleley belong to the creator (=all rights reserved).
 The creator may or may not choose to put their creation under a specific license afterwards, that might change the availability of the intellectual property to others but the creator still holds the intellectual property to the work.
 
 A license can specify how others are allowed to use the content: For example it can be put into public domain, meaning everyone is now allowed to use, remix, transform the content without limits. If no license is specified by the creator, the rights to the content remain reserved.
 
-
-#### Licensing options available upon mint
-
-When you mint and swap a work, it becomes available for collectors. Teia.art now has a dropdown to select the license under which you want to place your work.
-
-If you don’t select anything, or select None (all rights reserved), your collectors have ownership of your work and are allowed to put it up for resale, but they do not gain any copyright or rights to reuse or rework your original.
-
-> For more details on the licensing options, see[ https://creativecommons.org/licenses](https://creativecommons.org/licenses)
-
-With the dropdown, you can assign more liberal rights. With CC (Creative Commons) licences you can give people the right to reuse your work in various ways:
-
-- **NONE** you reserve all rights - as sated above this is the default with any creation. if not specified otherwise the creator holds all right until specified otherwise
-- **CC aka Creative Commons**: work is offered for reuse,  including commercially unless the licence states otherwise
+With CC (Creative Commons) licences you can give people the right to reuse your work in various ways:
+- **CC aka Creative Commons**: work is offered for reuse,  including commercially unless the licence states otherwise.
 - **Attribution** means that anyone reusing the work must give credit to the originator
 - **Sharealike** means reuse must be done applying the same licence
 
 
-- **CC- BY-4.0 (Attribution)** you give rights to share / adapt
-- **CC- BY-SA 4.0 (Attribution Sharealike)** you give rights to share etc with same licence applying
-- **CC- BY-ND 4.0 (Attribution-NoDerivs)** rights to reuse but not adapt  
-- **CC- BY-NC 4.0 (Attribution-NonCommercial)** only non-commercial reuse
-- **CC- BY-NC-SA 4.0 (Attribution-NonCommercial-Sharealike)** only non-commercial reuse with same licence applying
-- **CC- BY-NC-ND 4.0 (Attribution-NonCommercial-NoDerivs)** non-commercial reuse only,  no adaptations allowed
-- **CUSTOM** specify your own licence in the description (for experienced users)
+### Licensing options available upon mint
+
+When you mint and swap a work, it becomes available for collectors. 
+Teia.art now has a dropdown to select the license under which you want to place your work.
+
+If you don’t select anything, or select None (all rights reserved), your collectors have ownership of your work and are allowed to put it up for resale, but they do not gain any copyright or rights to reuse or rework your original.
+
+In the dropdown menue, you can assign more liberal rights.
+
+## NONE
+
+You reserve all rights - as sated above this is the default with any creation. if not specified otherwise the creator holds all right until specified otherwise.
  
+### CC- BY-4.0 (Attribution)
+
+you give rights to share / adapt
+
+### CC- BY-SA 4.0 (Attribution Sharealike)
+
+You give rights to share etc with same licence applying
+
+### CC- BY-ND 4.0 (Attribution-NoDerivs)
+
+Rights to reuse but not adapt  
+
+### CC- BY-NC 4.0 (Attribution-NonCommercial)
+
+Non-commercial reuse only.
+
+### CC- BY-NC-SA 4.0 (Attribution-NonCommercial-Sharealike)
+
+Only non-commercial reuse with same licence applying
+
+### CC- BY-NC-ND 4.0 (Attribution-NonCommercial-NoDerivs)
+
+non-commercial reuse only,  no adaptations allowed
+
+### CUSTOM
+
+specify your own licence in the description (for experienced users)
+
+ 
+For more details on the licensing options, see [https://creativecommons.org/licenses](https://creativecommons.org/licenses)
+
  
 ### Collectors and use of collected work
 
