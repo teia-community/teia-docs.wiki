@@ -23,7 +23,7 @@ With CC (Creative Commons) licences you can give people the right to reuse your 
 - **Attribution** means that anyone reusing the work must give credit to the originator
 - **Sharealike** means reuse must be done applying the same licence
 
-### Collectors and use of collected work
+## Collectors and use of collected work
 
 Unless it is stated otherwise, you have ownership of the token you collected, for your personal use and display. You have the right to put the work up for sale (with any royalties going back to the artist – in the case of future cross platform trade where the blockchain royalty may get broken, you have a moral obligation to respect the original royalty set by the artist).
 You do not have full copyright, or the right to do whatever you wish with the piece. You cannot use the piece commercially, in another work or as the basis for another work without the artist’s express permission. Some artists may give the right to fully use, transform etc, but you should be sure of those rights before you use.
@@ -31,7 +31,7 @@ You have the right to show work privately and probably have the right to print a
 Some collectors want to share their collection publicly, on websites, virtual galleries or in physical galleries on screen.  This is not so clear, and ideally should be discussed with the artist especially when shown in commercial premises. Use your own judgement here.
 
 
-### Glossary: Licensing options available upon mint
+## Glossary: Licensing options available upon mint
 
 When you mint and swap a work, it becomes available for collectors. 
 Teia.art now has a dropdown to select the license under which you want to place your work.
