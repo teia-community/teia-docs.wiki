@@ -76,4 +76,87 @@ specify your own licence in the description (for experienced users)
  
 
 
+# Copyright, copymints and plagiarism - 
  
+TLDR
+If you are using other people’s work in any way, in your own work, eg collage, ‘quoting’, tributes you are responsible for checking and obtaining any rights that are required in the original.
+Just to be clear, none of the following should be taken as legal advice or should be used as-is as a defence against infringements. Copyright varies by country and you are advised to seek a lawyer in your own country if you get into serious trouble with any of this.
+-------
+
+Very little art is truly unique and original in one sense. Art build on history and artists refer to historical work in both subtle and obvious ways. Artists are influenced by what they see – from landscapes and the natural world to building design, graphic design, fashion, film, tv and other art.
+Many serious artists learnt techniques by copying another artist’s style or even directly copying a work to understand how it was constructed.
+What happens in private is probably of little concern here – if you copy a work to learn a style, work through a youtube tutorial to understand a Blender technique, mirror the photographic style of a famous photographer, no one is watching too carefully.
+If however, you decide to show such work publicly and especially if you put a price on that work, you step into an area where others will rightly want to know if the work is your own, if it is a tribute, whether it used copyrighted material or whether it’s a direct copy and intended to fool them into parting with some money.
+If you mint an NFT, the platform may want to be sure that you have rights to use the content, especially if the item is a tribute or somehow refers to other prominent existing work. United States copyright law has a ‘notice-and-takedown system’ where rights-holders send notice to an online service and the service is obligated to act on that takedown quickly. Most platforms will not have resources to check and will immediately remove the item. You will be notified by the platform and then it is up to you to counter the takedown.    
+
+## Copyright
+
+Laws exist in most countries giving rights of use or control over artistic creations. These are usually limited in time. After that time – often some years after the artists death – the work *may* become copyright-free.
+Much discussion on copyright revolves around the particular case of US law, which is not always appropriate. Whilst the US has tried hard to get their version of copyright laws into other country’s domestic laws, many countries have quite different laws around such ownership of creative material and the issue becomes more complex when work is shown and sold across borders.
+An aspect of copyright in relation to digital art right now (2022) is the use of copyrighted work in the training of AI systems. Rightclicksave.com have a discussion that argues such training should be considered Fair-Use [https://www.rightclicksave.com/article/gan-art-and-the-fair-use-of-nfts]
+ 
+## Derivative work
+
+This is a term in copyright law that defines a work that is based on or includes part of another original work. True derivative works gain their own rights, but the adaption must be substantial, and should show the artistic personality of the deriving artist.
+ 
+## Copyminting
+
+This term generally means the duplication of someone else’s artwork on an nft platform (or across several platforms). NFT platforms will ban you if you are found to be copyminting, and really, you should be considering your own ethical nature if you want to do this.  In the future copyminters will be sent to low lying islands where they can copy each other, fight about it and deal with sea level rise once they notice that. Yes, we dislike you at least that much.
+ 
+## Double-minting
+
+Refers to the duplication of an artist’s own work. This is seen as a problem because an edition of an NFT should be unique. That is, if you mint an edition of 20 of a piece of art, you should never mint that same work again because it would be at minimum an ethical breech of the contract with your collectors. It’s also unprofessional and most collectors would be wary of buying further pieces.
+Double-minting can happen by accident, for instance if you realise a mistake in your initial mint, and you remint it to correct that. Ideally, you would burn the first mint before reminting. If not, burn it as soon as possible. Be aware that if you don’t burn the initial, someone may buy it, and then you will have to convince them to burn their copy in order to burn all of that mistake mint (because you can’t burn a token that you don’t own, even if you are the artist).
+ 
+## Plagiarism
+
+This is the act of representing someone else’s work as your own. Many artists, photographers, writers and musicians have dabbled in this and again the line can be narrow between inspiration and rip-off. It is always a bad look if you are accused of it – it diminishes integrity and ethics which reflect on your art. Be very aware of your intentions and actions and read up on such issues if you work with the material of others.
+In terms of code reuse, this may vary between platforms but generally you should have added substantial input into any code you reuse (which is not just changing variable names or removing comments for example). Code reuse is seen as fine for learning technique but not for creating work that is intended for sale. The discord for platform fx(hash) is worth reading and asking questions in, if you have doubts around code-based generative work.
+ 
+## Fair use
+
+Wikipedia defines fair use as “a doctrine in United States law that permits limited use of copyrighted material without having to first acquire permission from the copyright holder”. [https://en.wikipedia.org/wiki/Fair_use]
+Fair use acts as a way to balance the rights of copyright holders with the rights of the public around creative work. The definition of fair use is a legal one, which revolves around factures including the nature of the original, how much of the original is used, whether it’s a commercial use and how such use affects the potential market of the original.
+But note that fair use only applies in the US. The Wikipedia article gives some information on its influence in the law internationally, but don’t just assume you can rely on it if you don’t reside in the US.
+Many Commonwealth countries including Australia, Aotearoa/New Zealand and the UK use the more restrictive ‘fair dealing’ concept. [https://en.wikipedia.org/wiki/Fair_dealing]
+ 
+## Trademarks
+
+From Wikipedia – “A trademark is a type of intellectual property consisting of a recognizable sign, design, or expression that identifies products or services from a particular source and distinguishes them from others”.
+If you use an organisation’s trademark or branding you may open yourself up to litigation. Trademarks can expire and be limited in geographical use. They may also have fair us / fair dealing limitations
+ 
+For one artist’s views on all of the above, Tyler Hobbs, who created the Fidenza generative series and trademarked the term, has written an extensive piece along with some good examples of reuse of his work here [https://tylerxhobbs.com/artist-ownership-of-works].
+Once you’ve read Tyler’s point of view, rightclicksave detail the other side of the coin, detailing Shilly Preston’s dilemma with an AI remix of Hobbs work with that of Xer0x [https://www.rightclicksave.com/article/on-the-artist-and-long-form-generative-art]
+ 
+## Public Domain
+
+Work in the public domain is essentially owned by everyone. Either the existing copyright has expired or the artist explicitly gave those rights to it.
+Note that often work that is put online in the public domain still has some rights attached to it by the platform that shows it or owns it. For instance they may require attribution of them as source, or allow use as long as it is stated that they are not endorsing anything or their name is not used.
+Most NFT platforms expect that if public domain work is used, that it undergoes some substantive creative transformation.
+If you mint public domain work you should at minimum note that it is public domain and attribute the initial creator if possible. Be aware that some platform’s Code of Conduct may not allow this, and your account might be banned. Also note that the copyminting rule means that untransformed public domain work that is minted may get banned if someone else also mints that work (since two identical works are not allowed).
+
+Creative Commons
+https://creativecommons.org/about/
+A US non-profit that sees current copyright laws as too restrictive for creative endeavour, deeming that it favours the large and dominant content creators.
+One major initiative is the CC licences (which teia and versum offer on their minting pages). These licences allow some rights to be given away while others are retained. For instance, non-commercial use may be allowed while the artist retains the right for commercial use, and also requires any use to include attribution to them.
+Note that if you give fully open rights to everyone, you may see uses that offend you, and commercial use that does not compensate you.
+Note also that you cannot give away any rights that you don’t already have. For instance, an image of a brand or of another person, minted under CC0 (all rights waved), doesn’t allow another user to use the brand or the person’s likeness however they like.
+ 
+## What rights are given when an NFT is collected?
+
+Unless stated in the licence, copyright does not transfer to the collector, in the same way that a physical artwork remains the copyright of a painter, sculptor etc. 
+Collectors can’t just print works and sell them (or if they do, they should expect a copyright infringement notice).
+The collector has the right to show the work privately and to resell the work (while respecting any royalties agreement). They may not have the right to show the work publicly, either online or in a gallery, without the artist’s permission.
+ 
+## What about commissioned work?
+
+If work was commissioned by an employer, then it may well not be in your ownership as your employer will have rights over it.
+If a collector commissioned a work from you, they will only get the same rights as if they had collected a work you had up for sale – unless they drew up a contract specifically for this.
+ 
+## What is allowed in the NFT space?
+
+Most if not all platforms will not allow double-minting and copyminting. Obvious plagiarism is akin to copyminting.
+When minting work that includes or obviously refers to the work of others, the safest practice is to make sure you have or get permissions from any original creators AND to acknowledge this in the description of the work (not just in your social media posts).
+If you are using trademarks, especially of large or litigious brand-owners you should expect that your work might get taken down or your account banned.
+Bottom line – if you make use of other’s work in your own, read up on all these issues, be informed of your rights and the rights of others. Be prepared if you are challenged, or else question your own motives for creating such work – if it’s purely to profit, you are probably on shaky ground and perhaps you should reconsider and do something else. 
+
