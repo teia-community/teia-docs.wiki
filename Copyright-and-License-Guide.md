@@ -76,12 +76,13 @@ specify your own licence in the description (for experienced users)
  
 
 
-# Copyright, copymints and plagiarism - 
- 
-TLDR
+# Copyright, copymints and plagiarism
+
+## TLDR
+
 If you are using other people’s work in any way, in your own work, eg collage, ‘quoting’, tributes you are responsible for checking and obtaining any rights that are required in the original.
 Just to be clear, none of the following should be taken as legal advice or should be used as-is as a defence against infringements. Copyright varies by country and you are advised to seek a lawyer in your own country if you get into serious trouble with any of this.
--------
+
 
 Very little art is truly unique and original in one sense. Art build on history and artists refer to historical work in both subtle and obvious ways. Artists are influenced by what they see – from landscapes and the natural world to building design, graphic design, fashion, film, tv and other art.
 Many serious artists learnt techniques by copying another artist’s style or even directly copying a work to understand how it was constructed.
