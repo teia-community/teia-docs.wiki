@@ -127,7 +127,7 @@ This can be combined with Hic et Nunc API CDK to fetch and generate thumbs from 
 
 ## Open Indexers
 
-* [Teztok](https://www.teztok.com/) An indexer that aggregates and normalizes NFT related data on the Tezos Blockchain and provides a GraphQL API for developers. Note that the indexer is still being developed and in an experimental state. Marketplace Agnostic.
+* [Teztok](https://www.teztok.com/) An indexer that aggregates and normalizes NFT related data on the Tezos Blockchain and provides a GraphQL API for developers. Note that the indexer is still being developed and in an experimental state. Marketplace Agnostic. [GraphiQL](https://graphiql.teztok.com/)
 
 * [hicdex](https://hicdex.com/) a blockchain indexer and GraphQL API for hicetnunc by [marchingsquare](https://twitter.com/marchingsquare) **Teia swaps not supported!**
 
