@@ -3,6 +3,8 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 ## Discovery Tools
 
+* [Teztok Live feed](https://live.teztok.com/) Customizable Tezos NFT Live feed that includes minting, swapping, sales offers across marketplaces
+
 * [HEO Catalog](https://heo.zmnv.art/) A catalogue of all .glb/.gltf OBJKTs minted on Hicetnunc/Teia 
 
 * [random artists](https://henstorefront.xyz/) included in henstorefront.xyz by [homeworkpunks](https://twitter.com/homeworkpunks)
