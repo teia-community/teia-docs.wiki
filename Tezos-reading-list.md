@@ -4,7 +4,10 @@ Want to read about art, find out more about the artists? Here’s a reading (and
 
 ## Minted Zines
 
+Zines that are minted as NFTs
+
  ### The Tickle  
+
 expanding on artists through an ongoing magazine style PDF every Friday, minted on H=N/Teia as an objkt and also freely available to read. Already at issue 40, it started life as In The Tickle of Warhols Fruit and was one of the first. 
 
 Also with twitter spaces most Tuesdays (meet the artist) and Thursdays (meet this issue’s artists)
@@ -32,9 +35,16 @@ Monthly Clean NFT Comic Zine!
 
 https://teia.art/slothzine
 
+### THE DARK PASSENGER NEVER ANSWERED
+
+a lo-fi microfiction zine from HYPERREAL PRESS, featuring experiments in storytelling that sit in the vibrant space between literary and genre work - with a lean towards the ontological.
+
+https://objkt.com/collection/KT1NF7g5pDPnn3gXa7vZp2MFu2D2Ju51E3Xj
+
 ## Web Formats
 
 ### i.illucid  
+
 The writings and interviews of Marcelo Soria-Rodriguez   @msoriaro
 
 **https://www.iillucid.com/**
