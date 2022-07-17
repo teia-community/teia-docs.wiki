@@ -37,7 +37,7 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 * [batch minting tool](https://henstorefront.xyz/) included in henstorefront.xyz by [homeworkpunks](https://twitter.com/homeworkpunks)
 
 * [Order and Chaos tools](https://tools.orderandchaos.xyz/) by [@__orderandchaos](https://twitter.com/__orderandchaos)
- Older tool but now swaps on teia.art.   "Now swaps on Teia instead of H=N.  So… if you still have H=N swaps you could batch cancel, then batch swap on Teia"  The tool also allows you to select multiple from one wallet and send to another wallet.
+ Older tool but now swaps on teia.art.   "Now swaps on Teia instead of H=N.  So… if you still have H=N v1/v2 swaps you could batch cancel, then batch swap on Teia"  The tool also allows you to select multiple from one wallet and send to another wallet.  
 
 * [FA2 token batch sender](https://batch.xtz.tools) by [PureSpider](https://twitter.com/PureSpider) - Makes it a lot easier to send lots of tokens to many people at once - no more waiting for your wallet to confirm transactions one by one
 
