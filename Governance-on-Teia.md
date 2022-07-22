@@ -46,13 +46,13 @@ based on the latest feedback we simulated the following distribution model:
 https://docs.google.com/spreadsheets/d/1-BzSWTdz5pH9xlEVScEPVeFB5DTpenwn5eIYMJFg4X8/edit?usp=sharing
 
 find the some more distribution proposals with a drop simulation on the teia discourse forum:
-https://discourse.hencommunity.quest/t/teia-dao-token-distribution-discussion/605
+https://discourse.teia.art/t/teia-dao-token-distribution-discussion/605
 
 -> If you want to voive your opinions or suggestions please write them dwn under this discourse thread or in the #general-dao channel of the teia discord server
 
 
 
-There is also a (partly outdated) [working doc on the tokenomics](https://docs.google.com/document/d/19e-UrTX5ME5ZUVpyc7ZunrTckJgei5UQsCeCHfB0nnk/edit#) and a [discourse thread](https://discourse.hencommunity.quest/t/the-hic-et-nunc-dao-implementation-discussion/286/21), the model will need to be adjusted along the [legal discusion](https://discourse.hencommunity.quest/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1) the current prototype follows the FA2 standard and includes many on-chain views + an integrated token balance history via checkpoints
+There is also a (partly outdated) [working doc on the tokenomics](https://docs.google.com/document/d/19e-UrTX5ME5ZUVpyc7ZunrTckJgei5UQsCeCHfB0nnk/edit#) and a [discourse thread](https://discourse.teia.art/t/the-hic-et-nunc-dao-implementation-discussion/286/21), the model will need to be adjusted along the [legal discusion](https://discourse.teia.art/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1) the current prototype follows the FA2 standard and includes many on-chain views + an integrated token balance history via checkpoints
 
 ## Open Questions and Tasks for the DAO implementation
 
