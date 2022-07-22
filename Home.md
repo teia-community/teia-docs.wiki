@@ -15,7 +15,7 @@ the sum of our members.
 - [teia.art](https://teia.art)
 - [The Teia Blog](https://blog.teia.art)
 - [Teia Community Discord Server](https://discord.gg/nFhy5Qeh)
-- [Discourse Forum](https://discourse.hencommunity.quest/)
+- [Discourse Forum](https://discourse.teia.art/)
 - [Teia Vote](https://vote.hencommunity.quest/)
 - [Roadmap and Current Working Groups on Notion](https://teia-community.notion.site/teia-community/TEIA-COMMUNITY-3a21f2ddd52b40069c7809b85a7ffbf3)
 
