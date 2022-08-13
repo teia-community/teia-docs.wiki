@@ -3,7 +3,9 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 ## Discovery Tools
 
-* [Teztok Live feed](https://live.teztok.com/) Customizable Tezos NFT Live feed that includes minting, swapping, sales offers across marketplaces
+* [Teztok Live feed](https://live.teztok.com/) Customizable Tezos NFT Live feed that includes minting, swapping, sales offers across marketplaces.
+
+* [Hen Radio](https://hen.radio/) Browse and enjoy music NFTs minted on Teia/Hicetnunc. By working group 7.2 with [orderandchaos](https://twitter.com/__orderandchaos) , during the first Hicathon. Supports MP3, WAV, and OGG. Can be embedded into any websites. 
 
 * [HEO Catalog](https://heo.zmnv.art/) A catalogue of all .glb/.gltf OBJKTs minted on Hicetnunc/Teia 
 
@@ -17,27 +19,22 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 ***
 
-* [Hen Radio](https://hen.radio/) Browse and enjoy music NFTs minted on Teia/Hicetnunc. By working group 7.2 with [orderandchaos](https://twitter.com/__orderandchaos) , during the first Hicathon. Supports MP3, WAV, and OGG. Can be embedded into any websites. **Teia swaps not yet supported!**
+
 
 * [Discovery Tool](https://projects.stroep.nl/hicetnunc/v2/#discover), [Filter by tags](https://projects.stroep.nl/hicetnunc/v2/#tags) and [Top creators](https://projects.stroep.nl/hicetnunc/v2/#creators) by Mark Knol **Teia swaps not (yet) supported!**
 
 * [Discover OBJKTs by price tiers](https://hicetnunc.miketyka.com) by Mike Tyka **Teia swaps not (yet) supported!**
 
-* [Top 100 Artists by Income](https://hashquine.github.io/hicetnunc/artists-by-income-3/index.html) by HashQuine **data seems outdated**
-
-* [HEN User Discovery Tool](https://karengin.com/hen/#tz1ZuRLk8zSwHB9T9FzDQqsiryXprLrH5xF2) by [Art Alternator](https://twitter.com/aalternator) **data seems outdated**
-
-* [Objkts explorer: Stats and RT feeds from hicetnunc's contract](https://objkts.xyz/) by @branksypop **currently down it seems**
 
 
 ## Batch operations (Swap, Cancel, send)
 
+* [Order and Chaos tools](https://tools.orderandchaos.xyz/) by [@__orderandchaos](https://twitter.com/__orderandchaos)
+ Older tool but now swaps on teia.art.   "Now swaps on Teia instead of H=N.  So… if you still have H=N v1/v2 swaps you could batch cancel, then batch swap on Teia"  The tool also allows you to select multiple from one wallet and send to another wallet.  
+
 * [Batch Unswap/Reswap Tool (open)](https://nftbiker.xyz/swap/reswap) by [NFTBiker](https://twitter.com/NFTBiker) - batch cancel or migrate your swaps from various marketplace contracts.
 
 * [batch minting tool](https://henstorefront.xyz/) included in henstorefront.xyz by [homeworkpunks](https://twitter.com/homeworkpunks)
-
-* [Order and Chaos tools](https://tools.orderandchaos.xyz/) by [@__orderandchaos](https://twitter.com/__orderandchaos)
- Older tool but now swaps on teia.art.   "Now swaps on Teia instead of H=N.  So… if you still have H=N v1/v2 swaps you could batch cancel, then batch swap on Teia"  The tool also allows you to select multiple from one wallet and send to another wallet.  
 
 * [FA2 token batch sender](https://batch.xtz.tools) by [PureSpider](https://twitter.com/PureSpider) - Makes it a lot easier to send lots of tokens to many people at once - no more waiting for your wallet to confirm transactions one by one
 
@@ -61,15 +58,17 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 * [Artist summary (open)](https://nftbiker.xyz/artist) by [NFTBiker](https://twitter.com/NFTBiker) 
 
+* [Secondary market sales on hicdex.com](https://hicdex.com/my-secondary-market-sales)
+
 ***
 
-* [Audit tool](https://hicetnunc.miketyka.com/audit) by Mike Tyka Audit your creations and collection, see transaction histories. **Teia trades not (yet) supported!**
+* [Audit tool](https://hicetnunc.miketyka.com/audit) by Mike Tyka Audit your creations and collection, see transaction histories. **data seems outdated**
 
-* [glry.xyz - Collection Appraisal](https://glry.xyz/value) **Teia trades not (yet) supported!**
+* [glry.xyz - Collection Appraisal](https://glry.xyz/value) **needs indexer update**
 
-* [glry.xyz - Capital Gains and Losses](https://glry.xyz/gains) for Hic et Nunc Sales History, Gains and Losses. **Teia trades not (yet) supported!**
+* [glry.xyz - Capital Gains and Losses](https://glry.xyz/gains) for Hic et Nunc Sales History, Gains and Losses. **needs indexer update**
 
-* [Secondary market sales on hicdex.com](https://hicdex.com/my-secondary-market-sales) **Teia trades not supported!**
+
 
 ## Giveaway Tools
 * [hic et dono](https://dono.xtz.tools/) by [PureSpider](https://twitter.com/PureSpider) - put giveaway OBJKTs up for people to collect only 1 edition per wallet.
@@ -132,6 +131,8 @@ This can be combined with Hic et Nunc API CDK to fetch and generate thumbs from 
 * [hicdex](https://hicdex.com/) a blockchain indexer and GraphQL API for hicetnunc by [marchingsquare](https://twitter.com/marchingsquare) **Teia swaps not supported!**
 
 ## Misc
+
+* [Barter Tool](https://barter.nftbiker.xyz/) by [NFTBiker](https://twitter.com/NFTBiker) and [jagracar](https://twitter.com/jagracar) trade NFTs with other NFTs trustlessly.
 
 * [Tax Declaration Software](https://github.com/datcsv/tez-tax) by [datcsv](https://twitter.com/datcsv)
 
