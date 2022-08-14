@@ -155,7 +155,7 @@ The copymint team operates on the following Terms and work voluntarily to keep T
 
 - **Freeloading:** abusing the services or infrastructure of teia in ways that put the platform in danger. Ie by minting excessive amounts of tokens in short periods of time. Cases like this don't necessarily result in a ban but Teia might need to reduce the impact on its infrastructure I. E. By unpinning the content. 
 
-- **Illegal content:** Minting material that glorifies human rights violations or is soley pornographic without artistic expression. This applies especially but is not limited to cases of copied or filtered pornographic content stolen from third parties. (Note that NSFW material is generally allowed for artistic expression). Depictions of acts that are illegal under various jurisdictions might need to be restricted too to protect Teia from legal liability.
+- **Illegal content:** Minting material that glorifies human rights violations or is soley pornographic without artistic expression. This applies especially but is not limited to cases of copied or filtered pornographic content stolen from third parties. (Note that NSFW material is generally allowed for artistic expression if classified properly). Depictions of acts that are illegal under various jurisdictions might need to be restricted too to protect Teia from legal liability.
 
 - **Violating the Terms and conditions or Code of Conduct in other ways:** Mainly if it is overtly abusive to another group, invokes violence, or intimidates, harasses or impersonates.
 
