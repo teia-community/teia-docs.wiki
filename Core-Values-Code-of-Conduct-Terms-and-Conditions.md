@@ -155,10 +155,11 @@ The copymint team operates on the following Terms and work voluntarily to keep T
 
 - **Freeloading:** abusing the services or infrastructure of teia in ways that put the platform in danger. Ie by minting excessive amounts of tokens in short periods of time. Cases like this don't necessarily result in a ban but Teia might need to reduce the impact on its infrastructure I. E. By unpinning the content. 
 
-- **Illegal content:** Minting material that glorifies human rights violations or is soley pornographic without any artistic expression. This applies especially but is not limited to cases of copied or filtered pornographic content stolen from third parties. (Note that NSFW material is generally allowed for artistic expression)
-Violating the Terms and conditions or Code of Conduct in other ways: Mainly if it is overtly abusive to another group, invokes violence, or intimidates, harasses or impersonates.
+- **Illegal content:** Minting material that glorifies human rights violations or is soley pornographic without artistic expression. This applies especially but is not limited to cases of copied or filtered pornographic content stolen from third parties. (Note that NSFW material is generally allowed for artistic expression). Depictions of acts that are illegal under various jurisdictions might need to be restricted too to protect Teia from legal liability.
 
-- **Public domain content:** Accounts that mint public domain content or content under C00 licenses without changes or adding new artistic meaning might get restricted or those tokens might get restricted from getting sold, especially if they are not clearly indicating the original author and license in the description. This is due to the complexity to verify if such NFTs are complying with the license of the original content and the copymint team having only limited resources to do that. 
+- **Violating the Terms and conditions or Code of Conduct in other ways:** Mainly if it is overtly abusive to another group, invokes violence, or intimidates, harasses or impersonates.
+
+- **Note: Public domain content:** Accounts that mint public domain content or content under C00 licenses without changes or adding new artistic meaning might get restricted or those tokens might get restricted from getting sold, especially if they are not clearly indicating the original author and license in the description. This is due to the complexity to verify if such NFTs are complying with the license of the original content and the copymint team having only limited resources to do that. 
 This rule might get lifted in the future with the implementation of new systems of verification or moderation. If your artistic practice involves using public domain work without change, it might help to notify the copymint team prior to minting and discussing the individual case.
 
 ### Procedure if your account has been restricted
