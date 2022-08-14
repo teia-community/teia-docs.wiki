@@ -99,16 +99,24 @@ Harassment includes
 - If you see something wrong, voice it and try to help people without a voice. Report abuse of the platform i.e. via [teias community Discord](https://discord.gg/JeW2AVfN)
 
 ### Copyright and intellectual property
-As artists and collectors of art, we want to acknowledge and protect intellectual property as it is crucial for our integrity and work but we also acknowledge that some forms of art need to use the works of others (i.e. remixes, tributes, quotes).
+
+As artists and collectors of art, we want to acknowledge and protect intellectual property as it is crucial for our integrity and work but we also acknowledge that some forms of art need to use the works of others (i.e. remixes, tributes, quotes). 
+
 - Artists should avoid uses of existing copyrighted material that do not generate new artistic meaning, being aware that a change of medium, without more, may not meet this standard.*
-- We suggest not to mint content that is in the public domain without changes or using it as a way of artistic expression. While public domain content is free to be used and if specified in the license even commercially, there are problematic implications that come with minting unchanged public domain content and selling it as a NFT, such as occurring double mints if multiple people mint the same public domain content (see Terms & Conditions). If unchanged public domain content is being used, it needs to be clearly marked as such. 
+
 - The use of a preexisting work, whether in part or in whole, should be justified by the artistic objective, and artists who deliberately repurpose copyrighted works should be prepared to explain their rationales both for doing so and for the extent of their uses.*
-- Artists should avoid suggesting that incorporated elements are original to them, unless that suggestion is integral to the meaning of the new work.*
-- When copying another’s work, an artist should cite the source, whether in the new work or elsewhere (by means such as labeling or embedding), unless there is an articulable aesthetic basis for not doing so.*
+
+- Artists should avoid suggesting that incorporated elements are original to them, unless that suggestion is integral to the meaning of the new work. *
+
+- We suggest not to mint content that is in the public domain or under other similar licenses that allow reselling without creative changes or using it as a way of artistic expression. 
+While some content is free to be used and if specified in the license even commercially, there are problematic implications that come with minting unchanged content and selling it as a NFT, such as occurring double mints if multiple people mint the same public domain content (see Terms & Conditions). 
+
+- When creating a hommage piece to somebody else’s work, an artist should get permission from the creator of the original, clearly label it as a hommage and name the original creator, unless there is an articulable aesthetic basis for not doing so (i.e. pastiche / sampling / collage / satire etc).
+
+The bulletpoints market with [*] on copyright/intellectual property were taken from page 11 of 
+https://digitalcommons.unl.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1000&context=scholcom
 
 
-**taken from page 11 of [Code of Best Practices in Fair Use for the Visual
-Arts by Digitalcommons@University of Nebraska - Lincoln](https://digitalcommons.unl.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1000&context=scholcom)*
 
 ### Fairplay on the marketplace
 - In order to make collecting a good experience for everyone, collectors should voluntarily refrain from using automated tools for collecting, from hindering other participants from collecting and from interfering with the smart contract in any way.
@@ -133,14 +141,21 @@ The copymint team operates on the following Terms and work voluntarily to keep T
 
 ### Possible reasons for an account restriction:
 
-- Copymint: minting another artist(s) work without their consent or minting your identical work more than once. Copyminting can also include OBJKTs based on another artist's work, with minimal filters or modifications applied.
-- Duplicate mints across marketplaces: if you mint the same work more than once without artistic merit or an apparent reference for prospective buyers.
-- Infringed copyright - for example the use of artists' work in part or whole where the artist explicitly forbids third party use.
-- Association with confirmed restricted accounts - for example Funding from a confirmed restricted account, Funding of confirmed restricted accounts or other clear evidence of association with restricted accounts.
-- Wash trading: market manipulation through buying own OBJKTs directly or indirectly.
-- Minting material that glorifies human rights violations or is soley pornographic without any artistic expression. This applies especially but is not limited to cases of copied or filtered pornographic content stolen from third parties. (note that NSFW material is generally allowed for artistic expression)
-- Violates the CoC in other ways: mainly if it is overtly abusive to another group, invokes violence, or intimidates or harasses.
-- Accounts that mint public domain content without changes or adding new artistic meaning might get restricted or those tokens might get restricted from getting sold, especially if they are not clearly indicating so with the original author and license in the description. This is due to the complexity to verify if such NFTs are complying with the license of the original content and the copymint team having only limited resources to do that. This rule might get lifted in the future with the implementation of new systems of verification or moderation. If your artistic practice involves using public domain work without change, it might help to notify the copymint team prior to minting and discussing the individual case.
+- **Copyminting:** Minting another artist(s) work without their consent. Copyminting can also include works based on another artist's work, with minimal filters or modifications applied
+Double minting: Minting the same work more than once without artistic merit or an apparent reference for prospective buyers. Of every piece of content there should be only one NFT. Doublemints on multiple marketplaces, contracts or blockchains are treated as copymints. For pieces that are doublemints on the hicetnunc minting contract, this rule is enforced for objkts minted after 01.01.2022.
+Infringed copyright: the use of artists' work in part or whole in a way that is not in line with the license/copyright of said work and defendable through artistic merit.
+
+- **Plagiarism:** Implying authorship of work created by others; i.e. by copying, reproducing or using other peoples work as a base without clearly citing the source and giving credit within the work itself or within the description associated with the NFT. Exceptions can be made if the artistic merit lies within the practice of repurposing content.
+Clear association with confirmed restricted accounts: Ample evidence of being a person that engaged in restricted behavior. i.e. by funding (sending an account its initial funds) of restricted accounts, being funded by a restricted account or other clear evidence of association with restricted accounts. Accounts restricted by association can be unrestricted if they provide believable evidence of not engaging in malicious behavior.
+
+- **Wash trading:** Market manipulation through buying own NFTs directly or indirectly.
+Freeloading: abusing the services or infrastructure of teia in ways that put the platform in danger. Ie by minting excessive amounts of tokens in short periods of time. Cases like this don't necessarily result in a ban but Teia might need to reduce the impact on its infrastructure I. E. By unpinning the content. 
+
+- **Illegal content:** Minting material that glorifies human rights violations or is soley pornographic without any artistic expression. This applies especially but is not limited to cases of copied or filtered pornographic content stolen from third parties. (Note that NSFW material is generally allowed for artistic expression)
+Violating the Terms and conditions or Code of Conduct in other ways: Mainly if it is overtly abusive to another group, invokes violence, or intimidates, harasses or impersonates.
+
+- **Public domain content:** Accounts that mint public domain content or content under C00 licenses without changes or adding new artistic meaning might get restricted or those tokens might get restricted from getting sold, especially if they are not clearly indicating the original author and license in the description. This is due to the complexity to verify if such NFTs are complying with the license of the original content and the copymint team having only limited resources to do that. 
+This rule might get lifted in the future with the implementation of new systems of verification or moderation. If your artistic practice involves using public domain work without change, it might help to notify the copymint team prior to minting and discussing the individual case.
 
 ### Procedure if your account has been restricted
 
