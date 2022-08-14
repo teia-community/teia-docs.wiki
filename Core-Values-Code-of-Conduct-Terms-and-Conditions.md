@@ -151,7 +151,7 @@ The copymint team operates on the following Terms and work voluntarily to keep T
 
 - **Clear association with confirmed restricted accounts:** Ample evidence of being a person that engaged in restricted behavior. i.e. by funding (sending an account its initial funds) of restricted accounts, being funded by a restricted account or other clear evidence of association with restricted accounts. Accounts restricted by association can be unrestricted if they provide believable evidence of not engaging in malicious behavior.
 
-- **Wash trading:** Market manipulation through buying own NFTs directly or indirectly.
+- **Wash trading:** Market manipulation through buying own NFTs directly or indirectly (especially on primary market).
 
 - **Freeloading:** abusing the services or infrastructure of teia in ways that put the platform in danger. Ie by minting excessive amounts of tokens in short periods of time. Cases like this don't necessarily result in a ban but Teia might need to reduce the impact on its infrastructure I. E. By unpinning the content. 
 
