@@ -142,14 +142,18 @@ The copymint team operates on the following Terms and work voluntarily to keep T
 ### Possible reasons for an account restriction:
 
 - **Copyminting:** Minting another artist(s) work without their consent. Copyminting can also include works based on another artist's work, with minimal filters or modifications applied
-Double minting: Minting the same work more than once without artistic merit or an apparent reference for prospective buyers. Of every piece of content there should be only one NFT. Doublemints on multiple marketplaces, contracts or blockchains are treated as copymints. For pieces that are doublemints on the hicetnunc minting contract, this rule is enforced for objkts minted after 01.01.2022.
-Infringed copyright: the use of artists' work in part or whole in a way that is not in line with the license/copyright of said work and defendable through artistic merit.
+
+- **Double minting:** Minting the same work more than once without artistic merit or an apparent reference for prospective buyers. Of every piece of content there should be only one NFT. Doublemints on multiple marketplaces, contracts or blockchains are treated as copymints. For pieces that are doublemints on the hicetnunc minting contract, this rule is enforced for objkts minted after 01.01.2022.
+
+- **Infringed copyright:** the use of artists' work in part or whole in a way that is not in line with the license/copyright of said work and defendable through artistic merit.
 
 - **Plagiarism:** Implying authorship of work created by others; i.e. by copying, reproducing or using other peoples work as a base without clearly citing the source and giving credit within the work itself or within the description associated with the NFT. Exceptions can be made if the artistic merit lies within the practice of repurposing content.
-Clear association with confirmed restricted accounts: Ample evidence of being a person that engaged in restricted behavior. i.e. by funding (sending an account its initial funds) of restricted accounts, being funded by a restricted account or other clear evidence of association with restricted accounts. Accounts restricted by association can be unrestricted if they provide believable evidence of not engaging in malicious behavior.
+
+- **Clear association with confirmed restricted accounts:** Ample evidence of being a person that engaged in restricted behavior. i.e. by funding (sending an account its initial funds) of restricted accounts, being funded by a restricted account or other clear evidence of association with restricted accounts. Accounts restricted by association can be unrestricted if they provide believable evidence of not engaging in malicious behavior.
 
 - **Wash trading:** Market manipulation through buying own NFTs directly or indirectly.
-Freeloading: abusing the services or infrastructure of teia in ways that put the platform in danger. Ie by minting excessive amounts of tokens in short periods of time. Cases like this don't necessarily result in a ban but Teia might need to reduce the impact on its infrastructure I. E. By unpinning the content. 
+
+- **Freeloading:** abusing the services or infrastructure of teia in ways that put the platform in danger. Ie by minting excessive amounts of tokens in short periods of time. Cases like this don't necessarily result in a ban but Teia might need to reduce the impact on its infrastructure I. E. By unpinning the content. 
 
 - **Illegal content:** Minting material that glorifies human rights violations or is soley pornographic without any artistic expression. This applies especially but is not limited to cases of copied or filtered pornographic content stolen from third parties. (Note that NSFW material is generally allowed for artistic expression)
 Violating the Terms and conditions or Code of Conduct in other ways: Mainly if it is overtly abusive to another group, invokes violence, or intimidates, harasses or impersonates.
