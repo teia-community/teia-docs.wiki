@@ -145,7 +145,7 @@ The copymint team operates on the following Terms and work voluntarily to keep T
 
 - **Double minting:** Minting the same work more than once without artistic merit or an apparent reference for prospective buyers. Of every piece of content there should be only one NFT. Doublemints on multiple marketplaces, contracts or blockchains are treated as copymints. For pieces that are doublemints on the hicetnunc minting contract, this rule is enforced for objkts minted after 01.01.2022.
 
-- **Infringed copyright:** the use of artists' work in part or whole in a way that is not in line with the license/copyright of said work and defendable through artistic merit.
+- **Infringed copyright:** The use of artists' work in part or whole in a way that is not in line with the license/copyright of said work or not defendable through artistic merit.
 
 - **Plagiarism:** Implying authorship of work created by others; i.e. by copying, reproducing or using other peoples work as a base without clearly citing the source and giving credit within the work itself or within the description associated with the NFT. Exceptions can be made if the artistic merit lies within the practice of repurposing content.
 
