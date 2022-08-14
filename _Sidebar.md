@@ -1,12 +1,8 @@
-**Urgent**
-* [Ukraine Fundraising](Ukranian-Fundraising)
-* [Common scam tactics and how to avoid them](https://github.com/teia-community/teia-docs/wiki/User-safety#common-scam-tactics)
----
-
 **General**
 * [Home](https://github.com/teia-community/teia-docs/wiki)
 * [Core Values/Code of Conduct/Terms & Conditions](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions)
 * [Restricted accounts (report abuse/request unban)](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#3-terms-and-conditions---account-restrictions)
+* [Common scam tactics and how to avoid them](https://github.com/teia-community/teia-docs/wiki/User-safety#common-scam-tactics)
 * [Governance on Teia](https://github.com/teia-community/teia-docs/wiki/Governance-on-Teia)
 * [list of Multisig Wallets used by Teia](https://github.com/teia-community/teia-docs/wiki/Teia-Multisig-wallets)
 * [User safety guide](https://github.com/teia-community/teia-docs/wiki/User-safety)
@@ -31,6 +27,7 @@
 * [Edit your profile](https://github.com/teia-community/teia-docs/wiki/Edit-your-profile)
 * [Interactive OBJKTs](https://github.com/teia-community/teia-docs/wiki/Interactive-OBJKTs)
 * [Collab Contract Guide](https://github.com/teia-community/teia-docs/wiki/Collab-contract-Guide)
+* [Ukraine Fundraising](Ukranian-Fundraising)
 
 **Dev How-Tos**
 * [Set up a Teia Clone/Mirror](https://github.com/teia-community/teia-docs/wiki/How-to-set-up-a-Teia-Mirror)
