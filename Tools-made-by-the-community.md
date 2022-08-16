@@ -99,7 +99,9 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 
 * [hetn.xyz](https://hetn.xyz) by [hetn.xyz](https://hetn.xyz) PAID
 
-## Gallery Tools
+## Gallery Tools/Token Viewers
+
+* [Objktiv](https://objktiv.nofungible.cloud/) by [noFungible](https://twitter.com/noFungibleNFT) - Simple, open source, token viewer. Enjoy your digital assets via our hosted instance, or clone it to build your own app!
 
 * [Hexpo](https://hexpo.andreasrau.eu/) by [Andreas Rau](https://twitter.com/andreasrau_eu) - An OBJKT Token gallery tool
 
@@ -147,6 +149,8 @@ This can be combined with Hic et Nunc API CDK to fetch and generate thumbs from 
 * [Naive status page for hicetnunc.xyz](https://hicetnuncstatus.herokuapp.com/) by @fraguada @LeithBA [github](https://github.com/fraguada/hicetnuncstatus) **hicetnunc.xyz only**
 
 * [hicetnunc.tools](https://hicetnunc.tools) An unofficial list of community hicetnunc projects. **some seem to be outdated, many dont support Teia swaps**
+
+* [ipfs-lp](https://ipfs-lp.nofungible.cloud/) by [noFungible](https://twitter.com/noFungibleNFT) - Bundle IPFS resources into an interactive album. Release your next LP as a single token!]
 
 ## Info for tool builders
 
