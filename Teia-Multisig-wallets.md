@@ -5,12 +5,11 @@ To create your own multisg you can use https://teia-multisig.onrender.com/origin
 
 For more info about the multisig smartcontract read the [multisig documentation](https://github.com/jagracar/multisign-app/blob/main/documentation.md)
 
-## Main Multisig
+## Marketplace Contract Admin Multisig
 
 **KT1PKBTVmdxfgkFvSeNUQacYiEFsPBw16B4P** [(on tzkt)](https://tzkt.io/KT1PKBTVmdxfgkFvSeNUQacYiEFsPBw16B4P)
 Was set up to manage the incoming fees. 
 
-Will probably not be used for that since the contributors decided to only activate the fees once the DAO is launched.
 
 ## Teia Fountain
 
