@@ -1,6 +1,8 @@
 use https://multisign.onrender.com/ to see the wallets that currently hold the keys to the multisig wallets/contracts.
 and for more info about the voting proposals, parameters, etc.
 
+To create your own multisg you can use https://teia-multisig.onrender.com/originate
+
 For more info about the multisig smartcontract read the [multisig documentation](https://github.com/jagracar/multisign-app/blob/main/documentation.md)
 
 ## Main Multisig
