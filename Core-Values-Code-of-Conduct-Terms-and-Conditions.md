@@ -1,5 +1,5 @@
 These documents were drafted during the hic et nunc hicathon and got worked on since then by the Teia community. 
-Those are “living documents” that have not been voted on yet and will be subject to changes made by the "core values" working group of the teia community until finalized. However they are put in place until consensus is reached as they reflect the current state of the discussion and are the result of a wide and long process with diverse contributors from the community.
+Those are “living documents” that have not been voted on yet and will be subject to changes made by the "core values" working group of the teia community until finalized by an official vote. However they are put in place until consensus is reached as they reflect the current state of the discussion and are the result of a wide and long process with diverse contributors from the community.
 
 If you want to add ideas/feedback - go to the #✊core-values-philosophy channel on the [Teia Discord](https://discord.gg/ueU7cVBF) and bring your input there!
 
@@ -8,7 +8,8 @@ If you want to add ideas/feedback - go to the #✊core-values-philosophy channel
 
 1. [Core Values](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#1-core-values)
 2. [Code of Conduct](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#2-code-of-conduct)
-3. [Terms & Conditions (account restrictions)](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#3-terms-and-conditions---account-restrictions)
+3. [Terms & Conditions](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#3-terms-and-conditions---account-restrictions)
+3.1 Account Restrictions and Content Moderation
 
 # 1. Core Values
 
@@ -20,8 +21,7 @@ We want to elevate art, no matter how known or unknown the artist. We want to pr
 
 TEIA is a self sustaining organization managed by the community for the community.
 
-TEIA is built and improved by its participants. We believe that we as a collective can be bigger than the sum of our members. We strive to improve 
-TEIA in a decentralised manner. That means we can build and evolve  everything at once, everything follows chaotic growth. This infinite process might at times look disorganized from the outside looking in, but it isn't: The community organizes itself; chaos creates beauty.
+TEIA is built and improved by its participants. We believe that we as a collective can be bigger than the sum of our members. We strive to improve TEIA in a decentralised manner. That means we can build and evolve  everything at once, everything follows chaotic growth. This infinite process might at times look disorganized from the outside looking in, but it isn't: The community organizes itself; chaos creates beauty.
 
 We want, however, to protect and preserve the spirit of Teia. Those core values should guide our decisions moving forward in this rapidly evolving space. This manifesto, collectively written, tries to put this spirit into words.
 
@@ -78,31 +78,18 @@ We believe in sustainability. With technology evolving, we as a community need t
 
 
 # 2. **Code of Conduct**
-
 Teia is a community of artists, creators, and collectors from all around the world, who come together to grow and inspire others. All participants in the community are expected to act lawfully, honestly, ethically, and in the best interest of the project.
 We want Teia to be a safe and productive environment for everyone. This Code of Conduct offers guidelines designed to keep Teia a respectful, supportive, and open space. Remember, Teia is what you make of it, and as a community we can create a great experience for everyone.
 
 ### Contribute and help improve the community.
-
 - Look for ways to contribute and find positive solutions. Stay open minded and empathetic around areas of improvements. And take initiative to help out where you can.
-
 - Try to share your knowledge with the community.
-
 - Your participation matters. If you feel that you or the group you identify with is underrepresented or does not have a voice in the community, know that you are welcome here. Be the first to fill that gap, invite your peers, and make yourself heard.
-
 - Bugs and security flaws in the platform, blockchain or smart contract should be disclosed responsibly, according to regulations and best practices regarding those procedures.
-
-### Respect
-- We may have different values or viewpoints of the world but we have one thing in common: we love art.
-
-- Be civil and respect each other. Don't harass, impersonate, or belittle others.
-
-- Don't post spam or vandalize the space.
-
-- Don't use your privilege, knowledge, authority or position within the community to intimidate or attack others. 
-
-- People with significant experience and/or connections within the community are expected to behave with special care about their privilege. i.e. negative comments and behaviour from them towards others may carry an unintended backlash.
-
+- Respect the community.
+    - We may have different values or viewpoints of the world but we have one thing in common: we love art.
+    - Be civil and respect each other. Don't harass, impersonate, or belittle others.
+    - Don't post spam or vandalize the space.
 
 ### Harassment is not tolerated.
 We do not condone harassment against any member, for any reason.
@@ -131,79 +118,162 @@ The bulletpoints market with [*] on copyright/intellectual property were taken f
 https://digitalcommons.unl.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1000&context=scholcom
 
 ### Fairplay on the marketplace
-
-- In order to make collecting a good experience for everyone, collectors should voluntarily refrain from using automated tools for collecting, from  hindering other participants from collecting and from interfering with the site and the smart contracts in any way. 
-
+- In order to make collecting a good experience for everyone, collectors should voluntarily refrain from using automated tools for collecting, from hindering other participants from collecting and from interfering with the smart contract in any way.
 - Collectors should refrain from collecting excessively such as collecting large amounts of a “free” or low priced edition. Participants should apply their discretion as to what counts as “excessive”.
 
-- Collectors and Artists should refrain from market manipulation such as wash trading, botting, conspiring to artificially increase demand.
 
-### Proper content classification
 
-- **NSFW content:** If you mint content that is explicit, contains overtly sexual or violent imagery or is otherwise potentially disturbing (“Not safe for work”) you should always tag it as “NSFW” in the provided check box in the minting interface. This content is not banned but will be moderated differently on the platform.
+# Terms and Conditions
 
-- **Photosensitive content:** Content that contains flashing/stroboscopic animations may cause harm to users and must be tagged accordingly with the checkbox provided in the minting UI. For more information please refer to this [article by the epilepsy foundation](https://www.epilepsy.com/what-is-epilepsy/seizure-triggers/photosensitivity)
+## Rules of the Teia Platform
 
-# **Terms and Conditions - General Rules**
+- By agreeing with this Code of Conduct qand Terms & Conditions you become User of the Teia platform.
 
-## **Content Warning**
-The art on the Teia.art marketplace is user-created and some of it might not be suitable for all ages. If you are underaged, don’t use the platform without your legal guardians.
+- By agreeing with this Code of Conduct and Terms & Conditions the User accepts responsibility for their activity on the sites and spaces associated with the Teia Community.
 
-## **Limits of liability**
+-  Ownership of “NFT Token” belongs to the creator of “NFT Token”, prior to the transaction.
 
+- Ownership of “NFT Token” belongs to the purchaser of “NFT Token”.
+
+- The User agrees that the Code of Conduct can be changed to other official documents or updated versions therof. Chnages of Manifesto/Code of Conduct/Terms & Conditions will be announced through the official [Teia Blog](blog.teia.art)
+- 
+- In case of replacement or change of this Code of Conduct with other official documents, User must either accept new official documents or refrain from using the Teia platform.
+
+- This code of conduct/terms and Conditions and its related procedures also apply to unacceptable behavior occurring outside the scope of community activities when such behavior has the potential to adversely affect the safety and well-being of community members.
+
+## Limits of liability
+
+  
 - Use Teia at your own risk: Teia provides a User Interface for minting and trading, the users are fully responsible for their owned NFT Tokens and actions.
 
-- The User agrees that the Teia marketplace does not bear any responsibility for failed transactions on the Tezos blockchain and in the ecosystem of accompanying services (including: wallets, etc.).
+- The user agrees that the Teia marketplace does not bear any responsibility for failed transactions on the Tezos blockchain and in the ecosystem of accompanying services (including: wallets, etc.).
 
-- Teia will not refund users for possible exploits and other losses directly caused by 3rd parties.
+- Teia will not refund users for possible exploits and other losses directly caused by 3rd parties or account restrictions.
+
+  
+
+## Content Warning  
+
+- The art on the Teia.art marketplace is user-created and some of it might not be suitable for all ages. If you are underaged, don’t use the platform without your legal guardians.
+
+##  Unacceptable behavior
+  
+
+We do not condone harassment or abuse against any member in any community environment, online or offline, for any reason. Abusive actors can get banned from any Teia related spaces. 
+   
+###   Harassment includes
+
+-   targeting individuals in a manner that makes them feel uncomfortable, unwelcome, or afraid.
+    
+-   offensive verbal, visual or text based comments related to gender, age, sexual orientation, disability, neurotype, health related issues, income level, mental health status, trauma, physical appearance, body size, race, ethnicity, religion
+    
+-   deliberate intimidation, stalking, following, sustained disruption of conversation.
+    
+-   Violence, threats of violence or violent language directed against another person.
+    
+-   Posting or displaying sexually explicit or violent material outside of the context of artistic expression.
+    
+-   Posting or threatening to post other people's personally identifying information ("doxing").
+    
+-   Inappropriate photography or recording.
+    
+-   Inappropriate physical contact. You should have someone's consent before touching them.
+    
+-   Unwelcomed sexual attention. This includes sexualized comments or jokes; inappropriate touching, groping, and unwelcomed sexual advances.
+    
+-   Sustained disruption of community events, including talks and presentations.
+    
+-   Advocating for, or encouraging of any of the above behavior.
+    
+
+### Abuse includes
+
+-   Using ones authority, reputation or knowledge to intimidate or threaten others.
+    
+-   Maliciously causing someone to doubt their own perceptions, senses, or understanding with the objective to win an argument or force someone to behave the way you want.
+    
+
+  
+
+## Consequences of Unacceptable Behavior
+
+Unacceptable behavior from any community member, including sponsors and those with decision-making authority, will not be tolerated.
+
+Anyone asked to stop unacceptable behavior is expected to comply immediately.
+
+If a community member engages in unacceptable behavior, the community organizers may take any action they deem appropriate, up to and including a temporary ban or permanent expulsion from the platforms and spaces associated with the Teia community without warning (and without refund in the case of a paid event).
+
+If a community manager does not actively investigate and fight reported unacceptable behaviour fairly, they will need to be held responsible and might be removed from their position.
+
+## Reporting Guidelines
+
+If you are subject to or witness unacceptable behavior, or have any other concerns, please notify a community organizer as soon as possible either via the discord channel or mail to teia.community.art@gmail.com
+
+If you report acounts via mail, please make sure to include: The full longform tezos address of the reported account, and evidence of unacceptable behavior.
+
+Additionally, community organizers are available to help community members engage with local law enforcement or to otherwise help those experiencing unacceptable behavior feel safe. In the context of in-person events, organizers will also provide escorts as desired by the person experiencing distress.
+
+If you feel you have been falsely or unfairly accused of violating this Code of Conduct, you should notify Teia with a concise description of your grievance. Your grievance will be handled in accordance with our existing governing policies. 
+  
+
+## Content moderation  
 
 
-# 3. **Terms and Conditions - Account restrictions**
+### Restricted accounts on the Teia marketplace.
 
+The Teia community reserves its right to moderate content and ban/restrict wallets from the marketplace to make Teia a fair and safe experience for all. 
 
+The content moderation team operates on the following Terms and work voluntarily to protect TEIA collectors and artists from copyminting and other types of malicious activity.  
+  
+Please understand their role and that processes like this do generate mistakes. The team investigates when alerted through the #report-copyminters channel in the TEIA Discord. Please respect their work, and help them by being courteous and accurate with the information that will help your inquiry.  
 
-## **About Copyminting**
-Copyminting is the act of taking another's work and minting it as your own. We come down heavily on any account that does this. It results in an instant restriction. Several processes are in place to detect copyminting and other behaviors against the CoC. 
+Various other Tezos marketplaces also use the TEIA restricted list of accounts, which means that once TEIA restricts an account, other NFT marketplaces will likely follow suit.  
 
-## **Restricted accounts**
+Note that other marketplaces, even those using the same minting contracts, may have different Terms and Codes of Conduct, and so account restrictions may sometimes differ between platforms that display the same works. 
 
-A copymint team oversees the processes and acts as moderators over accounts in question. Please understand their role and that processes like this do generate mistakes. The team investigates when alerted through the #report-copyminters channel of the [original "hicetnunc" Discord server](https://discord.gg/4CR2X7mh)). Please respect their work, and help them by being courteous and accurate with the information that will help your inquiry.
+Since TEIA is a decentralized application, restricted OBJKTs are only superficially restricted on Teias user interface, meaning that they are still available through APIs and on-chain data.
 
-Accounts that TEIA restricts are labeled “restricted account,” and OBJKTs that a restricted account has minted are labeled “restricted OBJKT” in the marketplace. Since TEIA is a decentralized application, restricted OBJKTs are only superficially restricted, meaning that they are still available through APIs and on-chain data. you can find the [full list of restriced accounts on Github](https://discord.gg/8hrBQjdy)
+#### “Restricted account”
 
-Various other Tezos marketplaces also use the Hicetnunc/Teia restricted list of accounts, which means that once TEIA restricts an account, other NFT marketplaces will likely follow suit.
+Accounts that TEIA restricts are labeled “restricted account,” and OBJKTs that a restricted account has minted are labeled “restricted OBJKT” on the marketplace.  
 
-The copymint team operates on the following Terms and work voluntarily to keep TEIA free of copymints and keep collectors and artists happy. Please understand their role and that processes like this do generate mistakes. The team investigates when alerted through the #report-copyminters channel on the [Teia Discord server](https://discord.gg/8hrBQjdy).  It is important to note that we do not tolerate harassment of any kind and using the site to harass others can result in restrictions in your teia/hicetnunc profile and your Discord account.
+#### “Account under review”
 
-### Possible reasons for an account restriction:
+Accounts that are marked as “under review” have been flagged for further investigation or minor misbehaviour or general red flags. Accounts under review can still trade on the Teia UI and will be reviewed. Users whos account has ben put under review are asked to come to the #report-copyminters channel on the Teia community discourse for clarification.   
 
-- **Copyminting:** Minting another artist(s) work without their consent. Copyminting can also include works based on another artist's work, with minimal filters or modifications applied
+### Reasons for an account restriction/review:  
 
-- **Double minting:** Minting the same work more than once without artistic merit or an apparent reference for prospective buyers. Of every piece of content there should be only one NFT. Doublemints on multiple marketplaces, contracts or blockchains are treated as copymints. For pieces that are doublemints on the hicetnunc minting contract, this rule is enforced for objkts minted after 01.01.2022.
+-   **Copyminting:** Minting another artist(s) work without their consent. Copyminting can also include works based on another artist's work, with minimal filters or modifications applied
+    
+-   **Double minting:** Minting the same work more than once without artistic merit or an apparent reference for prospective buyers. Of every piece of content there should be only one NFT. Doublemints on multiple marketplaces, contracts or blockchains are treated as copymints. For pieces that are doublemints on the hicetnunc minting contract, this rule is enforced for NFT Tokens minted after 01.01.2022.
+    
+-   **Infringed copyright:** The use of artists' work in part or whole in a way that is not in line with the license/copyright of said work or not defendable through artistic merit.
+    
+-   **Plagiarism:** Implying authorship of work created by others; i.e. by copying, reproducing or using other peoples work as a base without clearly citing the source and giving credit within the work itself or within the description associated with the NFT. Exceptions can be made if the artistic merit lies within the practice of repurposing content.
+    
+-   **Clear association with confirmed restricted accounts:** Ample evidence of being a person that engaged in restricted behavior. i.e. by funding (sending an account its initial funds) of restricted accounts, being funded by a restricted account or other clear evidence of association with restricted accounts. Accounts restricted by association can be unrestricted if they provide believable evidence of not engaging in malicious behavior.
+    
+-   **Wash trading:** Market manipulation through buying own NFTs directly or indirectly.
+    
+-   **Freeloading:** abusing the services or infrastructure of teia in ways that put the platform in danger. Ie by minting excessive amounts of tokens in short periods of time. Cases like this don't necessarily result in a ban but Teia might need to reduce the impact on its infrastructure I. E. By unpinning the content.
+    
+-   **Illegal content:** Minting material that glorifies human rights violations or is soley pornographic without artistic expression. This applies especially but is not limited to cases of copied or filtered pornographic content stolen from third parties. (Note that NSFW material is generally allowed for artistic expression if classified properly). 
+    
+-   **Violating the Terms and conditions or Code of Conduct in other ways:** Mainly if it is overtly abusive to another group, invokes violence, or intimidates, harasses or impersonates.
+    
+-   **Public domain content:** Accounts that mint public domain content or content under C00 or similar licenses without changes or adding new artistic meaning might get restricted or those tokens might get restricted from getting sold, especially if they are not clearly indicating the original author and license in the description. This is due to the complexity to verify if such NFTs are complying with the license of the original content and the copymint team having only limited resources to do that.  
+This rule might get lifted in the future with the implementation of new systems of verification or moderation. If your artistic practice involves using public domain work without change, it might help to notify the copymint team prior to minting and discuss the individual case.
+    
+-   **Missing classification of NSFW/Photosensitive content:** The content moderation team might restrict accounts that mint NSFW or photosensitive material without properly classifying it upon mint, the team can also add mints and accounts to that classification after the mint.  
 
-- **Infringed copyright:** The use of artists' work in part or whole in a way that is not in line with the license/copyright of said work or not defendable through artistic merit.
+###   Procedure if your Teia account has been restricted
 
-- **Plagiarism:** Implying authorship of work created by others; i.e. by copying, reproducing or using other peoples work as a base without clearly citing the source and giving credit within the work itself or within the description associated with the NFT. Exceptions can be made if the artistic merit lies within the practice of repurposing content.
+If you are banned, please don’t create new accounts to circumvent the account restriction but request for an unban first, those accounts might get automatically banned. If you want to keep on minting, please discuss with the content moderation team first and discuss the way forward.
 
-- **Clear association with confirmed restricted accounts:** Ample evidence of being a person that engaged in restricted behavior. i.e. by funding (sending an account its initial funds) of restricted accounts, being funded by a restricted account or other clear evidence of association with restricted accounts. Accounts restricted by association can be unrestricted if they provide believable evidence of not engaging in malicious behavior.
+Contesting restrictions can be made through the #report-copyminters channel in the TEIA Discord. It’s important to notice that errors are possible at this stage, and we apologize for such cases. We ask users to direct such issues exclusively through the channel.
 
-- **Wash trading:** Market manipulation through buying own NFTs directly or indirectly (especially on primary market).
-
-- **Freeloading:** abusing the services or infrastructure of teia in ways that put the platform in danger. Ie by minting excessive amounts of tokens in short periods of time. Cases like this don't necessarily result in a ban but Teia might need to reduce the impact on its infrastructure I. E. By unpinning the content. 
-
-- **Illegal content:** Minting material that glorifies human rights violations or is soley pornographic without artistic expression. This applies especially but is not limited to cases of copied or filtered pornographic content stolen from third parties. (Note that NSFW material is generally allowed for artistic expression if classified properly). Depictions of acts that are illegal under various jurisdictions might need to be restricted too to protect Teia from legal liability.
-
-- **Violating the Terms and conditions or Code of Conduct in other ways:** Mainly if it is overtly abusive to another group, invokes violence, or intimidates, harasses or impersonates.
-
-- **Note: Public domain content:** Accounts that mint public domain content or content under C00 licenses without changes or adding new artistic meaning might get restricted or those tokens might get restricted from getting sold, especially if they are not clearly indicating the original author and license in the description. This is due to the complexity to verify if such NFTs are complying with the license of the original content and the copymint team having only limited resources to do that. 
-This rule might get lifted in the future with the implementation of new systems of verification or moderation. If your artistic practice involves using public domain work without change, it might help to notify the copymint team prior to minting and discussing the individual case.
-
-### Procedure if your account has been restricted
-
-If you want to report copymints or other violations of the rules or you feel your account has benn restriced unfairly, please use the the #report-copyminters channel on [the Teia discord server](https://discord.gg/8hrBQjdy).
+Provide your account address and the reason for the dispute. Be prepared to show works in progress or versions of a work in question so the team can verify and determine if the restriction is mistaken. Having a well-used Twitter account, work is shown on your website, Instagram, Flickr, Tumblr, etc., that is your own will help.
 
 You should not expect a warm reception if you attempt malicious action on the platform or threaten mods and admin. The team has to process many requests, some of which are less than honest. Unfortunately, they have to begin the process with a lack of trust, and you have to convince them that you are trustworthy. The most straightforward way to overturn a mistaken restriction is to engage with the team politely.
 
-Provide your account address and the reason for the dispute. Be prepared to show works in progress or versions of a work in question so the team can verify and determine if the restriction is mistaken. Having a well-used Twitter account, work that is shown on your website, Instagram, Flickr, Tumblr, etc., that is your own will help.
-
-If the copymint team agrees that the account does not violate the CoC, the account affected will be removed from the restricted list. It takes about 5 mins for any changes to the restricted list to go live.
+If the copymint team agrees that the account does not violate the TEIA rules, the account affected will be removed from the TEIA restricted list. It takes about 5 mins for any changes to the restricted list to go live.
