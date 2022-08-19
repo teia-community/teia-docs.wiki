@@ -1,5 +1,5 @@
 These documents were drafted during the hic et nunc hicathon and got worked on since then by the Teia community. 
-Those are “living documents” that have not been voted on yet and will be subject to changes made by the "core values" working group of the teia community until finalized by an official vote. However they are put in place until consensus is reached as they reflect the current state of the discussion and are the result of a wide and long process with diverse contributors from the community.
+Those are “living documents” that have not been voted on yet and will be subject to changes made by the "core values" working group of the teia community until finalized. However they are put in place until consensus is reached as they reflect the current state of the discussion and are the result of a wide and long process with diverse contributors from the community.
 
 If you want to add ideas/feedback - go to the #✊core-values-philosophy channel on the [Teia Discord](https://discord.gg/ueU7cVBF) and bring your input there!
 
@@ -20,7 +20,8 @@ We want to elevate art, no matter how known or unknown the artist. We want to pr
 
 TEIA is a self sustaining organization managed by the community for the community.
 
-TEIA is built and improved by its participants. We believe that we as a collective can be bigger than the sum of our members. We strive to improve TEIA in a decentralised manner. That means we can build and evolve  everything at once, everything follows chaotic growth. This infinite process might at times look disorganized from the outside looking in, but it isn't: The community organizes itself; chaos creates beauty.
+TEIA is built and improved by its participants. We believe that we as a collective can be bigger than the sum of our members. We strive to improve 
+TEIA in a decentralised manner. That means we can build and evolve  everything at once, everything follows chaotic growth. This infinite process might at times look disorganized from the outside looking in, but it isn't: The community organizes itself; chaos creates beauty.
 
 We want, however, to protect and preserve the spirit of Teia. Those core values should guide our decisions moving forward in this rapidly evolving space. This manifesto, collectively written, tries to put this spirit into words.
 
@@ -77,18 +78,31 @@ We believe in sustainability. With technology evolving, we as a community need t
 
 
 # 2. **Code of Conduct**
+
 Teia is a community of artists, creators, and collectors from all around the world, who come together to grow and inspire others. All participants in the community are expected to act lawfully, honestly, ethically, and in the best interest of the project.
 We want Teia to be a safe and productive environment for everyone. This Code of Conduct offers guidelines designed to keep Teia a respectful, supportive, and open space. Remember, Teia is what you make of it, and as a community we can create a great experience for everyone.
 
 ### Contribute and help improve the community.
+
 - Look for ways to contribute and find positive solutions. Stay open minded and empathetic around areas of improvements. And take initiative to help out where you can.
+
 - Try to share your knowledge with the community.
+
 - Your participation matters. If you feel that you or the group you identify with is underrepresented or does not have a voice in the community, know that you are welcome here. Be the first to fill that gap, invite your peers, and make yourself heard.
+
 - Bugs and security flaws in the platform, blockchain or smart contract should be disclosed responsibly, according to regulations and best practices regarding those procedures.
-- Respect the community.
-    - We may have different values or viewpoints of the world but we have one thing in common: we love art.
-    - Be civil and respect each other. Don't harass, impersonate, or belittle others.
-    - Don't post spam or vandalize the space.
+
+### Respect
+- We may have different values or viewpoints of the world but we have one thing in common: we love art.
+
+- Be civil and respect each other. Don't harass, impersonate, or belittle others.
+
+- Don't post spam or vandalize the space.
+
+- Don't use your privilege, knowledge, authority or position within the community to intimidate or attack others. 
+
+- People with significant experience and/or connections within the community are expected to behave with special care about their privilege. i.e. negative comments and behaviour from them towards others may carry an unintended backlash.
+
 
 ### Harassment is not tolerated.
 We do not condone harassment against any member, for any reason.
@@ -116,15 +130,37 @@ While some content is free to be used and if specified in the license even comme
 The bulletpoints market with [*] on copyright/intellectual property were taken from page 11 of 
 https://digitalcommons.unl.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1000&context=scholcom
 
-
-
 ### Fairplay on the marketplace
-- In order to make collecting a good experience for everyone, collectors should voluntarily refrain from using automated tools for collecting, from hindering other participants from collecting and from interfering with the smart contract in any way.
+
+- In order to make collecting a good experience for everyone, collectors should voluntarily refrain from using automated tools for collecting, from  hindering other participants from collecting and from interfering with the site and the smart contracts in any way. 
+
 - Collectors should refrain from collecting excessively such as collecting large amounts of a “free” or low priced edition. Participants should apply their discretion as to what counts as “excessive”.
 
+- Collectors and Artists should refrain from market manipulation such as wash trading, botting, conspiring to artificially increase demand.
+
+### Proper content classification
+
+- **NSFW content:** If you mint content that is explicit, contains overtly sexual or violent imagery or is otherwise potentially disturbing (“Not safe for work”) you should always tag it as “NSFW” in the provided check box in the minting interface. This content is not banned but will be moderated differently on the platform.
+
+- **Photosensitive content:** Content that contains flashing/stroboscopic animations may cause harm to users and must be tagged accordingly with the checkbox provided in the minting UI. For more information please refer to this [article by the epilepsy foundation](https://www.epilepsy.com/what-is-epilepsy/seizure-triggers/photosensitivity)
+
+# **Terms and Conditions - General Rules**
+
+## **Content Warning**
+The art on the Teia.art marketplace is user-created and some of it might not be suitable for all ages. If you are underaged, don’t use the platform without your legal guardians.
+
+## **Limits of liability**
+
+- Use Teia at your own risk: Teia provides a User Interface for minting and trading, the users are fully responsible for their owned NFT Tokens and actions.
+
+- The User agrees that the Teia marketplace does not bear any responsibility for failed transactions on the Tezos blockchain and in the ecosystem of accompanying services (including: wallets, etc.).
+
+- Teia will not refund users for possible exploits and other losses directly caused by 3rd parties.
 
 
 # 3. **Terms and Conditions - Account restrictions**
+
+
 
 ## **About Copyminting**
 Copyminting is the act of taking another's work and minting it as your own. We come down heavily on any account that does this. It results in an instant restriction. Several processes are in place to detect copyminting and other behaviors against the CoC. 
