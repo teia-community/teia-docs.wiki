@@ -1,5 +1,5 @@
 These documents were drafted during the hic et nunc hicathon and got worked on since then by the Teia community. 
-Those are “living documents” that have not been voted on yet and will be subject to changes made by the "core values" working group of the teia community until finalized by an official vote. However they are put in place until consensus is reached as they reflect the current state of the discussion and are the result of a wide and long process with diverse contributors from the community.
+Those are “living documents” that have not been voted on yet and will be subject to changes made by the "core values" working group of the teia community until finalized by an official vote. However they are put in place until consensus is reached as they reflect the current state of the discussion and are the result of a wide and long process with diverse contributors.
 
 If you want to add ideas/feedback - go to the #✊core-values-philosophy channel on the [Teia Discord](https://discord.gg/ueU7cVBF) and bring your input there!
 
@@ -11,7 +11,7 @@ If you want to add ideas/feedback - go to the #✊core-values-philosophy channel
 3. [Terms & Conditions](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#3-terms-and-conditions---account-restrictions)
 3.1 Account Restrictions and Content Moderation
 
-# 1. Core Values
+# Core Values
 
 ## **PREAMBLE**
 
@@ -54,9 +54,9 @@ We believe in shared ownership on the platform, no one should have exclusive rig
 - 4.3 We want to build a transparent platform that facilitates a rich ecosystem and integrates with the world around it. We encourage third party additions/tools for the Teia core as long they stay true to the spirit of Teia
 - 4.4 We want to build a platform where important decisions are voted on in an open and fair process before being implemented. We want to
     - 4.6.1 Encourage and secure open and free discussions around community voting.
-    - 4.6.2 Give all users equal rights in this voting process **and distribute the votes equally to users that contribute to its development
-    - 4.6.3 Encourage and help all members to participate in community votes
-- 6. The community should respect and encourage all opinions, even if they are against the consensus. The individual should respect consensus reached by the community in the same way.
+    - 4.6.2 Give all users fair rights in this voting process.
+    - 4.6.3 Encourage and help all members to participate in community votes.
+- 5. The community should respect and encourage all opinions, even if they are against the consensus. The individual should respect consensus reached by the community in the same way.
 
 ### **§5 Simplicity and accessibility**
 - 5.1 Teia should aim to be as accessible as possible. The creation of an account should be simple and fast and possible anonymously and without providing any personal information. Teia should not store or collect personal information about its members.
@@ -74,34 +74,29 @@ We believe in sustainability. With technology evolving, we as a community need t
 - 7.1 Creativity has no borders. We want to encourage and organize events that bring the global community together and create bonds and collaborations between us and contribute to shaping the future of art as whole.
 - 7.2 We want to encourage and help the development of new forms and shapes of art through collaborations between the users.
 - 7.3 We believe in providing an open and supportive space for all artists and collectors to express themselves freely and without limitations.
-- 7.4 Creativity needs freedom, we want to make sure there are as few restrictions as possible in place to make Teia a place of creativity without limitations
+- 7.4 Creativity needs freedom, we want to make sure there are as few restrictions as possible in place to make Teia a place of creativity without limitations but also ensuring the intellectual rights of creators/artists.
 
 
-# 2. **Code of Conduct**
+# Code of Conduct
+
 Teia is a community of artists, creators, and collectors from all around the world, who come together to grow and inspire others. All participants in the community are expected to act lawfully, honestly, ethically, and in the best interest of the project.
 We want Teia to be a safe and productive environment for everyone. This Code of Conduct offers guidelines designed to keep Teia a respectful, supportive, and open space. Remember, Teia is what you make of it, and as a community we can create a great experience for everyone.
+
+### Respect
+- We may have different values or viewpoints of the world but we have one thing in common: we love art.
+- Be civil and respect each other. Don't harass, impersonate, or belittle others. Respect each others personal boundaries.
+- Don't post spam or vandalize the space.
 
 ### Contribute and help improve the community.
 - Look for ways to contribute and find positive solutions. Stay open minded and empathetic around areas of improvements. And take initiative to help out where you can.
 - Try to share your knowledge with the community.
 - Your participation matters. If you feel that you or the group you identify with is underrepresented or does not have a voice in the community, know that you are welcome here. Be the first to fill that gap, invite your peers, and make yourself heard.
 - Bugs and security flaws in the platform, blockchain or smart contract should be disclosed responsibly, according to regulations and best practices regarding those procedures.
-- Respect the community.
-    - We may have different values or viewpoints of the world but we have one thing in common: we love art.
-    - Be civil and respect each other. Don't harass, impersonate, or belittle others.
-    - Don't post spam or vandalize the space.
-
-### Harassment is not tolerated.
-We do not condone harassment against any member, for any reason.
-Harassment includes
-- targeting individuals in a manner that makes them feel uncomfortable, unwelcome, or afraid.
-- offensive verbal, visual or text based comments related to gender, age, sexual orientation, disability, neurotype, health related issues, income level, mental health status, trauma, physical appearance, body size, race, ethnicity, religion
-- Deliberate intimidation, stalking, following, sustained disruption of conversation. Harassment of admins or moderators will not be tolerated.
 - If you see something wrong, voice it and try to help people without a voice. Report abuse of the platform i.e. via [teias community Discord](https://discord.gg/JeW2AVfN)
 
 ### Copyright and intellectual property
 
-As artists and collectors of art, we want to acknowledge and protect intellectual property as it is crucial for our integrity and work but we also acknowledge that some forms of art need to use the works of others (i.e. remixes, tributes, quotes). 
+As artists and collectors of art, we want to acknowledge and protect intellectual property as it is crucial for our integrity and work but we also acknowledge that some forms of art need to use the works of others (i.e. remixes, tributes, quotes).
 
 - Artists should avoid uses of existing copyrighted material that do not generate new artistic meaning, being aware that a change of medium, without more, may not meet this standard.*
 
@@ -112,13 +107,16 @@ As artists and collectors of art, we want to acknowledge and protect intellectua
 - We suggest not to mint content that is in the public domain or under other similar licenses that allow reselling without creative changes or using it as a way of artistic expression. 
 While some content is free to be used and if specified in the license even commercially, there are problematic implications that come with minting unchanged content and selling it as a NFT, such as occurring double mints if multiple people mint the same public domain content (see Terms & Conditions). 
 
-- When creating a hommage piece to somebody else’s work, an artist should get permission from the creator of the original, clearly label it as a hommage and name the original creator, unless there is an articulable aesthetic basis for not doing so (i.e. pastiche / sampling / collage / satire etc).
+- When creating a hommage piece to somebody else’s work, an artist should seek constent from the creator of the original, clearly label it as a hommage and name the original creator, unless there is an articulable aesthetic basis for not doing so (i.e. pastiche / sampling / collage / satire etc).
 
 The bulletpoints market with [*] on copyright/intellectual property were taken from page 11 of 
 https://digitalcommons.unl.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1000&context=scholcom
 
+
 ### Fairplay on the marketplace
+
 - In order to make collecting a good experience for everyone, collectors should voluntarily refrain from using automated tools for collecting, from hindering other participants from collecting and from interfering with the smart contract in any way.
+
 - Collectors should refrain from collecting excessively such as collecting large amounts of a “free” or low priced edition. Participants should apply their discretion as to what counts as “excessive”.
 
 
@@ -127,16 +125,16 @@ https://digitalcommons.unl.edu/cgi/viewcontent.cgi?referer=https://www.google.co
 
 ## Rules of the Teia Platform
 
-- By agreeing with this Code of Conduct qand Terms & Conditions you become User of the Teia platform.
+- By agreeing with this Code of Conduct and Terms & Conditions you become a user of the Teia platform.
 
 - By agreeing with this Code of Conduct and Terms & Conditions the User accepts responsibility for their activity on the sites and spaces associated with the Teia Community.
 
--  Ownership of “NFT Token” belongs to the creator of “NFT Token”, prior to the transaction.
+- Ownership of “NFT Token” belongs to the creator of “NFT Token”, prior to the transaction.
 
 - Ownership of “NFT Token” belongs to the purchaser of “NFT Token”.
 
 - The User agrees that the Code of Conduct can be changed to other official documents or updated versions therof. Chnages of Manifesto/Code of Conduct/Terms & Conditions will be announced through the official [Teia Blog](blog.teia.art)
-- 
+
 - In case of replacement or change of this Code of Conduct with other official documents, User must either accept new official documents or refrain from using the Teia platform.
 
 - This code of conduct/terms and Conditions and its related procedures also apply to unacceptable behavior occurring outside the scope of community activities when such behavior has the potential to adversely affect the safety and well-being of community members.
@@ -148,16 +146,13 @@ https://digitalcommons.unl.edu/cgi/viewcontent.cgi?referer=https://www.google.co
 
 - The user agrees that the Teia marketplace does not bear any responsibility for failed transactions on the Tezos blockchain and in the ecosystem of accompanying services (including: wallets, etc.).
 
-- Teia will not refund users for possible exploits and other losses directly caused by 3rd parties or account restrictions.
-
-  
+- Teia will not refund users for possible exploits and other losses directly caused by third parties or account restrictions.
 
 ## Content Warning  
 
 - The art on the Teia.art marketplace is user-created and some of it might not be suitable for all ages. If you are underaged, don’t use the platform without your legal guardians.
 
-##  Unacceptable behavior
-  
+##  Unacceptable behavior 
 
 We do not condone harassment or abuse against any member in any community environment, online or offline, for any reason. Abusive actors can get banned from any Teia related spaces. 
    
@@ -191,23 +186,21 @@ We do not condone harassment or abuse against any member in any community enviro
 -   Using ones authority, reputation or knowledge to intimidate or threaten others.
     
 -   Maliciously causing someone to doubt their own perceptions, senses, or understanding with the objective to win an argument or force someone to behave the way you want.
-    
-
   
 
 ## Consequences of Unacceptable Behavior
 
-Unacceptable behavior from any community member, including sponsors and those with decision-making authority, will not be tolerated.
+- Unacceptable behavior from any community member, including sponsors and those with decision-making authority, will not be tolerated.
 
-Anyone asked to stop unacceptable behavior is expected to comply immediately.
+- Anyone asked to stop unacceptable behavior is expected to comply immediately.
 
-If a community member engages in unacceptable behavior, the community organizers may take any action they deem appropriate, up to and including a temporary ban or permanent expulsion from the platforms and spaces associated with the Teia community without warning (and without refund in the case of a paid event).
+- If a community member engages in unacceptable behavior, the community organizers may take any action they deem appropriate, up to and including a temporary ban or permanent expulsion from the platforms and spaces associated with the Teia community without warning (and without refund in the case of a paid event).
 
-If a community manager does not actively investigate and fight reported unacceptable behaviour fairly, they will need to be held responsible and might be removed from their position.
+- If a community manager does not actively investigate and fight reported unacceptable behaviour fairly, they will need to be held responsible and might be removed from their position.
 
 ## Reporting Guidelines
 
-If you are subject to or witness unacceptable behavior, or have any other concerns, please notify a community organizer as soon as possible either via the discord channel or mail to teia.community.art@gmail.com
+If you are subject to or witness unacceptable behavior, or have any other concerns, please notify a community organizer as soon as possible either via the [discord](https://discord.gg/6yjT7qX8) channel #help or mail to "teia.community.art@gmail.com"
 
 If you report acounts via mail, please make sure to include: The full longform tezos address of the reported account, and evidence of unacceptable behavior.
 
