@@ -7,8 +7,11 @@ If you want to add ideas/feedback - go to the #✊core-values-philosophy channel
 # **Table of Contents**
 
 1. [Core Values](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#core-values)
+
 2. [Code of Conduct](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#code-of-conduct)
+
 3. [Terms & Conditions](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#terms-and-conditions)
+
 3.1 [Account Restrictions and Content Moderation](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#content-moderation)
 
 # Core Values
