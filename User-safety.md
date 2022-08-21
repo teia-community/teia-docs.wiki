@@ -102,6 +102,12 @@ or
 
 Perhaps, but more likely you are about to be socially engineered out of your seed phrase (NEVER give anyone your seed phrase, ever)
 
+
+example:
+
+![ETH](https://user-images.githubusercontent.com/97635650/185809023-5f6c278c-a0af-462b-b4e1-90673a3df98e.jpg)
+
+
 or
 
 >“your wallet was hacked, you lost 200 boardaps or all your crypto, xxx on Instagram can help you get at least 90% back”  
