@@ -92,15 +92,19 @@ some def. fake, possibly all. Check very carefully before entering into any coin
 No. They will keep what you sent. Usually via youtube videos with faked versions of Vitalik/Musk/other supposedly important influencer.
 ***
 ### Tech support
+
 >“you asked for technical advice/support with your wallet etc. xxx will help you, see their Instagram”  
 
 They will scam you (not sure how this works)
 
 or 
 
->“you asked for technical advice/support with your wallet etc. please go to our special discord channel”  
+>“you asked for technical advice/support with your wallet etc.”  
 
-Perhaps, but more likely you are about to be socially engineered out of your seed phrase (NEVER give anyone your seed phrase, ever)
+likely you are about to be socially engineered out of your seed phrase (NEVER give anyone your seed phrase, ever)
+Please remember that if you asked a question on our discord, noone from the team will use direct messages to get in touch for you.
+All user questions will be answered directly in the open channels.
+
 
 
 example:
