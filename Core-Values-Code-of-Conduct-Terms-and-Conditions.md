@@ -203,9 +203,9 @@ We do not condone harassment or abuse against any member in any community enviro
 
 ## Reporting Guidelines
 
-If you are subject to or witness unacceptable behavior, or have any other concerns, please notify a community organizer as soon as possible either via the [discord](https://discord.gg/6yjT7qX8) channel #help or mail to "teia.community.art@gmail.com"
+If you are subject to or witness unacceptable behavior, or have any other concerns, please notify a community organizer as soon as possible either via the [report form](https://docs.google.com/forms/u/3/d/e/1FAIpQLSeuBmNJjTiROSbHXXiQ5e-ia6fFywHKZ7Dj4-7sZtyltGY3yA/viewform), the [discord](https://discord.gg/6yjT7qX8) channel #report or a mail to "teia.community.art@gmail.com" 
 
-If you report acounts via mail, please make sure to include: The full longform tezos address of the reported account, and evidence of unacceptable behavior.
+For reporting copymints, please use the discord channel #report-copyminters or the above mentioned mail address (If you report acounts via mail, please make sure to include: The full longform tezos address of the reported account, and evidence of unacceptable behavior.)
 
 Additionally, community organizers are available to help community members engage with local law enforcement or to otherwise help those experiencing unacceptable behavior feel safe. In the context of in-person events, organizers will also provide escorts as desired by the person experiencing distress.
 
@@ -221,13 +221,13 @@ The Teia community reserves its right to moderate content and ban/restrict walle
 
 The content moderation team operates on the following Terms and work voluntarily to protect TEIA collectors and artists from copyminting and other types of malicious activity.  
   
-Please understand their role and that processes like this do generate mistakes. The team investigates when alerted through the #report-copyminters channel in the TEIA Discord. Please respect their work, and help them by being courteous and accurate with the information that will help your inquiry.  
+Please understand their role and that processes like this do generate mistakes. The team investigates when alerted through the #report-copyminters channel in the [TEIA Discord](https://discord.gg/6yjT7qX8) or via [mail](teia.community.art@gmail.com). Please respect their work, and help them by being courteous and accurate with the information that will help your inquiry.  
 
 Various other Tezos marketplaces also use the TEIA restricted list of accounts, which means that once TEIA restricts an account, other NFT marketplaces will likely follow suit.  
 
 Note that other marketplaces, even those using the same minting contracts, may have different Terms and Codes of Conduct, and so account restrictions may sometimes differ between platforms that display the same works. 
 
-Since TEIA is a decentralized application, restricted OBJKTs are only superficially restricted on Teias user interface, meaning that they are still available through APIs and on-chain data.
+Since TEIA is a decentralized application, restricted OBJKTs are only superficially restricted on Teias user interface, meaning that they are still available through APIs and on-chain data etc.
 
 #### “Restricted account”
 
