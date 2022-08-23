@@ -59,7 +59,7 @@ We believe in shared ownership on the platform, no one should have exclusive rig
     - 4.6.1 Encourage and secure open and free discussions around community voting.
     - 4.6.2 Give all users fair rights in this voting process.
     - 4.6.3 Encourage and help all members to participate in community votes.
-- 5. The community should respect and encourage all opinions, even if they are against the consensus. The individual should respect consensus reached by the community in the same way.
+- 4.5 The community should respect and encourage all opinions, even if they are against the consensus. The individual should respect consensus reached by the community in the same way.
 
 ## **§5 Simplicity and accessibility**
 - 5.1 Teia should aim to be as accessible as possible. The creation of an account should be simple and fast and possible anonymously and without providing any personal information. Teia should not store or collect personal information about its members.
