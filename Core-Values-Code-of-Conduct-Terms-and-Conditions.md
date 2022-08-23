@@ -1,7 +1,7 @@
 These documents were drafted during the hic et nunc hicathon and got worked on since then by the Teia community. 
 Those are “living documents” that have not been voted on yet and will be subject to changes made by the "core values" working group of the teia community until finalized by an official vote. However they are put in place until consensus is reached as they reflect the current state of the discussion and are the result of a wide and long process with diverse contributors.
 
-If you want to add ideas/feedback - go to the #✊core-values-philosophy channel on the [Teia Discord](https://discord.gg/ueU7cVBF) and bring your input there!
+If you want to add ideas/feedback - go to the #core-values-philosophy channel on the [Teia Discord](https://discord.gg/ueU7cVBF) and bring your input there!
 
 
 # **Table of Contents**
@@ -28,21 +28,21 @@ TEIA is built and improved by its participants. We believe that we as a collecti
 
 We want, however, to protect and preserve the spirit of Teia. Those core values should guide our decisions moving forward in this rapidly evolving space. This manifesto, collectively written, tries to put this spirit into words.
 
-### **§1 Inclusivity**
+## **§1 Inclusivity**
 - We believe in a community for all users and all art forms.
     - Inclusive for everyone, no matter your race, ethnicity, religion, class, culture, national background and citizenship status, sexual orientation, gender identity and expression, age, or mental or physical disability, neurotype, health related issues, income level, mental health status or trauma
     - Inclusive for all participants, no matter the social/economic status.
     - inclusive for all art forms and mediums including but not limited to: digital, analog, graphics, vr, video, audio, music, fiber, physical and the ones to come.
 - We want to reach a parity in voice and contribution between people from all communities and sorts of priviledges and locations. This needs to be reached through concrete action and leveraging power
 
-### **§2 Respect**
+## **§2 Respect**
 - 2.1 We believe in a community that respects one another’s dignity, ideas, thoughts and art.
 - 2.3 We respect our community and value each person's contribution.
 - 2.4 We understand that this is, and always will be, a work in progress and we are empathetic and patient with this process.
 
-### **§3 Community/Solidarity**
+## **§3 Community/Solidarity**
 - 3.1 We are an egalitarian community. Our community is not about rank, status, or popularity. It’s about contributing, building together, fostering connections, encouraging community interactions, providing support, and growing together.
-- 3.2 The community must ensure the freedom of the individual, but this freedom ends where it endangers the well-being of the community (s. COC)
+- 3.2 The community must ensure the freedom of the individual, but this freedom ends where it endangers the well-being of the community (see [COC](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#code-of-conduct))
 - 3.3 We want to
 - 3.3.1 Avoid displaying indications of rank, status, or popularity
 - 3.3.2 Build what benefits the whole community, not just a select few.
@@ -50,7 +50,7 @@ We want, however, to protect and preserve the spirit of Teia. Those core values 
 - 3.3.4 avoid systems that could be exclusive in any shape or form.
 - 3.3.5 Protect the community and their intellectual property from threats.
 
-### **§4 Decentralization**
+## **§4 Decentralization**
 We believe in shared ownership on the platform, no one should have exclusive rights over others. 
 - 4.1 We believe in a platform that radically dismantles and democratizes the established art market and methods of distribution.
 - 4.2 Teia should remain open source. We aim to create open solutions and look for ways to limit gatekeeping and share knowledge wherever possible.
@@ -61,19 +61,19 @@ We believe in shared ownership on the platform, no one should have exclusive rig
     - 4.6.3 Encourage and help all members to participate in community votes.
 - 5. The community should respect and encourage all opinions, even if they are against the consensus. The individual should respect consensus reached by the community in the same way.
 
-### **§5 Simplicity and accessibility**
+## **§5 Simplicity and accessibility**
 - 5.1 Teia should aim to be as accessible as possible. The creation of an account should be simple and fast and possible anonymously and without providing any personal information. Teia should not store or collect personal information about its members.
 - 5.2 We want to provide a simple and easy-to-use platform for all users, including those with accessibility needs.
 - 5.3 We want to help those without access to the platform to get the ability to participate. (i.e. via donations for people who can’t afford to mint)
 - 5.4 We believe in providing access to useful tools for all members of the community
 
-### **§6 Sustainability**
+## **§6 Sustainability**
 We believe in sustainability. With technology evolving, we as a community need to evolve too and build towards a more viable future. We shall be mindful of the consequences of our actions and evaluate our decisions with that in mind, always pursuing the least destructive path.
 - 6.1 Things that may look responsible now may be problematic for us and everyone in the future. Lifecycle impacts must be considered.
 - 6.2 With that in mind, we should always be open to the possibility of changing the technological foundations of Teia in order to ensure it stays sustainable, transparent and accessible to everyone.
 - 6.3 The community should ensure the security of all the data needed for the platform. This includes but is not limited to the data stored on blockchains. The mediafiles of objkts should be stored in a decentralised and transparent way.
 
-### **§7 Creativity**
+## **§7 Creativity**
 - 7.1 Creativity has no borders. We want to encourage and organize events that bring the global community together and create bonds and collaborations between us and contribute to shaping the future of art as whole.
 - 7.2 We want to encourage and help the development of new forms and shapes of art through collaborations between the users.
 - 7.3 We believe in providing an open and supportive space for all artists and collectors to express themselves freely and without limitations.
@@ -85,19 +85,19 @@ We believe in sustainability. With technology evolving, we as a community need t
 Teia is a community of artists, creators, and collectors from all around the world, who come together to grow and inspire others. All participants in the community are expected to act lawfully, honestly, ethically, and in the best interest of the project.
 We want Teia to be a safe and productive environment for everyone. This Code of Conduct offers guidelines designed to keep Teia a respectful, supportive, and open space. Remember, Teia is what you make of it, and as a community we can create a great experience for everyone.
 
-### Respect
+## Respect
 - We may have different values or viewpoints of the world but we have one thing in common: we love art.
 - Be civil and respect each other. Don't harass, impersonate, or belittle others. Respect each others personal boundaries.
 - Don't post spam or vandalize the space.
 
-### Contribute and help improve the community.
+## Contribute and help improve the community.
 - Look for ways to contribute and find positive solutions. Stay open minded and empathetic around areas of improvements. And take initiative to help out where you can.
 - Try to share your knowledge with the community.
 - Your participation matters. If you feel that you or the group you identify with is underrepresented or does not have a voice in the community, know that you are welcome here. Be the first to fill that gap, invite your peers, and make yourself heard.
 - Bugs and security flaws in the platform, blockchain or smart contract should be disclosed responsibly, according to regulations and best practices regarding those procedures.
 - If you see something wrong, voice it and try to help people without a voice. ( see [Reporting Guidelines](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#reporting-guidelines))
 
-### Copyright and intellectual property
+## Copyright and intellectual property
 
 As artists and collectors of art, we want to acknowledge and protect intellectual property as it is crucial for our integrity and work but we also acknowledge that some forms of art need to use the works of others (i.e. remixes, tributes, quotes).
 
@@ -108,7 +108,7 @@ As artists and collectors of art, we want to acknowledge and protect intellectua
 - Artists should avoid suggesting that incorporated elements are original to them, unless that suggestion is integral to the meaning of the new work. *
 
 - We suggest not to mint content that is in the public domain or under other similar licenses that allow reselling without creative changes or using it as a way of artistic expression. 
-While some content is free to be used and if specified in the license even commercially, there are problematic implications that come with minting unchanged content and selling it as a NFT, such as occurring double mints if multiple people mint the same public domain content (see Terms & Conditions). 
+While some content is free to be used and if specified in the license even commercially, there are problematic implications that come with minting unchanged content and selling it as a NFT, such as occurring double mints if multiple people mint the same public domain content (see [Terms & Conditions](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#reasons-for-an-account-restrictionreview)). 
 
 - When creating a hommage piece to somebody else’s work, an artist should seek constent from the creator of the original, clearly label it as a hommage and name the original creator, unless there is an articulable aesthetic basis for not doing so (i.e. pastiche / sampling / collage / satire etc).
 
@@ -191,7 +191,7 @@ We do not condone harassment or abuse against any member in any community enviro
 -   Maliciously causing someone to doubt their own perceptions, senses, or understanding with the objective to win an argument or force someone to behave the way you want.
   
 
-## Consequences of Unacceptable Behavior
+### Consequences of Unacceptable Behavior
 
 - Unacceptable behavior from any community member, including sponsors and those with decision-making authority, will not be tolerated.
 
@@ -272,4 +272,4 @@ Provide your account address and the reason for the dispute. Be prepared to show
 
 You should not expect a warm reception if you attempt malicious action on the platform or threaten mods and admin. The team has to process many requests, some of which are less than honest. Unfortunately, they have to begin the process with a lack of trust, and you have to convince them that you are trustworthy. The most straightforward way to overturn a mistaken restriction is to engage with the team politely.
 
-If the copymint team agrees that the account does not violate the TEIA rules, the account affected will be removed from the TEIA restricted list. It takes about 5 mins for any changes to the restricted list to go live.
+If the copymint team agrees that the account does not violate the TEIA rules, the account affected will be removed from the TEIA restricted list. It takes about 5 minutes for any changes to the restricted list to go live.
