@@ -116,7 +116,7 @@ The bulletpoints market with [*] on copyright/intellectual property were taken f
 https://digitalcommons.unl.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1000&context=scholcom
 
 
-### Fairplay on the marketplace
+## Fairplay on the marketplace
 
 - In order to make collecting a good experience for everyone, collectors should voluntarily refrain from using automated tools for collecting, from hindering other participants from collecting and from interfering with the smart contract in any way.
 
