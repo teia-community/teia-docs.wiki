@@ -95,7 +95,7 @@ We want Teia to be a safe and productive environment for everyone. This Code of 
 - Try to share your knowledge with the community.
 - Your participation matters. If you feel that you or the group you identify with is underrepresented or does not have a voice in the community, know that you are welcome here. Be the first to fill that gap, invite your peers, and make yourself heard.
 - Bugs and security flaws in the platform, blockchain or smart contract should be disclosed responsibly, according to regulations and best practices regarding those procedures.
-- If you see something wrong, voice it and try to help people without a voice. Report abuse of the platform i.e. via [teias community Discord](https://discord.gg/JeW2AVfN)
+- If you see something wrong, voice it and try to help people without a voice. ( see [Reporting Guidelines](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#reporting-guidelines))
 
 ### Copyright and intellectual property
 
