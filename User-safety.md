@@ -84,6 +84,14 @@ or
 
 some def. fake, possibly all. Check very carefully before entering into any coin drop.
 
+### Here are my keys!
+
+![keyscam](https://user-images.githubusercontent.com/97635650/188204440-803487f0-1e2a-4681-9295-86910112c0cc.jpg)
+
+This is basically the reverse of the classical "i trick you into giving me your seedphrase to help me" - here the cammer gives you their private keys and asks you for help (as an expert) but in order to do anything with the given wallet, you need to first send funds in to pay for gas (yes, this is mostly ETH wallets) which then gets drained quickly by the scammer.
+
+See this articleabout this scam scheme on [/cryptoadventure.com](https://cryptoadventure.com/heres-my-private-key-the-crypto-reverse-scam-you-ought-to-beware/)
+
 
 ***
 ### Send us Crypto!
