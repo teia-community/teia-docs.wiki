@@ -4,9 +4,7 @@ _(from the Teia Core Values Manifesto)_
 
 ***
 
-The fundamental principles that shape the community are the same as those for its governance: Inclusivity, Respect, Community/Solidarity, Decentralization, Simplicity, Accessibility, Sustainability and Creativity.
-
-The process of forming a real DAO (Decentralized Autonomous Organization) will take a long time and we want to be able to vote on pressing decisions transparently and on-chain. We believe that, together, we can create tools, applications and processes respecting the community’s needs and wishes and that we are all building the future of the TEIA ecosystem together.
+The [fundamental principles that shape the community](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#core-values) are the same as those for its governance: Inclusivity, Respect, Community/Solidarity, Decentralization, Simplicity, Accessibility, Sustainability and Creativity.
 
 ## Dao as a Goal
 
@@ -14,25 +12,41 @@ The process of forming a real DAO (Decentralized Autonomous Organization) will t
 
 _(From Wikipedia, DAO Governance. https://en.wikipedia.org/wiki/Decentralized_autonomous_organization)_
 
-It is the goal of the Teia Community to form a DAO with governance through voting Tokens. 
+
+We want to be able to vote on pressing decisions transparently and on-chain. We believe that, together, we can create tools, applications and processes respecting the community’s needs and wishes and that we are all building the future of the TEIA ecosystem together.
+
+The Goal is to hand over the governance of Teia to a set of DAO smartcontracts and registering Teia as an legal, non profit entity that reflects is decentralised nature.
 
 Teia's DAO is currently under construction, a process in which the whole community is invited to participate. We anticipate a long development phase in order to respect the main points of the Manifesto, such as recognizing diversity and facilitating inclusion. We anticipate that once created, the Teia DAO will continue to morph and improve, in order to respect the evolution of the platform and all of the communities to be represented.
 
 The decision-making process of TEIA is horizontal and will take into account the needs and policies decided by all the groups represented. These groups will also have some economic autonomy in decision-making. 
+
+### Incorporating Teia
+
+The first step towards the DAO will be incorporate Teia as a non-profit, limited liability corporation (LLC) on the Republic of Marshall islands (RMI) that [formely recognizes DAOs governed](https://www.globenewswire.com/news-release/2022/02/15/2385589/0/en/The-Republic-of-the-Marshall-Islands-Formally-Recognizes-DAO-Incorporation.html) on the blockchain by crypto addresses as members. This means the members of the LLCs will be everyone who holds a Teia DAPO Token (after the drop).
+
+We already started the process of incorporation, and hope we will have a legal entity in fall 2022.
 
 ### Equity
 
 Our mission to reach true decentralization and equity includes a community-decided allotment to guarantee marginalized communities are 
 included in governance. We understand that now is the time to take a novel, genuine approach to equitable governance and acknowledging the needs of our most underrepresented communities in a concrete way. 
 
+There will be a % of overall voting powers for so called "representatives" that are appointed to represent certain subcommunities and regions.
+However, in order to make this work, these groups need to form and discuss the way forward. Until then the representative roles are written into the contracts but wont be used until there is a working system for this in place.
+
 Leaders within these groups are being nominated by the community and [will 
 be included in the weaving of the new Teia DAO](https://github.com/teia-community/teia-docs/wiki/Governance-on-Teia#representatives-contract).
 
 ## Teia DAO Token Distribution
 
-The Teia DAO Tokens will be distributet in multiple drops. the main drop will be the initial drop and will happen as soon as we have decided on a token distribution model. It will reward activity in the Teia/hicetnunc ecosystem mostly and hDAO posession to some extend. The next drops will use the remaining (including unclaimed ones) tokens and distribute those based on activity in the ecosystem only
+The Teia DAO Tokens will be distributet in 1-2 drops. 
 
-The Tokens wont be airdropped. Instead there will be a website that lets community members claim the tokens based on the distribution model.
+The main drop will be the first one and will happen as soon as we have incorporated as a legal entity and decided on a token distribution model. 
+
+It will reward activity in the Teia/hicetnunc ecosystem mostly and hDAO posession to some extend. The next drops will use the remaining (including unclaimed ones) tokens and distribute those based on activity in the ecosystem only
+
+The Tokens wont be airdropped. Instead, there will be a website that lets community members claim the tokens based on the distribution model.
 
 We are in the process of testing and discussing some possible distribution models with different rewarding calculations based on activity in the ecosystem.
 
@@ -48,7 +62,7 @@ https://docs.google.com/spreadsheets/d/1-BzSWTdz5pH9xlEVScEPVeFB5DTpenwn5eIYMJFg
 find the some more distribution proposals with a drop simulation on the teia discourse forum:
 https://discourse.teia.art/t/teia-dao-token-distribution-discussion/605
 
--> If you want to voive your opinions or suggestions please write them dwn under this discourse thread or in the #general-dao channel of the teia discord server
+-> If you want to voice your opinions or suggestions please write them dwn under this discourse thread or in the #general-dao channel of the teia discord server
 
 
 
