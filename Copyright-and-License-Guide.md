@@ -99,6 +99,10 @@ An aspect of copyright in relation to digital art right now (2022) is the use of
 ## Derivative work
 
 This is a term in copyright law that defines a work that is based on or includes part of another original work. True derivative works gain their own rights, but the adaption must be substantial, and should show the artistic personality of the deriving artist.
+
+(US law) Right to Prepare Derivative Works
+
+"Only the owner of copyright in a work has the right to prepare, or to authorize someone else to create, an adaptation of that work. The owner of a copyright is generally the author or someone who has obtained the exclusive rights from the author. In any case where a copyrighted work is used without the permission of the copyright owner, copyright protection will not extend to any part of the work in which such material has been used unlawfully. The unauthorized adaptation of a work may constitute copyright infringement."
  
 ## Copyminting
 
