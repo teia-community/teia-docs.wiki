@@ -167,7 +167,12 @@ Bottom line – if you make use of other’s work in your own, read up on all th
 
 the fiel of Ai art is in its infancy and so is the legal status of Ai art. If a model creates a piece of media, there might be special licensing around the output work (see for example stable diffusions license: https://github.com/CompVis/stable-diffusion/blob/main/LICENSE)
 
-The best practice for people minting AI generated art is to clearly disclose the model and software used in the metadata of the mint, especially if output is directly minte without further human transformation.
+The best practice for people minting AI generated art is to clearly disclose the model and software used in the metadata of the mint, especially if output is directly minte without further human transformation. 
 
 Copyright law varies throughout the world, and since Ai art is a very young field, copyright law around Ai generated art is not fully developed around the world. In US law AI art has been found to not cover "human authorship" so far, which would mean people dont get the rights to AI generated artworks, even if they are based on their own prompts. (see this [Article](https://www.smithsonianmag.com/smart-news/us-copyright-office-rules-ai-art-cant-be-copyrighted-180979808/))
+
+If we follow the logic of current US law, AI art cant be copyrighted in the US legal realm. This means that under that legislation, AI generated pieces that havent been transformed by a human but rather are direct machine output they fall under public domain, which means the pieces can be copied, transformed, sold freely. In the context of NFTs, this would mean the proof of authorship that gets established when an AI piece is minted is questionable since noone holds the authorship of the pieces.
+
+
+
 tbc
