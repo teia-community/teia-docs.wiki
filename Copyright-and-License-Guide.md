@@ -161,3 +161,7 @@ When minting work that includes or obviously refers to the work of others, the s
 If you are using trademarks, especially of large or litigious brand-owners you should expect that your work might get taken down or your account banned.
 Bottom line – if you make use of other’s work in your own, read up on all these issues, be informed of your rights and the rights of others. Be prepared if you are challenged, or else question your own motives for creating such work – if it’s purely to profit, you are probably on shaky ground and perhaps you should reconsider and do something else. 
 
+
+## AI art and Copyright
+
+tbc
