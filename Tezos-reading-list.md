@@ -61,7 +61,7 @@ Artnome initiated venture with quality articles on art, artists, interviews. Joi
 **https://www.rightclicksave.com/**
 
 ### Gatherart
-**https://gatherart.org/**
+**https://gatherart.org/** by [JohnWowCool](https://twitter.com/JohnWowCool)
 
 ### dpznft.com       
 DeadPanZoom web-based interviews, blog, gallery etc
