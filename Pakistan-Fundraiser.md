@@ -14,7 +14,7 @@ _Taken from [“SavePakistan disbursement of funds“](https://docs.google.com/d
 
 In moments of hardship as this the #cleanNFT community can come together, creating and donating art to raise vital support for those affected. 
 
-For this, Teia has reached out to the Crypto Charity fund [SavePakistan](https://savepakistan.org/) and created a Tezos address to which donations can be sent before the gathered funds will be sent over to Savepakinstans Tezos wallet. Savepakistan will then use these funds to offramp the received Tezos to fiat money and then distributed between the orgs listed below.
+Since Pakistan is sanctioning cryptocurrencies, it is even harder to find ways for donating crypto to Pakistani charities. the newly formed Teia charity team got in touch with [Bilal bin Saqib](https://twitter.com/Bilalbinsaqib), co-founder of [Tayaba](https://tayaba.org/about-us/) who co-started the crypto charity fund called [SavePakistan](https://savepakistan.org/) that distributes crypto donations between many NGOs working on the ground in Pakistan to give humanitarian as well as sustainable relief help. They have already set up a similar NFT charity initiative with the Cardano community and have talked to us extensively about their org and impact and will now also accept Tezos donations. 
 
 As the natural cycle of news has filtered Pakistan from our thoughts, the situation isn’t going away and likely to only get worse. For this reason the contract will remain open and rolling to donations. 
 
