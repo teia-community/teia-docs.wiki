@@ -14,11 +14,9 @@ _Taken from [“SavePakistan disbursement of funds“](https://docs.google.com/d
 
 In moments of hardship as this the #cleanNFT community can come together, creating and donating art to raise vital support for those affected. 
 
-Since Pakistan is sanctioning cryptocurrencies, it is even harder to find ways for donating crypto to Pakistani charities. the newly formed Teia charity team got in touch with [Bilal bin Saqib](https://twitter.com/Bilalbinsaqib), co-founder of [Tayaba](https://tayaba.org/about-us/) who co-started the crypto charity fund called [SavePakistan](https://savepakistan.org/) that distributes crypto donations between many NGOs working on the ground in Pakistan to give humanitarian as well as sustainable relief help. They have already set up a similar NFT charity initiative with the Cardano community and have talked to us extensively about their org and impact and will now also accept Tezos donations. 
+Since Pakistan is sanctioning cryptocurrencies, it is hard to find ways for donating crypto to Pakistani charities. The newly formed Teia charity team contacted [Bilal bin Saqib](https://twitter.com/Bilalbinsaqib), co-founder of [Tayaba](https://tayaba.org/about-us/) who co-started the crypto charity fund called [SavePakistan](https://savepakistan.org/) that distributes crypto donations between many NGOs working on the ground in Pakistan to give humanitarian as well as sustainable relief help. They have already set up a similar NFT charity initiative with the Cardano community and talked to us extensively about their organisation and its impact and will now also start accepting Tezos donations. 
 
-As the natural cycle of news has filtered Pakistan from our thoughts, the situation isn’t going away and likely to only get worse. For this reason the contract will remain open and rolling to donations. 
-
-We’ll be posting a QnA on teia blog and twitter spaces with savepakistancrypto and will keep updating this wiki page with more info available as we have it. Teias Charity team will also keep on monitoring Savepakistans actions and check reports and share info directly with the community to ensure transparency.
+We’ll be posting a QnA on Teia blog, set up twitter spaces with savepakistancrypto and will keep updating this wiki page with more info available as we have it. Teias charity team will also keep monitoring Savepakistans actions and check reports and share info directly with the community to ensure transparency.
 
 ## How to contribute
 
@@ -32,6 +30,7 @@ You are an Artist and/or collector and want to contribute? There are many ways t
 * teia is currently looking for
 
 
+As the natural cycle of news has filtered Pakistan from our thoughts, the situation isn’t going away and likely to only get worse. For this reason the contract will remain open and rolling to donations. 
 
 ## Transparency
 
