@@ -37,6 +37,10 @@ You are an Artist and/or collector and want to contribute? There are many ways t
 
 Savepakistan will provide detailed reports about the distribution of funds, as well as reports from the orgs that have been reeiving donations from the fund and their impact on the ground. We will also keep updating infos about the addresses and contracts used for this initiative as well as the admins in control of these addresses.
 
+You can see the current state of the fundraisers coordination in the [Charity Teams working document](https://docs.google.com/document/d/1pDuoTy7xgC5Ws1vw_7Qqg7jHrGB6Q_UteFBSBqtdMmE/edit?usp=sharing)
+
+SavePakistan sent us the [working doc"SavePakistan disbursement of funds"](https://docs.google.com/document/d/1X70hqCXeu98Um7scPxKXVZ8KiLYDs8lYn_VFNwTqhPs/edit?usp=sharing) which contains detailed info on the projects distribution setups, donation targets and further transparency information.
+
 ### The donation contract
 
 The Tezos address for the fundraiser is: [INSERT CONTRACT ADDRESS]
