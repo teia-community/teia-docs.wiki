@@ -44,6 +44,8 @@ SavePakistan sent us the [working doc"SavePakistan disbursement of funds"](https
 
 The Tezos address for the fundraiser is: [INSERT CONTRACT ADDRESS]
 
+The [code of this contract can be found on github](https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/donations.py)
+
 The current Admin is jagracar, we will change the admin to a multisig setup with multiple admins.
 
 The contract is in place to have one layer of control between the tezos art initiative and the addresses we want to donate to. Currently we only have one address to send donations to which is the tezos address of savepakistan (tz1dioG5h9YWm521ph4Q454dH5J7hLzg6n4A)
