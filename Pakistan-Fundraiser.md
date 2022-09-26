@@ -1,20 +1,16 @@
 ## The Pakistani Flood Catastrophe
 
-The flooding in Pakistan has been displacing the lives of tens of millions of people since September 2022. On a scale of anguish, its hard to countenance, one of the most devastating disasters yet of a changing climate, taking place in a geographically complex area, with opaque crypto laws.
+In late August, torrential monsoon triggered the biggest climate related disasters in history: [a third of Pakistans landmass is submerged in water](https://www.esa.int/ESA_Multimedia/Images/2022/09/Pakistan_inundated) affecting tens of millions of people, washing away houses, destroying crops, hospitals, schools. To date, more than 1,500 people have lost their lives to the floods, including 552 children. Currently, 73% of the flood victims have inadequate access to necessities like food, water, medical aid, etc. 
 
-The response from much of the West has been minimal at best, muted, close to non existent in parts; While it faded quickly from the news, the Teia community have been looking for ways to partner with new charity organisations, who have trusted connections and valuable outreach in areas facing deeply problematic conditions. 
+Now that the water is slowly receding, the full damage is being revealed: not only did the catastrophe displace about 50 million people, destroying essential infrastructure and crops, it also kicked off a health crisis in pakistan: UNICEF confirmed 588 malaria cases with another 10,604 suspected cases, in addition to the 17,977 diarrhoea and 20,064 skin disease cases reported on 15th September.
 
-> The flooding in Pakistan is the biggest climate event in recent history and has impacted 33 Million people. UN secretary general, Antonio Guterres, has lamented that the world is “sleepwalking” through Pakistan’s devastating super-flood.  
-> 
-> The statistics of the destructions scale are massive: It is estimated that more than one third of the country is under water. Throughout the country, 1.2M houses have been destroyed displacing more than 50 million people. Currently, 73% of the flood victims have inadequate access to necessities like food, water, medical aid, etc. Among the millions of severely affected people are at least 650,000 pregnant women and girls, 73,000 of whom are expected to deliver in the next month.
-> 
-> Children and women are becoming more vulnerable as tens of thousands of people suffer from infectious and water-borne diseases in flood-hit Pakistan and the death toll from the inundation surpassed 1,500, according to government data and UNICEF on 16th September. It confirmed 588 malaria cases with another 10,604 suspected cases, in addition to the 17,977 diarrhea and 20,064 skin disease cases reported on 15th September. Some 2.3 million patients have been treated since July 1 in the field and mobile hospitals in the flooded region.
+UN Secretary General António Guterres has demanded the world to[ stop 'sleepwalking toward' planetary 'destruction'.](https://press.un.org/en/2022/sgsm21429.doc.htm) This is another climate related calamity that has hit a country that has only a minimal carbon footprint (less than 1% of the world's carbon emission).
 
-_Taken from [“SavePakistan disbursement of funds“](https://docs.google.com/document/d/1X70hqCXeu98Um7scPxKXVZ8KiLYDs8lYn_VFNwTqhPs/edit?usp=sharing) sent to us by [SavePakistan](https://savepakistan.org/)_
+## Tezos Art Fundraiser for Pakistan
+
+While the event faded quickly from the global attention, the Teia community has been looking for ways to partner with new charity organisations, who have trusted connections and valuable outreach in areas facing deeply problematic conditions and is teaming up with [SavePakistanCrypto](https://savepakistan.org/), a Crypto Fund for Pakistan Flood Relief, which is collecting crypto donations in various currencies, offramps it and distributes it to numerous organisations that work on the grund in pakistan trying to provide the needed help and [Tayaba](https://tayaba.org/about-us/), an Organisation that has been actively helping with providing relief for the fresh water scarcity in Pakistan since 2016.
 
 In moments of hardship as this the #cleanNFT community can come together, creating and donating art to raise vital support for those affected. 
-
-Since Pakistan is sanctioning cryptocurrencies, it is hard to find ways for donating crypto to Pakistani charities. The newly formed Teia charity team contacted [Bilal bin Saqib](https://twitter.com/Bilalbinsaqib), co-founder of [Tayaba](https://tayaba.org/about-us/) who co-started the crypto charity fund called [SavePakistan](https://savepakistan.org/) that distributes crypto donations between many NGOs working on the ground in Pakistan to give humanitarian as well as sustainable relief help. They have already set up a similar NFT charity initiative with the Cardano community and talked to us extensively about their organisation and its impact and will now also start accepting Tezos donations. 
 
 We’ll be posting a QnA on Teia blog, set up twitter spaces with savepakistancrypto and will keep updating this wiki page with more info available as we have it. Teias charity team will also keep monitoring Savepakistans actions and check reports and share info directly with the community to ensure transparency.
 
@@ -51,11 +47,22 @@ The current Admin is jagracar, we will change the admin to a multisig setup with
 The contract is in place to have one layer of control between the tezos art initiative and the addresses we want to donate to. Currently we only have one address to send donations to which is the tezos address of savepakistan (tz1dioG5h9YWm521ph4Q454dH5J7hLzg6n4A)
 Which is controlled by savepakistans contributor krasic and from where it will be offramped to fiat currency and distributed between the orgs listed below. The contract also allows the admins to later add more tezos adresses to other 
 
-### Supported Organisations
+## Which Organisations get supported and how?
 
-The currently supported organisations benefitting from the donations to the SavePakistan crypto fund are:
+_info provided by Nida Sheikh, CEO, Tayaba Organisation_
 
-* [International Rescue Committee (IRC)](https://www.rescue.org/)
+Accessing marginalized communities in Pakistan is a challenge already, more so now because these communities have become victims of the flood catastrophe.  Fortunately, Tayaba Organisation has an extensive presence through suppliers/vendors in non-affected areas, grassroots level organizations and field teams, and district level authorities, ensuring maximum contribution to providing relief to flood victims. Apart from being connected with key stakeholders within government and state institutions, a few of Tayabaorg’s major grassroots level partners that currently have deep penetration and access to marginalised/flood-affected areas:
+
+#### Grassroots Level Presence 
+
+
+In partnership with grassroots level organisations and government/state authorities, adopting a systems approach, Tayaba maps or identifies areas and communities through rapid needs assessment surveys. 
+
+Any donation/distribution of relief goods like the H2O Wheels is preceded by a robust needs assessment process for affected and impoverished communities. Each case submitted by our Implementing Partner is reviewed by our team and verified through a third party (e.g., district officials or spot-check ) assessment. After due diligence and approvals, relief goods are disseminated to deserving people, complemented by community sensitization and awareness sessions. 
+
+**Implementation Partners with Websites**
+
+* International Rescue Committee (IRC) 
 * [Baluchistan Rural Support Programme (BRSP)](https://brsp.org.pk/)
 * [Health and Nutritional Development Society (HANDS)](https://hands.org.pk/)
 * [National Rural Support Organisation (NRSP)](https://nrsp.org.pk/)
@@ -74,3 +81,23 @@ The currently supported organisations benefitting from the donations to the Save
 * [Sabawon Organisation](http://www.sabawon.pk/)
 * [Pakistan Water Partnership (PWP)](http://pwp.org.pk/)
 
+
+#### Phase 2
+
+Since July 2022, Tayaba Organisation has directly impacted 4000 households, approximately 30,000 people. For Phase 2 interventions targeting improved access to adequate nutrition, clean water, hygiene, and sanitation facilities, we are raising 500,000 US Dollars. Our fundraising campaign will help us reach the following targets:
+
+* No. of People Targeted: 65,000
+* No. of Households/Families Targeted: 9,000
+* Target Areas: Dadu and Khairpur, Sindh, Jhal Magsi, Dera Bughti, Baluchistan
+* 9000 Ration Bags (Include Sugar-6kg, Flour-20kg, Rice-10kg, Tea-180gm, Pulse/Lentils-6kg, Salt-800g, Cooking Oil-3 litres) 
+* 9000 Hygiene Kits (Include 2 Bathing Soaps, Menstrual Hygiene Management-3 Reusable/washable Sanitary Napkins and two pieces undergarments, Mosquito Repellent Lotions, Toothbrush and toothpaste, 1 Towel, 2 Laundry Soaps, and toilet utensil).
+* 9000 Help-2-Others (H2O) Wheels -40 Liter clean water transporter and storage container) 
+* 6  million liters of clean water
+* 180 portable toilets
+
+**Implementation Partners for Phase2:** 
+
+* Al-Khidmat Foundation, Health and Nutrition Development Society (HANDS)
+* Sindh Rural Support Organisation (SRSO)
+* ShareRizq Trust
+* vBaluchistan Rural Support Programme (BRSP)
