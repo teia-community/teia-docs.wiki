@@ -8,15 +8,19 @@ UN Secretary General António Guterres has demanded the world to[ stop 'sleepwal
 
 ## #savepakistan - Tezos Art Fundraiser for Pakistan
 
-While the event faded quickly from the global attention, the Teia community has been looking for ways to partner with new charity organisations, who have trusted connections and valuable outreach in areas facing deeply problematic conditions and is teaming up with [SavePakistanCrypto](https://savepakistan.org/), a Crypto Fund for Pakistan Flood Relief, which is collecting crypto donations in various currencies, offramps it and distributes it to numerous organisations that work on the grund in pakistan trying to provide the needed help and [Tayaba](https://tayaba.org/about-us/), an Organisation that has been actively helping with providing relief for the fresh water scarcity in Pakistan since 2016.
-
 In moments of hardship as this the #cleanNFT community can come together, creating and donating art to raise vital support for those affected. 
 
-We’ll be posting a QnA on Teia blog, set up twitter spaces with savepakistancrypto and will keep updating this wiki page with more info available as we have it. Teias charity team will also keep monitoring Savepakistans actions and check reports and share info directly with the community to ensure transparency.
+While the event faded quickly from the global attention, the Teia community has been looking for ways to partner with new charity organisations, who have trusted connections and valuable outreach in areas facing deeply problematic conditions and is teaming up with [SavePakistanCrypto](https://savepakistan.org/), a Crypto Fund for Pakistan Flood Relief, which is collecting crypto donations in various currencies, offramps it and distributes it to numerous organisations that work on the grund in pakistan trying to provide the needed help and [Tayaba](https://tayaba.org/about-us/), an Organisation that has been actively helping with providing relief for the fresh water scarcity in Pakistan since 2016.
+
+
+
+Teias charity team will also keep monitoring Savepakistans actions and check reports and share info directly with the community to ensure transparency.
 
 ## How to contribute
 
-The address for this fundraiser initiative is [KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z](https://tzkt.io/KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z/operations/)
+**The address for this fundraiser initiative is [KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z](https://tzkt.io/KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z/operations/)**
+
+The hastag for the initiative is **#savepakistan** - please use this event hashtag for minting event pieces and for twitter posts that relate to the event to concentrate attention on the fundraiser
 
 To participate in the fundraiser, use this address to set up split contracts/swaps on any tezos marketplace, donate tezos directly or help spread the word about the initiative. 
 
