@@ -18,6 +18,8 @@ While the event faded quickly from the global attention, the Teia community has 
 
 To participate in the fundraiser, use this address to set up split contracts/swaps on any tezos marketplace (i.e. Teia, Versum, FxHash, objkt.com) donate tezos directly to the address and/or help spread the word about the initiative. 
 
+**Raising awareness** about the Pakistani floods is key for this initiative, so please help spreading the word! I.e. by following and sharing posts form [Savepakistans Twitter account](https://twitter.com/Savepakistanorg)
+
 The hastag for the initiative is **#savepakistan** - let's use this event hashtag for minting event pieces and for twitter posts that relate to the event to concentrate attention on the fundraiser
 
 * Teia will set up a **dedicated feed** on the main page for pieces that have a split of at least 50% of the revenues towards the donation address
@@ -26,12 +28,6 @@ The hastag for the initiative is **#savepakistan** - let's use this event hashta
 * ... and there is much more collaborations in the making currentl to highlight art that contributes to the initiative.
 
 If you have ideas or want to help facilitate this fundraiser i.e. by hosting twitter spaces for the event, please head to our discord server (channel: #☕general-pr-comms) and let us know.
-
-### some further ideas on how to contribute ...
-
-* **Collect and promote** The Pieces minted as charity pieces.
-* **Donate Tezos** directly to the donation address
-* **Raising awareness** about the Pakistani floods is key for this initiative, so please help spreading the word! I.e. by following and sharing posts form [Savepakistans Twitter account](https://twitter.com/Savepakistanorg).
 
 As the natural cycle of news has filtered Pakistan from our thoughts, the situation isn’t going away and likely to only get worse. For this reason the contract will remain open and rolling to donations. 
 
