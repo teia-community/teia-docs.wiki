@@ -16,7 +16,7 @@ We’ll be posting a QnA on Teia blog, set up twitter spaces with savepakistancr
 
 ## How to contribute
 
-The address for this fundraiser initiative is [T1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z](https://tzkt.io/KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z/operations/)
+The address for this fundraiser initiative is [KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z](https://tzkt.io/KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z/operations/)
 
 To participate in the fundraiser, use this address to set up split contracts/swaps on any tezos marketplace, donate tezos directly or help spread the word about the initiative. 
 
