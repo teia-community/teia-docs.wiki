@@ -6,7 +6,7 @@ Now that the water is slowly receding, the full damage is being revealed: not on
 
 UN Secretary General António Guterres has demanded the world to[ stop 'sleepwalking toward' planetary 'destruction'.](https://press.un.org/en/2022/sgsm21429.doc.htm) This is another climate related calamity that has hit a country that has only a minimal carbon footprint (less than 1% of the world's carbon emission).
 
-## Tezos Art Fundraiser for Pakistan
+## #savepakistan - Tezos Art Fundraiser for Pakistan
 
 While the event faded quickly from the global attention, the Teia community has been looking for ways to partner with new charity organisations, who have trusted connections and valuable outreach in areas facing deeply problematic conditions and is teaming up with [SavePakistanCrypto](https://savepakistan.org/), a Crypto Fund for Pakistan Flood Relief, which is collecting crypto donations in various currencies, offramps it and distributes it to numerous organisations that work on the grund in pakistan trying to provide the needed help and [Tayaba](https://tayaba.org/about-us/), an Organisation that has been actively helping with providing relief for the fresh water scarcity in Pakistan since 2016.
 
