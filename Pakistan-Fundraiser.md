@@ -38,14 +38,14 @@ SavePakistan sent us the [working doc"SavePakistan disbursement of funds"](https
 
 ### The donation contract
 
-The Tezos address for the fundraiser is: [INSERT CONTRACT ADDRESS]
+**The address for this fundraiser initiative is [T1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z](https://tzkt.io/KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z/operations/)**
 
 The [code of this contract can be found on github](https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/donations.py)
 
-The current Admin is jagracar, we will change the admin to a multisig setup with multiple admins.
 
-The contract is in place to have one layer of control between the tezos art initiative and the addresses we want to donate to. Currently we only have one address to send donations to which is the tezos address of savepakistan (tz1dioG5h9YWm521ph4Q454dH5J7hLzg6n4A)
-Which is controlled by savepakistans contributor krasic and from where it will be offramped to fiat currency and distributed between the orgs listed below. The contract also allows the admins to later add more tezos adresses to other 
+The contract is in place to have one layer of control between the tezos art initiative and the addresses we want to donate to it is controlled by a multisig of multiple people involved in the tezos NFt ecosystem. The contract also allows its admins to later add more tezos addresses if we find more trustworthy Pakistani orgs that accept tezos donations. [The details on who is in control of the contract setup can be found on this wiki article](https://github.com/teia-community/teia-docs/wiki/Teia-Multisig-wallets#cross-marketplace-charity-contract-and-multisig).
+
+Currently we only have one address to send donations to which is the tezos address of savepakistan ([tz1dioG5h9YWm521ph4Q454dH5J7hLzg6n4A](http://tz1diog5h9ywm521ph4q454dh5j7hlzg6n4a/)) from where it will be off ramped to fiat currency and distributed between the Organisations in Tayabas/Savepakistans fund (find more info on the fundraiser initiative in the Interview below or on our [wiki page for the initiative](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser)).
 
 ## Which Organisations get supported and how?
 
