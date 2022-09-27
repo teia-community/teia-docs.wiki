@@ -16,7 +16,16 @@ We’ll be posting a QnA on Teia blog, set up twitter spaces with savepakistancr
 
 ## How to contribute
 
-You are an Artist and/or collector and want to contribute? There are many ways to do that, for example ...
+The address for this fundraiser initiative is [T1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z](https://tzkt.io/KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z/operations/)
+
+To participate in the fundraiser, use this address to set up split contracts/swaps on any tezos marketplace, donate tezos directly or help spread the word about the initiative. 
+
+Teia will set up a dedicated feed for pieces that have a split of 50%+ of the revenues towards the donation address on the Teia main page. Objktcom will curate and highlight fundraiser pieces on their front page, teztok will set up a marketplace agnostic event page and there is much more collaborations in the making currentl to highlight art that contributes to the initiative.
+
+If you have ideas or want to help facilitate this fundraiser i.e. by hosting twitter spaces for the event, please head to our discord server (channel: #☕general-pr-comms) and let us know.
+
+
+### some further ideas on how to contribute ...
 
 * Create a **split contract/swap** with the fundraiser address [INSERT CONTRACT ADDRESS](tzkt.io) as beneficiary ([Find a Guide on how to set up a collab contract on Teia here](https://github.com/teia-community/teia-docs/wiki/Ukranian-Fundraising#how-to-set-up-a-collaboration-contract-on-teia-for-directing-sales-to-the-initiative-contract)) Of course this is not limited to teia, feel free to use the split options of Versum, Fxhash, objkt.com or any other marketplace on teia that offers splitting. On Teia, Pieces minted with the donation address as beneficiary will be highlighted in a dedicated feed for the funraiser and there will be an event page on teztok.
 * **Collect and promote** The Pieces minted as charity pieces.
