@@ -27,12 +27,9 @@ If you have ideas or want to help facilitate this fundraiser i.e. by hosting twi
 
 ### some further ideas on how to contribute ...
 
-* Create a **split contract/swap** with the fundraiser address [INSERT CONTRACT ADDRESS](tzkt.io) as beneficiary ([Find a Guide on how to set up a collab contract on Teia here](https://github.com/teia-community/teia-docs/wiki/Ukranian-Fundraising#how-to-set-up-a-collaboration-contract-on-teia-for-directing-sales-to-the-initiative-contract)) Of course this is not limited to teia, feel free to use the split options of Versum, Fxhash, objkt.com or any other marketplace on teia that offers splitting. On Teia, Pieces minted with the donation address as beneficiary will be highlighted in a dedicated feed for the funraiser and there will be an event page on teztok.
 * **Collect and promote** The Pieces minted as charity pieces.
 * **Donate Tezos** directly to the donation address
 * **Raising awareness** about the Pakistani floods is key for this initiative, so please help spreading the word! I.e. by following and sharing posts form [Savepakistans Twitter account](https://twitter.com/Savepakistanorg).
-* Be creative, maybe you can come up with **your own way of supporting** the initiative
-* teia is currently looking for
 
 
 As the natural cycle of news has filtered Pakistan from our thoughts, the situation isn’t going away and likely to only get worse. For this reason the contract will remain open and rolling to donations. 
