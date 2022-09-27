@@ -35,6 +35,8 @@ Donations will go towards events and work for underrepresented communities and e
 
 **KT1CD8gUhrkyfpSxGgxrXheszcC6GvEMVBJD** [(on tzkt)](https://tzkt.io/KT1CD8gUhrkyfpSxGgxrXheszcC6GvEMVBJ)
 
+Multisig signed by diverse representatoives from different tezos marketplaces. Currently used for handling shared charity funds, can potentially be used for more collaboratiions/initiatives in the future.
+
 ## Donation address for Pakistan Initiative: 
 
 **KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z** [(on tzkt)](https://tzkt.io/KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z/entrypoints). 
