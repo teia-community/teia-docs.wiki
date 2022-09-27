@@ -31,9 +31,8 @@ It will probably be replaced by the DAO rep multisig at the Teia DAO Launch.
 Donations will go towards events and work for underrepresented communities and equity for the tezos art ecosystem.
 
 
-## Cross Marketplace charity contract and multisig
+## cross marketplace collab multisig
 
-Donation address for Pakistan Initiative: **KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z** [(on tzkt)](https://tzkt.io/KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z/entrypoints)
-Funds donated to this address will be donated to the Orgs specified [on the Initiatives article](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser#which-organisations-get-supported-and-how)
+## Donation address for Pakistan Initiative: **KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z** [(on tzkt)](https://tzkt.io/KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z/entrypoints). Funds donated to this address will be donated to the Orgs specified [on the Initiatives article](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser#which-organisations-get-supported-and-how)
 
 soon, the admin of this contract will be switched from its creator jagracar to a multisig owned by representatives from marketplaces that partner for the fundraiser (Teia, FxHash, Versum, objkt.com)
