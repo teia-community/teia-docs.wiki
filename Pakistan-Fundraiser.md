@@ -20,20 +20,21 @@ They talked about the situation on the ground in pakistan and how Tayaba/SavePak
 
 **The address for this fundraiser initiative is [KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z](https://tzkt.io/KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z/operations/)**
 
-To participate in the fundraiser, use this address to set up split contracts/swaps on any tezos marketplace (i.e. Teia, Versum, FxHash, objkt.com) donate tezos directly to the address and/or help spread the word about the initiative. 
+Starting now, use this address to **set up split contracts/swaps on any tezos marketplace** (i.e. Teia, Versum, FxHash, ObjktCom) or **donate tezos or oxtz directly** to the address. (Please don't send NFTs to this address)
 
-**Raising awareness** about the Pakistani floods is key for this initiative, so please help spreading the word! I.e. by following and sharing posts form [Savepakistans Twitter account](https://twitter.com/Savepakistanorg)
+Let's use the event hashtag **#savepakistan** for minting event pieces and for twitter posts that relate to the event to concentrate attention on the fundraiser. Raising awareness for Pakistans situation will be key for this initiative.
 
-The hastag for the initiative is **#savepakistan** - let's use this event hashtag for minting event pieces and for twitter posts that relate to the event to concentrate attention on the fundraiser
-
-* Teia will set up a **dedicated feed** on the main page for pieces that have a split of at least 50% of the revenues towards the donation address
-* Objktcom will curate and highlight fundraiser pieces on their front page
+* Teia will set up a **dedicated feed** on the main page for pieces that have a split of at least 50% of the revenue towards the donation address
+* ObjktCom will curate and highlight fundraiser pieces on their front page
 * Teztok will set up a marketplace agnostic event page
-* ... and there is much more collaborations in the making to highlight art that contributes to the initiative.
+* ... and there are many more collaborations in the making to highlight art that contributes to the initiative so stay tuned!
 
-If you have ideas or want to help facilitate this fundraiser i.e. by hosting twitter spaces for the event, please head to our discord server (channel: #☕general-pr-comms) and let us know.
+If you have ideas or want to help facilitate this fundraiser i.e. by hosting twitter spaces for the event, please head to our discord server (channel: #general-pr-comms) and let us know.
 
-As the natural cycle of news has filtered Pakistan from our thoughts, the situation isn’t going away and likely to only get worse. For this reason the contract will remain open and rolling to donations. 
+As the natural cycle of news has filtered Pakistan from our thoughts, the situation isn’t going away and likely to only get worse. 
+For this reason the contract will remain open and rolling to donations. We are in contact with more marketplaces and will try to keep this fundraiser initiative growing with more marketplaces and events social media channels joining to highlight it. 
+
+You can find more detailed info i.e. about impact and transparency in the article ["Pakistan Fundraiser"](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser) on the Teia Wiki.
 
 ## Which Organisations get supported and how?
 
