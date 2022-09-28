@@ -29,7 +29,7 @@ The hastag for the initiative is **#savepakistan** - let's use this event hashta
 * Teia will set up a **dedicated feed** on the main page for pieces that have a split of at least 50% of the revenues towards the donation address
 * Objktcom will curate and highlight fundraiser pieces on their front page
 * Teztok will set up a marketplace agnostic event page
-* ... and there is much more collaborations in the making currentl to highlight art that contributes to the initiative.
+* ... and there is much more collaborations in the making to highlight art that contributes to the initiative.
 
 If you have ideas or want to help facilitate this fundraiser i.e. by hosting twitter spaces for the event, please head to our discord server (channel: #☕general-pr-comms) and let us know.
 
