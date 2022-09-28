@@ -1,3 +1,6 @@
+**Urgent**
+* [SavePakistan Fundraiser](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser)
+
 **General**
 * [Home](https://github.com/teia-community/teia-docs/wiki)
 * [Core Values/Code of Conduct/Terms & Conditions](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions)
