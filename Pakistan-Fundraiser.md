@@ -42,7 +42,7 @@ Savepakistan will provide detailed reports about the distribution of funds, as w
 
 You can see the current state of the fundraisers coordination in the [Charity Teams working document](https://docs.google.com/document/d/1pDuoTy7xgC5Ws1vw_7Qqg7jHrGB6Q_UteFBSBqtdMmE/edit?usp=sharing)
 
-SavePakistan sent us the [working doc"SavePakistan disbursement of funds"](https://docs.google.com/document/d/1X70hqCXeu98Um7scPxKXVZ8KiLYDs8lYn_VFNwTqhPs/edit?usp=sharing) which contains detailed info on the projects distribution setups, donation targets and further transparency information.
+SavePakistan sent us the [working doc "SavePakistan disbursement of funds"](https://docs.google.com/document/d/1X70hqCXeu98Um7scPxKXVZ8KiLYDs8lYn_VFNwTqhPs/edit?usp=sharing) which contains detailed info on the projects distribution setups, donation targets and further transparency information.
 
 _following info provided by Nida Sheikh, CEO, Tayaba Organisation:_
 
