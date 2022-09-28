@@ -13,7 +13,7 @@ In moments of hardship as this the #cleanNFT community can come together, creati
 While the event faded quickly from the global attention, the Teia community has been looking for ways to partner with new charity organisations, who have trusted connections and valuable outreach in areas facing deeply problematic conditions and is teaming up with [SavePakistanCrypto](https://savepakistan.org/), a Crypto Fund for Pakistan Flood Relief, which is collecting crypto donations in various currencies, offramps it and distributes it to numerous organisations that work on the grund in pakistan trying to provide the needed help and [Tayaba](https://tayaba.org/about-us/), an Organisation that has been actively helping with providing relief for the fresh water scarcity in Pakistan since 2016.
 
 To get to know the two organisations of the fundraiser better, Teia community member [Ruralidyll](https://twitter.com/ruralidyll) (virtually) sat down for an interview with with **Nida Sheikh**, CEO of Tayaba Organisation and **Bilal Bin Saqib**, Co-Founder of SavePakistan and Tayaba . 
-They talked about the situation on the ground in pakistan and how Tayaba/SavePakistan plans to use the donations and the grassroots approach they are talking with their Orgs. **Read it on our blog (coming soon)**
+They talked about the situation on the ground in pakistan and how Tayaba/SavePakistan plans to use the donations and the grassroots approach they are talking with their Orgs. **[Read the Interview on our blog](https://blog.teia.art/blog/savepakistan-announcement#interview)**
 
 
 ## How to contribute
