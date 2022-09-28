@@ -22,11 +22,18 @@ They talked about the situation on the ground in pakistan and how Tayaba/SavePak
 
 Starting now, use this address to **set up split contracts/swaps on any tezos marketplace** (i.e. Teia, Versum, FxHash, ObjktCom) or **donate tezos or oxtz directly** to the address. (Please don't send NFTs to this address)
 
-Let's use the event hashtag **#savepakistan** for minting event pieces and for twitter posts that relate to the event to concentrate attention on the fundraiser. Raising awareness for Pakistans situation will be key for this initiative.
+The main hase of the funraiser will start after the #henreunion event has ended on oct 2nd
 
-* Teia will set up a **dedicated feed** on the main page for pieces that have a split of at least 50% of the revenue towards the donation address
+Raising awareness for Pakistans situation will be key for this initiative; Let's use the event hashtag **#savepakistan** for minting fundraiser pieces and for twitter posts that relate to the event to concentrate attention on the fundraiser. 
+
+Teia has a **dedicated feed** on the main page for pieces that have a split of at least 50% of the revenue towards the donation address.
+
+There is an [event page on Teztok/Teia.rocks](https://savepakistan.teia.rocks/) that shows a live feed of all pieces minted with the hastag #savepakistan across all tezos marketplaces.
+
+coming up:
 * ObjktCom will curate and highlight fundraiser pieces on their front page
-* Teztok will set up a marketplace agnostic event page
+* A dedicated curation spot for savepakistan pieces on the community curation twitter [@TeiaArt](https://twitter.com/TeiaArt)
+* Versum and FxHash will add the donation address to the list of suggested split addresses.
 * ... and there are many more collaborations in the making to highlight art that contributes to the initiative so stay tuned!
 
 If you have ideas or want to help facilitate this fundraiser i.e. by hosting twitter spaces for the event, please head to our discord server (channel: #general-pr-comms) and let us know.
@@ -105,4 +112,4 @@ The [code of this contract can be found on github](https://github.com/teia-commu
 
 The contract is in place to have one layer of control between the tezos art initiative and the addresses we want to donate to it is controlled by a multisig of multiple people involved in the tezos NFt ecosystem. The contract also allows its admins to later add more tezos addresses if we find more trustworthy Pakistani orgs that accept tezos donations. [The details on who is in control of the contract setup can be found on this wiki article](https://github.com/teia-community/teia-docs/wiki/Teia-Multisig-wallets#cross-marketplace-charity-contract-and-multisig).
 
-Currently we only have one address to send donations to which is the tezos address of savepakistan ([tz1dioG5h9YWm521ph4Q454dH5J7hLzg6n4A](http://tz1diog5h9ywm521ph4q454dh5j7hlzg6n4a/)) from where it will be off ramped to fiat currency and distributed between the Organisations in Tayabas/Savepakistans fund (find more info on the fundraiser initiative in the Interview below or on our [wiki page for the initiative](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser)).
+Currently we only have one address to send donations to which is the tezos address of savepakistan ([tz1dioG5h9YWm521ph4Q454dH5J7hLzg6n4A](http://tz1diog5h9ywm521ph4q454dh5j7hlzg6n4a/)) from where it will be off ramped to fiat currency and distributed between the Organisations in Tayabas/Savepakistans fund (find more info on the fundraiser initiative in [the Interview with the Orgs on our blog](https://blog.teia.art/blog/savepakistan-announcement#interview) or [above](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser#which-organisations-get-supported-and-how)
