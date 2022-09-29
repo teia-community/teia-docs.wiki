@@ -106,10 +106,52 @@ Since July 2022, Tayaba Organisation has directly impacted 4000 households, appr
 
 ## The donation contract
 
+
 **The address for this fundraiser initiative is [T1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z](https://tzkt.io/KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z/operations/)**
+
 
 The [code of this contract can be found on github](https://github.com/teia-community/teia-smart-contracts/blob/main/python/contracts/donations.py)
 
 The contract is in place to have one layer of control between the tezos art initiative and the addresses we want to donate to it is controlled by a multisig of multiple people involved in the tezos NFt ecosystem. The contract also allows its admins to later add more tezos addresses if we find more trustworthy Pakistani orgs that accept tezos donations. [The details on who is in control of the contract setup can be found on this wiki article](https://github.com/teia-community/teia-docs/wiki/Teia-Multisig-wallets#cross-marketplace-charity-contract-and-multisig).
 
 Currently we only have one address to send donations to which is the tezos address of savepakistan ([tz1dioG5h9YWm521ph4Q454dH5J7hLzg6n4A](http://tz1diog5h9ywm521ph4q454dh5j7hlzg6n4a/)) from where it will be off ramped to fiat currency and distributed between the Organisations in Tayabas/Savepakistans fund (find more info on the fundraiser initiative in [the Interview with the Orgs on our blog](https://blog.teia.art/blog/savepakistan-announcement#interview) or [above](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser#which-organisations-get-supported-and-how)
+
+
+
+
+## how to set up a split contract for the fundraiser
+
+First, sync your wallet (1), go to the menue and select "collaborate" (2)
+
+![Re01](https://user-images.githubusercontent.com/97635650/193135804-84f8dda2-0939-4651-8958-938afbe84262.JPG)
+
+Then go to the "create" tab (3), add your wallet address to "Addresses (4) and give your address shares for the split (this will determine how much shares of the sales revenue will be distributed to your wallet, more on this later. Then, hit "next" (6)
+
+![re02](https://user-images.githubusercontent.com/97635650/193135808-190bb996-5ab9-4f2a-a500-eb631953bd15.jpg)
+
+Under "Beneficiaries" select a suggested address/cause (in our case its Pakistan Relief, but you can add other addresses per hand or from that list if you want to) (7)
+
+![re03](https://user-images.githubusercontent.com/97635650/193135811-741e5d7a-d539-4677-b9db-7675126a8259.jpg)
+
+You have to give the Beneficiary address shares too (8): The ratio between the shares will be used to calculate the split of revenues between the addresses you listed. This applies to both primary and secondary sales and cant be changed after the contract has been minted. next, hit ... well ... "next" (9)
+
+![re04](https://user-images.githubusercontent.com/97635650/193135817-def09304-531a-4b52-9905-ccda1ea12396.jpg)
+
+Click on "create collaborative contract" - confirm the transaction with your wallet and wait a few moments. Congratiulations, you got your collab contract!
+
+![re05](https://user-images.githubusercontent.com/97635650/193135819-75afaf1b-d953-4da1-ad91-34ddcac531fa.jpg)
+
+To mint you need to "log in" to your new contract, you can do that in the "manage" tab of the "collaborate" menue point (11+12)
+
+![re06](https://user-images.githubusercontent.com/97635650/193135821-02e0cc31-49ad-4800-83c4-bb4edbd8703a.JPG)
+
+![re07](https://user-images.githubusercontent.com/97635650/193135824-57534ecb-8dc4-440d-a575-cdbb83163890.JPG)
+
+now you should see the collab contract address in the top right corner and can now mint like you would do normally.
+
+![re08](https://user-images.githubusercontent.com/97635650/193135829-89bfe248-82ae-4116-9d34-c5ca32f08be8.JPG)
+
+to make the collab piece appear in your "collab" tab on your teia profile, you have to sign the collab. you can do that on the objkt page of your piece minted with the contract directly under the image: "sign your contract now"
+
+Congratulations, you are done!
+
