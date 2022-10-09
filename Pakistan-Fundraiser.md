@@ -129,15 +129,18 @@ Then go to the "create" tab (3), add your wallet address to "Addresses (4) and g
 
 ![re02](https://user-images.githubusercontent.com/97635650/193135808-190bb996-5ab9-4f2a-a500-eb631953bd15.jpg)
 
-Under "Beneficiaries" select a suggested address/cause (in our case its Pakistan Relief, but you can add other addresses per hand or from that list if you want to) (7)
+Under "Beneficiaries" select a suggested address/cause (in our case its Pakistan Relief, but you can add other addresses manually or from that list if you want to) (7)
 
 ![re03](https://user-images.githubusercontent.com/97635650/193135811-741e5d7a-d539-4677-b9db-7675126a8259.jpg)
 
-You have to give the Beneficiary address shares too (8): The ratio between the shares will be used to calculate the split of revenues between the addresses you listed. This applies to both primary and secondary sales and cant be changed after the contract has been minted. next, hit ... well ... "next" (9)
+You have to give the Beneficiary address shares too (8): The ratio between the shares will be used to calculate the percentage split of revenues between the addresses you listed. This applies to both primary and secondary sales and can't be changed after the contract has been created. Note that in order to appear on Teias dedicated feed for the initiative, you need to at least donate 50% of the splits towards the donation address.
+
+Next, hit ... well ... "next" (9)
 
 ![re04](https://user-images.githubusercontent.com/97635650/193135817-def09304-531a-4b52-9905-ccda1ea12396.jpg)
 
-Click on "create collaborative contract" - confirm the transaction with your wallet and wait a few moments. Congratiulations, you got your collab contract!
+Click on "create collaborative contract" - confirm the transaction with your wallet and wait a few moments. 
+Congratulations, you got your collab contract!
 
 ![re05](https://user-images.githubusercontent.com/97635650/193135819-75afaf1b-d953-4da1-ad91-34ddcac531fa.jpg)
 
@@ -147,11 +150,12 @@ To mint you need to "log in" to your new contract, you can do that in the "manag
 
 ![re07](https://user-images.githubusercontent.com/97635650/193135824-57534ecb-8dc4-440d-a575-cdbb83163890.JPG)
 
-now you should see the collab contract address in the top right corner and can now mint like you would do normally.
+Now you should see the collab contract address in the top right corner and can now mint like you would do normally.
+Pro tip: As long as you are logged into your collab contract, you can also give it a profile name on teia in the "settings" option of the menue.
 
 ![re08](https://user-images.githubusercontent.com/97635650/193135829-89bfe248-82ae-4116-9d34-c5ca32f08be8.JPG)
 
-to make the collab piece appear in your "collab" tab on your teia profile, you have to sign the collab. you can do that on the objkt page of your piece minted with the contract directly under the image: "sign your contract now"
+To make the collab piece appear in your "collab" tab on your teia profile, you have to sign the collab. you can do that on the objkt page of your piece minted with the contract directly under the image: "sign your contract now"
 
 Congratulations, you are done!
 
