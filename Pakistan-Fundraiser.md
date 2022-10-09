@@ -22,7 +22,7 @@ They talked about the situation on the ground in pakistan and how Tayaba/SavePak
 
 Starting now, use this address to **set up split contracts/swaps on any tezos marketplace** (i.e. Teia, Versum, FxHash, ObjktCom) or **donate tezos or oxtz directly** to the address. (Please don't send NFTs to this address)
 
-Find step-by step guides on how to set splits towards the donation address with [Teia (collab contract with dnation address as beneficiary)](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser#how-to-set-up-a-split-contract-for-the-fundraiser) and [Objktcom (split swaps)](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser#how-to-set-up-a-split-swap-towards-the-cause-on-objktcom)
+Find step-by step guides on how to set splits towards the donation address with [Teia (collab contract with donation address as beneficiary)](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser#how-to-set-up-a-split-contract-for-the-fundraiser) and [Objktcom (split swaps)](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser#how-to-set-up-a-split-swap-towards-the-cause-on-objktcom)
 
 The main hase of the funraiser will start after the #henreunion event has ended on oct 2nd
 
