@@ -12,12 +12,12 @@ Teia is and always will be a work-in-progress, built and improved by its partici
 the sum of our members. 
 
 ## Enter the Teia Community
-- [teia.art](https://teia.art)
+- [teia.art (Main Page)](https://teia.art)
 - [The Teia Blog](https://blog.teia.art)
-- [Teia Community Discord Server](https://discord.gg/nFhy5Qeh)
+- [Teia Community Discord Server](https://discord.gg/fmNTjfBdyV)
 - [Discourse Forum](https://discourse.teia.art/)
 - [Teia Vote](https://vote.hencommunity.quest/)
-- [Roadmap and Current Working Groups on Notion](https://teia-community.notion.site/teia-community/TEIA-COMMUNITY-3a21f2ddd52b40069c7809b85a7ffbf3)
+- [Notion (idle)](https://teia-community.notion.site/teia-community/TEIA-COMMUNITY-3a21f2ddd52b40069c7809b85a7ffbf3)
 
 ## Tezos
 
