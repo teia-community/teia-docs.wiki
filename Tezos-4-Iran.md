@@ -1,8 +1,8 @@
 **ARTICLE UNDER CONSTRUCTION**
 
-In the wake of the historic protests against the killing of young Iranian women, Teia has set up a charity in solidarity with the protests and to raise awareness for womens rights.
+In the wake of the historic protests against the killing of young Iranian women, Teia has set up a charity fundraiser in solidarity with the protests and to raise awareness for womens rights in Iran.
 
-Due to sanctions in place against Iran it is exeptionally hard to set up impactful fundraisers and finding legal ways for a marketplace to support the protests, especially as an aspiring non profit organistaion like Teia. However, we want to acknowledge the humanitarian crisis in Iran and try to do what we can to highlight the situation and hope that people feel encouraged to keep the topic of womens rights in iran in the public discourse. For this the community is needed to amplify creative initiatives, set up decentralised efforts for highlighting these human rights issues.
+Due to sanctions in place against Iran it is exeptionally hard to set up impactful fundraisers and finding legal ways for a marketplace to support the protests, especially as an aspiring non profit organistaion like Teia. However, we want to acknowledge the humanitarian crisis in Iran and try to do what we can to highlight the situation. For this the community is needed to amplify creative initiatives, set up decentralised efforts for highlighting these human rights issues.
 
 ## The Donation address
 
@@ -12,7 +12,15 @@ In cooperation with [cryptoforcharity.io](https://www.cryptoforcharity.io/donate
 
 taken from [united4iran.org/en/who-we-are](https://united4iran.org/en/who-we-are.html)
 
+The donation address for this event is
+**tz2XPwV4gWN5oereTidtqMvn9KDZtyph41WC** [view on tzkt.io](https://tzkt.io/tz2XPwV4gWN5oereTidtqMvn9KDZtyph41WC/operations/)
 
+the wallet is directly handled by cryptoforcharity and funds get offramed to United 4 Iran from there.
 
-Which is why we set up this donation address with this organsiation.
+## How to contribute
 
+This event is more about raising awareness than raising donations. As with the last fundraisers the suggested way to contribute is to Mint pieces with a Split contract and use the event hashtag in the tags upon minting.
+
+To tie the pieces together we suggested to use the colors of the iranian flag (green, white, red) but of course all this is optional.
+
+Please note that, as always, Teia will be enforcing the Code of conduct and Terms & Conditions on any artworks minted on Teia. This explicitly includes any forms of harassment or dicrimination of groups based on faith, gender, race, ethicity. 
