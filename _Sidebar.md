@@ -1,5 +1,7 @@
-**Urgent**
-* [SavePakistan Fundraiser](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser)
+**Charity**
+* [#SavePakistan](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser)
+* [Ukraine](https://github.com/teia-community/teia-docs/wiki/Ukranian-Fundraising)
+* [Tezos4Iran (coming soon)](empty)
 
 **General**
 * [Home](https://github.com/teia-community/teia-docs/wiki)
