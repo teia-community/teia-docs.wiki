@@ -6,7 +6,7 @@ Due to sanctions in place against Iran it is exeptionally hard set up official, 
 
 ## The Donation address
 
-In cooperation with [cryptoforcharity.io](https://www.cryptoforcharity.io/donate-crypto) we prepaed a tezos wallet address to donate towards the Florida based NGO [United 4 Pakistan](https://united4iran.org) a organisation that aims at
+In cooperation with [cryptoforcharity.io](https://www.cryptoforcharity.io/donate-crypto) we prepaed a tezos wallet address to donate towards the Florida based NGO [United 4 iran](https://united4iran.org) a organisation that aims at
 
 > "(...) improving human rights conditions, increasing the capacity of civil society, and engaging citizens through technology. We envision an Iran where the liberties and human rights of every citizen are honored. An Iran where ordinary citizens are empowered and engaged in public affairs. An Iran that is vibrant, open, and democratic. We believe that defending human rights is the responsibility of us all, and everyone has a role to play."
 
