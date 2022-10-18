@@ -10,10 +10,8 @@ PLEASE dont sent NFTs to this address!
 
 This contract is the same type of contract that is also used for the SavePakistan Fundraiser: The Admin can only add/remove donation addresses if needed between which funds in the contract get split up once the "withdraw" function is called. anyone can call this withdraw function
 
-Currently, there is only one donation address to wich the above mentioned donation address withdraws to: 
-**tz2XPwV4gWN5oereTidtqMvn9KDZtyph41WC** 
-all funds sent to this address will be ramped off to [United 4 Iran](https://united4iran.org/en/who-we-are.html) 
-the address is handled by [SimonSays](https://twitter.com/0xSimonSays) of [Crypto for Charity](https://www.cryptoforcharity.io/donate-crypto)
+Currently, there is only one donation address to wich the above mentioned donation address withdraws to 
+(tz2XPwV4gWN5oereTidtqMvn9KDZtyph41WC). All funds sent to this address will be ramped off to [United 4 Iran](https://united4iran.org/en/who-we-are.html). The address is handled by [SimonSays](https://twitter.com/0xSimonSays) of [Crypto for Charity](https://www.cryptoforcharity.io/donate-crypto)
 
 the Florida based NGO [United 4 Iran](https://united4iran.org) a organisation that aims at
 
