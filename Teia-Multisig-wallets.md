@@ -5,10 +5,16 @@ To create your own multisg you can use https://teia-multisig.onrender.com/origin
 
 For more info about the multisig smartcontract read the [multisig documentation](https://github.com/jagracar/multisign-app/blob/main/documentation.md)
 
-## Marketplace Contract Admin Multisig
+## Main Teia Multisig (Marketplace Contract Admin)
 
 **KT1PKBTVmdxfgkFvSeNUQacYiEFsPBw16B4P** [(on tzkt)](https://tzkt.io/KT1PKBTVmdxfgkFvSeNUQacYiEFsPBw16B4P)
 Was set up to manage the incoming fees. 
+
+## Cross Marketplace Collab Multisig
+
+**KT1CD8gUhrkyfpSxGgxrXheszcC6GvEMVBJD** [(on tzkt)](https://tzkt.io/KT1CD8gUhrkyfpSxGgxrXheszcC6GvEMVBJD)
+
+Multisig signed by diverse representatoives from different tezos marketplaces. Currently used for handling shared charity funds, can potentially be used for more collaboratiions/initiatives in the future.
 
 
 ## Teia Fountain
@@ -31,16 +37,24 @@ It will probably be replaced by the DAO rep multisig at the Teia DAO Launch.
 Donations will go towards events and work for underrepresented communities and equity for the tezos art ecosystem.
 
 
-## Cross Marketplace Collab Multisig
 
-**KT1CD8gUhrkyfpSxGgxrXheszcC6GvEMVBJD** [(on tzkt)](https://tzkt.io/KT1CD8gUhrkyfpSxGgxrXheszcC6GvEMVBJD)
 
-Multisig signed by diverse representatoives from different tezos marketplaces. Currently used for handling shared charity funds, can potentially be used for more collaboratiions/initiatives in the future.
+
+
 
 ## Donation Address for Pakistan Initiative: 
 
 **KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z** [(on tzkt)](https://tzkt.io/KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z/entrypoints). 
-
+*Admin: Cross Marketplace Collab Multisig*
 Funds donated to this address will be donated to the Orgs specified [on the Initiatives article](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser#which-organisations-get-supported-and-how)
 
-This contract is controlled by the cross marketplace collab multisig listed above
+
+## Donation Address for Tezos4Iran 
+
+**KT1KYfj97fpdomqyKsZSBdSVvh9afh93b4Ge** [view on tzkt.io](https://tzkt.io/KT1KYfj97fpdomqyKsZSBdSVvh9afh93b4Ge/operations/)
+*Admin: Main Teia Multisg*
+
+Currently, only withdraws to (tz2XPwV4gWN5oereTidtqMvn9KDZtyph41WC, Gemini wallet). All funds sent to this gemini wallet will be ramped off to [United 4 Iran](https://united4iran.org/en/who-we-are.html). The address is handled by [SimonSays](https://twitter.com/0xSimonSays) of [Crypto for Charity](https://www.cryptoforcharity.io/donate-crypto)
+
+
+
