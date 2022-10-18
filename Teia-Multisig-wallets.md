@@ -44,17 +44,24 @@ Donations will go towards events and work for underrepresented communities and e
 
 ## Donation Address for Pakistan Initiative: 
 
-**KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z** [(on tzkt)](https://tzkt.io/KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z/entrypoints). 
+**KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z** [(on tzkt)](https://tzkt.io/KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z/entrypoints)
+
 *Admin: Cross Marketplace Collab Multisig*
+
 Funds donated to this address will be donated to the Orgs specified [on the Initiatives article](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser#which-organisations-get-supported-and-how)
+
+more Info: [Savepakis
 
 
 ## Donation Address for Tezos4Iran 
 
 **KT1KYfj97fpdomqyKsZSBdSVvh9afh93b4Ge** [view on tzkt.io](https://tzkt.io/KT1KYfj97fpdomqyKsZSBdSVvh9afh93b4Ge/operations/)
+
 *Admin: Main Teia Multisg*
 
 Currently, only withdraws to (tz2XPwV4gWN5oereTidtqMvn9KDZtyph41WC, Gemini wallet). All funds sent to this gemini wallet will be ramped off to [United 4 Iran](https://united4iran.org/en/who-we-are.html). The address is handled by [SimonSays](https://twitter.com/0xSimonSays) of [Crypto for Charity](https://www.cryptoforcharity.io/donate-crypto)
+
+more info: [Tezos4Iran Wiki Article](https://github.com/teia-community/teia-docs/wiki/Tezos-for-Iran)
 
 
 
