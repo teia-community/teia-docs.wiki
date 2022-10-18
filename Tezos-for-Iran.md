@@ -4,9 +4,9 @@ In the wake of the historic protests against the killing of young Iranian women,
 
 ## The Donation address
 
-The donation address for this event is
+
 **KT1KYfj97fpdomqyKsZSBdSVvh9afh93b4Ge** [view on tzkt.io](https://tzkt.io/KT1KYfj97fpdomqyKsZSBdSVvh9afh93b4Ge/operations/)
-PLEASE dont sent NFTs to this address!
+Is the donation address for this event. (PLEASE dont sent NFTs to this address!)
 
 This contract is the same type of contract that is also used for the SavePakistan Fundraiser: The Admin can only add/remove donation addresses if needed between which funds in the contract get split up once the "withdraw" function is called. anyone can call this withdraw function
 
