@@ -2,26 +2,27 @@
 
 In the wake of the historic protests against the killing of young Iranian women, Teia has set up a charity fundraiser in solidarity with the protests and to raise awareness for womens rights in Iran.
 
-Due to sanctions in place against Iran it is exeptionally hard set up official, impactful fundraisers and finding legal ways for a marketplace to support the protests, especially as an aspiring non profit organistaion like Teia. However, we want to acknowledge the human rights crisis in Iran and try to do what we can to highlight the situation. For this cause as whole in particular, the community is needed to amplify creative initiatives, set up decentralised efforts for highlighting these human rights issues.
-
 ## The Donation address
 
-In cooperation with [cryptoforcharity.io](https://www.cryptoforcharity.io/donate-crypto) we prepaed a tezos wallet address to donate towards the Florida based NGO [United 4 iran](https://united4iran.org) a organisation that aims at
+The donation address for this event is
+**KT1KYfj97fpdomqyKsZSBdSVvh9afh93b4Ge** [view on tzkt.io](https://tzkt.io/KT1KYfj97fpdomqyKsZSBdSVvh9afh93b4Ge/operations/)
+PLEASE dont sent NFTs to this address!
+
+This contract is the same type of contract that is also used for the SavePakistan Fundraiser: The Admin can only add/remove donation addresses if needed between which funds in the contract get split up once the "withdraw" function is called. anyone can call this withdraw function
+
+Currently, there is only one donation address to wich the above mentioned donation address withdraws to: 
+**tz2XPwV4gWN5oereTidtqMvn9KDZtyph41WC** 
+all funds sent to this address will be ramped off to [United 4 Iran](https://united4iran.org/en/who-we-are.html) 
+the address is handled by [SimonSays](https://twitter.com/0xSimonSays) of [Crypto for Charity](https://www.cryptoforcharity.io/donate-crypto)
+
+the Florida based NGO [United 4 Iran](https://united4iran.org) a organisation that aims at
 
 > "(...) improving human rights conditions, increasing the capacity of civil society, and engaging citizens through technology. We envision an Iran where the liberties and human rights of every citizen are honored. An Iran where ordinary citizens are empowered and engaged in public affairs. An Iran that is vibrant, open, and democratic. We believe that defending human rights is the responsibility of us all, and everyone has a role to play."
 
 taken from [united4iran.org/en/who-we-are](https://united4iran.org/en/who-we-are.html)
 
-The donation address for this event is
-**tz2XPwV4gWN5oereTidtqMvn9KDZtyph41WC** [view on tzkt.io](https://tzkt.io/tz2XPwV4gWN5oereTidtqMvn9KDZtyph41WC/operations/)
-PLEASE dont sent NFTs and/or oXTZ to this address!
-
-the wallet is directly handled by cryptoforcharity and funds get offramed to United 4 Iran from there.
 
 ## How to contribute
-
-
-This event is more about raising awareness than raising donations.
 
 The Hashtag for this event is **#Tezos4Iran** please use this Hastag when tweeting out Pieces, or other tweets around the Event and in the tags when minting fundraiser pieces (preferably without the '#')
 
@@ -30,3 +31,14 @@ As with the last fundraisers the suggested way to contribute is to Mint pieces w
 To tie the pieces together we suggested to use the colors of the iranian flag (green, white, red) but of course all this is optional.
 
 Please note that, as always, Teia will be enforcing the Code of conduct and Terms & Conditions on any artworks minted on Teia. This explicitly includes any forms of harassment or discrimination of groups based on faith, gender, race, ethicity. 
+
+## Why a fundraiser?
+
+This event is more about raising awareness than raising donations. 
+
+Due to sanctions in place against Iran it is exeptionally hard set up official, impactful fundraisers and finding legal ways for a marketplace to support the protests, especially as an aspiring non profit organistaion like Teia. However, we want to acknowledge the human rights crisis in Iran and try to do what we can to highlight the situation. For this cause as whole in particular, the community is needed to amplify creative initiatives, set up decentralised efforts for highlighting these human rights issues.
+
+After getting feedback from Iranian Artists on how to set up this event and given the risks these Artists, especially at the moment, face the planning commitee decided against publishing any public lists of Iranian Artists and we want to ask the community to be aware of the risks of sharing artists profiles publically. 
+
+After Brainstorming multiple Ideas for how to approach this initiative the planning comitee decided that doing a fundraiser where non iranian artists mint commemorial pieces and collect money for a non-Iranian charity Org is the best and safest approach at the moment
+
