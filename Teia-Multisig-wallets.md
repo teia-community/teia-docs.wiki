@@ -8,7 +8,8 @@ For more info about the multisig smartcontract read the [multisig documentation]
 ## Main Teia Multisig (Marketplace Contract Admin)
 
 **KT1PKBTVmdxfgkFvSeNUQacYiEFsPBw16B4P** [(on tzkt)](https://tzkt.io/KT1PKBTVmdxfgkFvSeNUQacYiEFsPBw16B4P)
-Was set up to manage the incoming fees. 
+
+Was set up to manage Teias marketplace contract and other smartcontracts.
 
 ## Cross Marketplace Collab Multisig
 
@@ -16,16 +17,11 @@ Was set up to manage the incoming fees.
 
 Multisig signed by diverse representatoives from different tezos marketplaces. Currently used for handling shared charity funds, can potentially be used for more collaboratiions/initiatives in the future.
 
-
 ## Teia Fountain
 
 **KT1EsvmkijLKPQmcJMbjDeKRXdwky1LWvwpG** [(on tzkt)](https://tzkt.io/KT1EsvmkijLKPQmcJMbjDeKRXdwky1LWvwpG)
 
-Fountain Squad Multisig address.
-
-can be used for donations towards the fountains.
-
-Funds will be used to fund new artists that need their first tezos to start minting.
+Fountain Squad Multisig address, can be used for donations towards the fountain. Funds will be used to fund new artists that need their first tezos to start minting.
 
 
 ## Representatives Donation wallet
@@ -50,12 +46,10 @@ Donations will go towards events and work for underrepresented communities and e
 
 Funds donated to this address will be donated to the Orgs specified [on the Initiatives article](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser#which-organisations-get-supported-and-how)
 
-more Info: [Savepakis
-
 
 ## Donation Address for Tezos4Iran 
 
-**KT1KYfj97fpdomqyKsZSBdSVvh9afh93b4Ge** [view on tzkt.io](https://tzkt.io/KT1KYfj97fpdomqyKsZSBdSVvh9afh93b4Ge/operations/)
+**KT1KYfj97fpdomqyKsZSBdSVvh9afh93b4Ge** [(on tzkt.io)](https://tzkt.io/KT1KYfj97fpdomqyKsZSBdSVvh9afh93b4Ge/entrypoints)
 
 *Admin: Main Teia Multisg*
 
