@@ -39,5 +39,5 @@ Due to sanctions in place against Iran it is exeptionally hard set up official, 
 
 After getting feedback from Iranian Artists on how to set up this event and given the risks these Artists, especially at the moment, face the planning commitee decided against publishing any public lists of Iranian Artists and we want to ask the community to be aware of the risks of sharing artists profiles publicly. 
 
-After Brainstorming multiple Ideas for how to approach this initiative the planning comitee decided that doing a fundraiser where non iranian artists mint commemorial pieces and collect money for a non-Iranian charity Org that works to help the Iranian fight for freedom is the best and safest approach at the moment
+After Brainstorming multiple Ideas for how to approach this initiative the planning comitee decided that doing a fundraiser where non iranian artists mint commemorial pieces and collect money for a non-Iranian charity Org that works to help the Iranian fight for freedom is the best and safest approach at the moment, at least as a first step.
 
