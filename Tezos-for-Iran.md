@@ -37,7 +37,7 @@ This event is more about raising awareness than raising donations.
 
 Due to sanctions in place against Iran it is exeptionally hard set up official, impactful fundraisers and finding legal ways for a marketplace to support the protests, especially as an aspiring non profit organistaion like Teia. However, we want to acknowledge the human rights crisis in Iran and try to do what we can to highlight the situation. For this cause as whole in particular, the community is needed to amplify creative initiatives, set up decentralised efforts for highlighting these human rights issues.
 
-After getting feedback from Iranian Artists on how to set up this event and given the risks these Artists, especially at the moment, face the planning commitee decided against publishing any public lists of Iranian Artists and we want to ask the community to be aware of the risks of sharing artists profiles publically. 
+After getting feedback from Iranian Artists on how to set up this event and given the risks these Artists, especially at the moment, face the planning commitee decided against publishing any public lists of Iranian Artists and we want to ask the community to be aware of the risks of sharing artists profiles publicly. 
 
-After Brainstorming multiple Ideas for how to approach this initiative the planning comitee decided that doing a fundraiser where non iranian artists mint commemorial pieces and collect money for a non-Iranian charity Org is the best and safest approach at the moment
+After Brainstorming multiple Ideas for how to approach this initiative the planning comitee decided that doing a fundraiser where non iranian artists mint commemorial pieces and collect money for a non-Iranian charity Org that works to help the Iranian fight for freedom is the best and safest approach at the moment
 
