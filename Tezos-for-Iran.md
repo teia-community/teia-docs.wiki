@@ -13,7 +13,7 @@ This contract is the same type of contract that is also used for the SavePakista
 Currently, there is only one donation address to wich the above mentioned donation address withdraws to 
 (tz2XPwV4gWN5oereTidtqMvn9KDZtyph41WC). All funds sent to this address will be ramped off to [United 4 Iran](https://united4iran.org/en/who-we-are.html). The address is handled by [SimonSays](https://twitter.com/0xSimonSays) of [Crypto for Charity](https://www.cryptoforcharity.io/donate-crypto)
 
-the Florida based NGO [United 4 Iran](https://united4iran.org) a organisation that aims at
+the US based NGO [United 4 Iran](https://united4iran.org) a organisation that aims at
 
 > "(...) improving human rights conditions, increasing the capacity of civil society, and engaging citizens through technology. We envision an Iran where the liberties and human rights of every citizen are honored. An Iran where ordinary citizens are empowered and engaged in public affairs. An Iran that is vibrant, open, and democratic. We believe that defending human rights is the responsibility of us all, and everyone has a role to play."
 
