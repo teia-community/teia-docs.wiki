@@ -1,5 +1,3 @@
-**ARTICLE UNDER CONSTRUCTION**
-
 In the wake of the historic protests against the killing of young Iranian women, Teia has set up a charity fundraiser in solidarity with the protests and to raise awareness for womens rights in Iran.
 
 ## The Donation address
@@ -25,9 +23,9 @@ taken from [united4iran.org/en/who-we-are](https://united4iran.org/en/who-we-are
 To join the Event, mint a fundraiser piece with either a [split contract on Teia.art](https://github.com/teia-community/teia-docs/wiki/Collab-contract-Guide#setting-up-a-contract-for-fundraisers) or any other Tezos Marketplace or use [objktcoms "advanced listing" to set up a split swap of an already minted NFT](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser#how-to-set-up-a-split-swap-towards-the-cause-on-objktcom) to direct the sales directly and verifiably towards the donation Address (KT1KYfj97fpdomqyKsZSBdSVvh9afh93b4Ge).
 
 The Hashtag for this event is **#Tezos4Iran** 
-Use this Hastag when tweeting out Pieces, or other tweets around the event and in the tags when minting fundraiser pieces (preferably without the '#')
+Use this Hastag when tweeting out pieces, or other tweets around the event and in the tags when minting fundraiser pieces (preferably without the '#')
 
-To tie the pieces together, we suggested to use the colours of the [Iranian flag](https://en.wikipedia.org/wiki/Flag_of_Iran) (green: #239f40, white: #FFFFFF, red: #da0000) but of course this is optional. 
+To tie the pieces together, we suggest to use the colours of the [Iranian flag](https://en.wikipedia.org/wiki/Flag_of_Iran) (green: #239f40, white: #FFFFFF, red: #da0000) but of course this is optional. 
 
 Please note that, as always, Teia will be enforcing the [Code of Conduct](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#code-of-conduct) and Terms & Conditions on any artworks minted on Teia. This explicitly includes any forms of harassment or discrimination of groups based on faith, gender, race, ethicity. 
 
