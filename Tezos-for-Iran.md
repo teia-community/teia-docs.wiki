@@ -38,15 +38,26 @@ Similar to the #SavePakistan Fundraiser we set up 2 places for showing #Tezos4Ir
 - [tezos4Iran.teia.rocks](https://tezos4iran.teia.rocks/) - a event page powered by teztok that lists all pieces minted with the Hashtag #Tezos4Iran on all tezos marketplaces. Note that this page does not check for split % of the pieces.
 
 
-## Why a fundraiser?
+## Why a fundraiser? Why United for Iran?
 
-This event is more about raising awareness than raising donations. 
+We want to acknowledge the human rights crisis in Iran and try to do what we can to highlight the situation. 
+However, due to sanctions in place against Iran it is exeptionally hard set up official, impactful fundraisers and finding legal ways for a marketplace to support the protests, especially as an aspiring non profit organistaion like Teia.  Therefore the community is needed to amplify creative initiatives, set up decentralised efforts for highlighting these human rights issues.
 
-Due to sanctions in place against Iran it is exeptionally hard set up official, impactful fundraisers and finding legal ways for a marketplace to support the protests, especially as an aspiring non profit organistaion like Teia. However, we want to acknowledge the human rights crisis in Iran and try to do what we can to highlight the situation. For this cause as whole in particular, the community is needed to amplify creative initiatives, set up decentralised efforts for highlighting these human rights issues.
+After getting feedback from Iranian Artists on how to set up this event and given the risks these artists face, especially at the moment, the planning comittee decided against publishing any public lists of Iranian Artists and we want to ask the community to be aware of the risks of discosing Iranian identities online. it's always best to ask the artists what they are comfortable with. 
 
-After brainstorming multiple Ideas on how to approach this initiative, the planning comitee decided that doing a fundraiser where anyone can mint commemorial pieces and collect money for a non-Iranian charity Org that works to help the Iranian fight for freedom is the best and safest approach at the moment, at least as a first step.
+It also got clear pretty early on that this event will be more about raising awareness than raising donations. The Team put a lot of time into to brainstorming ideas and see what we can do to help, what options we as Teia have to make any kind of impact. A "minting event" has been found to be one of the most promising option for an official event, because it can be set up in a timely manner and can help highlighting the issue and hopefully kick-start more decentralised, grass roots initiatives with more direct impact from the community. 
 
-After getting feedback from Iranian Artists on how to set up this event and given the risks these artists face, especially at the moment, the planning commitee decided against publishing any public lists of Iranian Artists and we want to ask the community to be aware of the risks of discosing iranian online identities - it's always best to ask the artists what they are comfortable with. 
+And with an minting event for highlighting huma rights issues, it is always a bit strange to not at least suggest a donation address to donate to; the non-Iranian artists minting fundraiser pieces should be incentivised to create these pieces for a good cause and not for personal gain.
+
+The Team has looked into a list of possible organisations under the following criteria: The orgs should be legal for a RMI non-profit LLC (the legal setup we plan to register Teia as soon) to work with, it should not work with extremist groups, they need to be willing to take crypto/Tezos donations and should actually have some kind of impact for Iranian protestors. We also consulted [SimonSays](https://twitter.com/0xSimonSays) who has a long history of charity work for Greenpeace and has good connections with various NGOs and was able to help us getting in touch with organisations as well as setting up crypto donation wallets for them. After evaluating all the charity orgs we had on the table, United 4 Iran was the one we were all able to agree upon in a timely manner.
+
+We will provide more info on United for Irans impact and keep people posted as much as possible about their work.
+
+Also: Since we are using a donation split smartcontract as donation address. This means we can add/remove addresses and organisations to the setup between which the donations will be split. This means feedback and suggestions for more ORGs to benefit from the fundraisers are very much appreciated. 
+
+
+
+
 
 
 
