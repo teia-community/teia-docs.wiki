@@ -51,7 +51,7 @@ And with an minting event for highlighting huma rights issues, it would be stran
 
 The Team has looked into a list of possible organisations under the following criteria: The orgs should be legal for a RMI non-profit LLC (the legal setup we plan to register Teia as soon) to work with, it should not work with extremist groups, they need to be willing to take crypto/Tezos donations and should actually have some kind of impact for Iranian protestors. We also consulted [SimonSays](https://twitter.com/0xSimonSays) who has a long history of charity work for Greenpeace and has good connections with various NGOs and was able to help us getting in touch with organisations as well as setting up crypto donation wallets for them. After evaluating all the charity orgs we had on the table, United 4 Iran was the one we were all able to agree upon in a timely manner.
 
-We will provide more info on United for Irans impact and keep people posted as much as possible about their work.
+We will provide more info on United for Irans impact and keep the community posted as much as possible about their work.
 
 Also: Since we are using a donation split smartcontract as donation address. This means we can add/remove addresses and organisations to the setup between which the donations will be split. This means feedback and suggestions for more ORGs to benefit from the fundraisers are very much appreciated. 
 
