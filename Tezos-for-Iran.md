@@ -10,11 +10,19 @@ This contract is the same type of contract that is also used for the SavePakista
 Currently, there is only one donation address to wich the above mentioned donation address withdraws to 
 (tz2XPwV4gWN5oereTidtqMvn9KDZtyph41WC). All funds sent to this address will be ramped off to [United 4 Iran](https://united4iran.org/en/who-we-are.html). The address is handled by [SimonSays](https://twitter.com/0xSimonSays) of [Crypto for Charity](https://www.cryptoforcharity.io/donate-crypto)
 
-the US based NGO [United 4 Iran](https://united4iran.org) a organisation that aims at
+## About United for Iran
 
-> "(...) improving human rights conditions, increasing the capacity of civil society, and engaging citizens through technology. We envision an Iran where the liberties and human rights of every citizen are honored. An Iran where ordinary citizens are empowered and engaged in public affairs. An Iran that is vibrant, open, and democratic. We believe that defending human rights is the responsibility of us all, and everyone has a role to play."
+[United for Iran (U4I)]((https://united4iran.org)) is an independent nonprofit organization based in the San Francisco Bay Area working for civil liberties in Iran. U4I achieves their mission by improving human rights conditions, increasing the capacity of civil society, and engaging citizens through technology.
 
-taken from [united4iran.org/en/who-we-are](https://united4iran.org/en/who-we-are.html)
+There are four main program areas:
+
+1) Technology to support activists from afar, breaking down walls of censorship, isolation, and oppression.
+
+2) Iran Prison Atlas, documenting the conditions of Iran's political prisoners, the judges that convict these prisoners, and the prisons that hold them.
+
+3) Campaigns that lead to direct pressure on the Islamic Republic of Iran (IRI). The campaigns are aimed at saving lives, releasing prisoners or stopping prosecutions of people who post something on Facebook, show up at a rally, or otherwise exercise their right to have a voice in the country they love.
+
+4) Support for the movement inside Iran. The thousands of people who are willing to risk their freedom in Iran need support. U4I's network of activists and organizations worldwide collects best practices and offers resources to the people of Iran. They also provide them with strategic and organizational support.
 
 
 ## How to contribute
