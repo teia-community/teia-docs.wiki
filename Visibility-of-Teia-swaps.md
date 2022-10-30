@@ -19,7 +19,7 @@ Here is a [compatibility sheet](https://docs.google.com/spreadsheets/d/11xbk3V2S
 _Which marketplays shows which type of Token?_
 ![Compatibility_mint](https://user-images.githubusercontent.com/97635650/163868776-feba206d-2029-42f2-86df-3333776fe09b.JPG)
 
-### Swap/Listing compatibility across tezos platforms (swapping contract support)
+### Swap/Listing compatibility across tezos platforms (swapping contract support) **THIS CHART IS NOT FULLY UP TO DATE**
 _Which marketplaces supports which marketplaces swaps/listings?_
 ![compatibility_swap](https://user-images.githubusercontent.com/97635650/163869147-d12102b0-5c54-4778-90e1-ad8db4372581.JPG)
 
@@ -49,41 +49,54 @@ In order for those swaps to appear on other marketplaces like hicetnunc, hic.af,
 
 ![FP8F3-7aQAAayeu](https://user-images.githubusercontent.com/97635650/162614253-3caf6e3b-bbf9-484b-bdb3-b21d1aa927e1.jpg)
 
-
-The Teia community is currently in touch with other marketplaces that list OBJKT tokens. The general idea is to mutually show swaps from other marketplaces. The OBJKT pages at Teia could become a place where collectors can find all the listing prices from different marketplaces and compare all the available listing prices. We are currently in the process of negotiating with other marketplaces and putting the options we have to a vote.
-
-## Objktcom and Teia now support each others swaps
+## Mutual Swap integrations
 
 In the [community vote for mutual Teia/objkt.com listings](https://vote.hencommunity.quest/vote/QmPDYWmGdxae8gUxqiPa4rkuQCc8P6sggLvUi5HQrrCzug) the Teia community decided that it wants to show swaps done on objktcom on teia.art as long as objktcom supports teia swaps.
 Since March 9th, 2022 mutual swap support for teia and objktcom is live
 
+Versum.xyz is planning to index OBJKT Tokens soon and Teia and Versum will show swaps done on each others marketplaces. Similar to the ObjktcomxTeia swap integration, this has been decided via a [Community Vote](https://vote.hencommunity.quest/vote/QmQdgL954By1DNuam2abaQd4B8o9UzWaJgrfsK9xjabWQg#votes). The TeiaxVersum swap integration is not live yet. (October 30th, 2022)
+
+The Teia is always looking for ways to increase the visibility of the Teia marketplace contract by getting more such swap integrations with other marketplaces ready. The OBJKT pages at Teia could become a place where collectors can find all the listing prices from different marketplaces and compare all the available listing prices. 
+
 ## which marketplace currently supports which swaps?
 
 ### If you swap on *Teia.art* 
-(Note that currently **collab contract swaps** done on teia are still happening on hicetnunc v2 marketplace contract due to technical reasons.)
 
 #### your listing prices will appear on:
-- teia.art
-- nftbiker.xyz/ (live feed and other tools)
+- Teia.art
 - Objkt.com
-- henext.xyz
-- versum (soon)
+- Versum.xyz (soon)
+- Henext.xyz
+- Nftbiker.xyz (live feed and other tools)
 
-### if you swap on henext.xyz or hic.af (hicetnunc v2 marketplace contract)
+### if you swap on **Henext.xyz**, **hic.af** or **hicetnunc.miami** 
+
+These marketplaces only use/support hicetnunc v2 marketplace contract.
 
 #### your listings will appear on:
-- teia.art
-- nftbiker.xyz (live feed and other tools)
-- hic.af
+- Teia.art
+- objktcom (reactivated)
 - henext.xyz
 - hic.af
-- objktcom (reactivated)
+- Nftbiker.xyz (live feed and other tools)
+- hicetnunc.miami
 
 ### if you swap on *objkt.com* 
+
+Special case: since the objk.com swap contract is non-custodial the tokens will remain in your wallet when you list them.
 
 #### your listings will appear on
 - objkt.com
 - teia.art
+- Versum.xyz (soon)
 - nftbiker.xyz (live feed and other tools)
 
-special case: since the objk.com swap contract is non-custodial the tokens will remain in your wallet when you list them.
+### if you swap on *Rarible* 
+
+Special case: since the Rarible swap contract is non-custodial the tokens will remain in your wallet when you list them.
+Teia is open to talk to Rarible about a possible swap support.
+
+#### your listings will appear on
+- Rarible
+
+
