@@ -24,13 +24,12 @@ _Which marketplaces supports which marketplaces swaps/listings?_
 ![compatibility_swap](https://user-images.githubusercontent.com/97635650/163869147-d12102b0-5c54-4778-90e1-ad8db4372581.JPG)
 
 
-Free choice of many marketplaces is good for users, but it poses a challenge for service providers who typically charge all their fees during the sale step*. This means that only the provider of the listing contract receives the platform fees. This is usually the same platform that the NFT was minted and displayed on, but as Teia gets its own contracts, Versum prepares to index more tokens and Objkt.com being the biggest aggregator of all, it becomes complicated. 
- 
-**Fxhash has mint fees and Versum has tiny utility token fee.*
+Free choice of many marketplaces is good for users, but it poses a challenge for service providers who typically charge all their fees during the sale step (exeption: Fxhash has mint fees and Versum has tiny utility token fee). This means that only the provider of the listing contract receives the platform fees. This is usually the same platform that the NFT was minted and displayed on, but as Teia gets its own contracts, Versum prepares to index more tokens and Objkt.com being the biggest aggregator of all, it becomes complicated. 
 
-**Showing (indexing) a token, displaying its listings/swaps, and allowing to create new listings are all different things.** In the case of objkt.com for example, the listings from hicetnunc swap contract and objkt.com listings are displayed with no visual distinction, it's seamless. As a result it is considered advantageous to list on hicetnunc because the listings will show up on objkt.com and anything that shows hicetnunc swaps, therefore getting more exposure.
+**Showing (indexing) a token, displaying its listings/swaps, and allowing to create new listings are all different things.** 
 
-### The new Teia marketplace contract
+
+### The Teia marketplace contract
 
 On March 20th Teia switched from hicetnuncs v2 marketplace contract to Teias own marketplace contract.
 This means, [marketplace fees](https://github.com/teia-community/teia-docs/wiki/Marketplace-Fees) collected with these swaps are now going to the Teia community Multisig Wallet, that is controlled by about 15 rotating members of the Teia community, and can be spent on Teias voted on budget. new swaps on teia executed after the contract went live are automatically swapped onto the teia marketplace contract, old swaps need to be reswapped in order to be on the teia swapping contract.
@@ -43,7 +42,7 @@ teia.art will keep on supporting the hicetnunc v2 swapping contract for the fore
 
 ## why does my swap (=listing price) not show up on hicetnunc/hic.af...?
 
-In order for those swaps to appear on other marketplaces like hicetnunc, hic.af, those marketplace need to support and index the Teia swaps. This means the marketplaces and community tools need to [change their indexers](https://github.com/teia-community/teia-docs/wiki/Indexer-changes-for-Teia) and adjust their UI a bit and is up to the marketplace owner(s) to decide which swaps they want to index.
+In order for those swaps to appear on other marketplaces like hicetnunc, hic.af, those marketplace need to support and index the Teia swaps. This means the marketplaces and community tools need to [change their indexers](https://github.com/teia-community/teia-docs/wiki/Indexer-changes-for-Teia) and adjust their UI a bit and it's up to the marketplace owner(s) to decide which swaps they want to index.
 
 >if a marketplace X supports the swapping contract of marketplace Y, it means that OBJKTs swapped for trade on the marketplace Y contract will be also tradeable on marketplace X and even though the token got traded on marketplace X the fees will go to marketplace Y (if bought through the Y contract)
 
