@@ -81,6 +81,8 @@ In this example its the "Pakistan Relief" address, but you can add other address
 
 You have to give the Beneficiary address shares too (8): The ratio between the shares will be used to calculate the percentage split of revenues between the addresses you listed. This applies to both primary and secondary sales and can't be changed after the contract has been created. Note that in order to appear on Teias dedicated feed for the initiative, you need to at least donate 50% of the splits towards the donation address.
 
+Tip: If you want to donate 100%, put in 1 share for your wallet and 100000 shares for the beneficiary address.
+
 Next, hit ... well ... "next" (9)
 
 ![re04](https://user-images.githubusercontent.com/97635650/193135817-def09304-531a-4b52-9905-ccda1ea12396.jpg)
