@@ -15,7 +15,7 @@ While the event faded quickly from the global attention, the Teia community has 
 To get to know the two organisations of the fundraiser better, Teia community member [Ruralidyll](https://twitter.com/ruralidyll) (virtually) sat down for an interview with with **Nida Sheikh**, CEO of Tayaba Organisation and **Bilal Bin Saqib**, Co-Founder of SavePakistan and Tayaba . 
 They talked about the situation on the ground in pakistan and how Tayaba/SavePakistan plans to use the donations and the grassroots approach they are talking with their Orgs. **[Read the Interview on our blog](https://blog.teia.art/blog/savepakistan-announcement#interview)**
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/kmI7tGyfWTc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![Video for Savepakistan](https://user-images.githubusercontent.com/97635650/198903658-78c780b0-a6e4-46fe-ac3e-7827b4c65aba.JPG)](https://youtu.be/kmI7tGyfWTc)
 
 ## How to contribute
 
