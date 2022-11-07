@@ -15,6 +15,7 @@ While the event faded quickly from the global attention, the Teia community has 
 To get to know the two organisations of the fundraiser better, Teia community member [Ruralidyll](https://twitter.com/ruralidyll) (virtually) sat down for an interview with with **Nida Sheikh**, CEO of Tayaba Organisation and **Bilal Bin Saqib**, Co-Founder of SavePakistan and Tayaba . 
 They talked about the situation on the ground in pakistan and how Tayaba/SavePakistan plans to use the donations and the grassroots approach they are talking with their Orgs. **[Read the Interview on our blog](https://blog.teia.art/blog/savepakistan-announcement#interview)**
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/kmI7tGyfWTc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## How to contribute
 
@@ -105,6 +106,28 @@ Since July 2022, Tayaba Organisation has directly impacted 4000 households, appr
 * Sindh Rural Support Organisation (SRSO)
 * ShareRizq Trust
 * vBaluchistan Rural Support Programme (BRSP)
+
+## Reports/Impact
+
+### Impact Update from savepakistan/Tayaba (Nov 2nd)
+
+Great update from the impact angle created with the funds raised so far; Team Saveoakistan.org, in collaboration with Tayaba.org, has facilitated 2025 individuals, equivalent to 270 families, in Mirpurkhas, one of the heavily destructed areas due to floods in Sindh, Pakistan. We have successfully provided,
+ 
+🕊 10 Portable Toilets: Eco-friendly portable toilets that ensure sustainable sanitation and provide a hygienic drainage system through a PVC pipe and a proper water closet system, thereby not contributing to stagnant waters or contaminating the nearby water sources. It is highly time and cost-efficient, as it gets functional within 5-7 days and serves up to 60 people.
+
+🕊 70 H2O Wheels: A 40-litre clean and safe water transporter and storage container.
+
+🕊 200 Ration Bags: Dry food enough to serve 7-8 people for 15-20 days, Sugar (3 kg), Flour (20 kg), Rice (5 kg), Tea (180 g), Pulse/Lentils (3 kg), Salt (800 g), Cooking Oil (3 litres).
+ 
+We will be sharing more pictures and videos from the ground soon. Moreover, we are launching an NFT project to accelerate our efforts to raise funds to save as many lives as possible. In this project, NFTs will be tied to real-world humanitarian relief kits. 100% of the NFT proceeds will be distributed to ease the way for individuals battling apocalyptic health, shelter, food, infrastructural emergencies, and much more. 🇵🇰
+
+![IMG-20221102-WA0013](https://user-images.githubusercontent.com/97635650/200261269-5f870133-de7b-4150-88be-f03a992c4c8d.jpg)
+![IMG-20221027-WA0017](https://user-images.githubusercontent.com/97635650/200261289-d06c2b33-6e14-477a-a62d-79d43a158e1a.jpg)
+![IMG-20221102-WA0049](https://user-images.githubusercontent.com/97635650/200261313-ec9a1ce1-ac3b-4f96-8ad4-f338e1ebfccc.jpg)
+
+### Detailed Impact Report from Tayaba (Sept)
+
+[Read report here](https://github.com/teia-community/teia-docs/blob/main/DocumentArchive/Flood_Facilitation-Swat-September-22-TWIA.pdf)
 
 ## The donation contract
 
