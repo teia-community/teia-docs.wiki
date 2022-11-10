@@ -5,11 +5,25 @@ To create your own multisg you can use https://teia-multisig.onrender.com/origin
 
 For more info about the multisig smartcontract read the [multisig documentation](https://github.com/jagracar/multisign-app/blob/main/documentation.md)
 
-## Main Teia Multisig (Marketplace Contract Admin)
+
+## Core Team Multisig
+
+**KT1J9FYz29RBQi1oGLw8uXyACrzXzV1dHuvb** [(on tzkt)](https://mainnet.tzkt.io/KT1J9FYz29RBQi1oGLw8uXyACrzXzV1dHuvb)
+
+The main governance contract for Teia until the DAO contracts will be official owners of the LLC.
+This mutisig should always have at least 11 members.
+
+this multisig has its dedicated UI. Members use it to vote with the multisig and anyone can check the votes and members on it:
+https://core-team-multisig.onrender.com/
+
+the core team will use this contract to manage fees, the marketplace contract and vote on roles within the llc
+there is also a dedicated voting tool for the core team here: https://core-team-vote.onrender.com/proposals
+
+## Marketplace Contract Admin Multisig (temp)
 
 **KT1PKBTVmdxfgkFvSeNUQacYiEFsPBw16B4P** [(on tzkt)](https://tzkt.io/KT1PKBTVmdxfgkFvSeNUQacYiEFsPBw16B4P)
 
-Was set up to manage Teias marketplace contract and other smartcontracts.
+Was set up to manage Teias marketplace contract and other smartcontracts. This will soon be fully replaced by the core team multisig
 
 ## Cross Marketplace Collab Multisig
 
