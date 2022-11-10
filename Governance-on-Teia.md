@@ -66,7 +66,7 @@ https://discourse.teia.art/t/teia-dao-token-distribution-discussion/605
 
 
 
-There is also a (partly outdated) [working doc on the tokenomics](https://docs.google.com/document/d/19e-UrTX5ME5ZUVpyc7ZunrTckJgei5UQsCeCHfB0nnk/edit#) and a [discourse thread](https://discourse.teia.art/t/the-hic-et-nunc-dao-implementation-discussion/286/21), the model will need to be adjusted along the [legal discusion](https://discourse.teia.art/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1) the current prototype follows the FA2 standard and includes many on-chain views + an integrated token balance history via checkpoints
+There is also a (outdated) [working doc on the tokenomics](https://docs.google.com/document/d/19e-UrTX5ME5ZUVpyc7ZunrTckJgei5UQsCeCHfB0nnk/edit#) and a [discourse thread](https://discourse.teia.art/t/the-hic-et-nunc-dao-implementation-discussion/286/21), the model will need to be adjusted along the [legal discusion](https://discourse.teia.art/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1) the current prototype follows the FA2 standard and includes many on-chain views + an integrated token balance history via checkpoints
 
 ## Open Questions and Tasks for the DAO implementation
 
@@ -77,7 +77,7 @@ A lot of important questions need to be answered, such as:
 - Deciding on the distribution models (see above) and doing the drop
 - Improving the User Interfaces for all DAO sites (looking for frontend DEVs)
 k)
-- how "binding" are voted on proposals if they vote in favor of something that requires dev ressources the volunteers can't or dont want to donate to the project? should we hire developers? If we hire, that could be a problem for volunteer workers. Should we implement a bounty system?
+
 
 ## DAO Smart-Contract Development
 
@@ -198,20 +198,25 @@ That could happen by sending a sybill attach or taking advantage of a period whe
 The DAO guardians contract is the same as the Teia multisig contract that we are already using. In order to cancel a proposal, guardians need to create a proposal in the multisig and execute it.
 
 
-
-
-
 ## Governance before the DAO is formed
 
-Until the DAO is formally created, a multisig wallet with ~15 rotating people has control of the platform’s funds gained via the [marketplace fee](https://github.com/teia-community/teia-docs/wiki/Marketplace-Fees) (with a quorum required to complete transactions). This group is not in place to form decisions, but exists to implement the will of the community.
+Until the DAO smartcontracts are launched and officially holding the ownership over Teia, a Multisig of the 20 most active team members will be official owner of Teias LLC. 
+
+Tezos wallets can be proposed to be added or removed from that multisig via a majority vote of at least 55% among the multisig members. Added wallet addresses need to accept the addition and can also leave the multisig without a vote.
+
+Among the core team multsig members there will be contributors assigned to a coordinating role for operations and tech coorination. These coordinators are allowed to decide smaller, day to day decisions
+
+, a multisig wallet with ~15 rotating people has control of the platform’s funds gained via the [marketplace fee](https://github.com/teia-community/teia-docs/wiki/Marketplace-Fees) (with a quorum required to complete transactions). 
 
 Take a look at the Multisig here:
-https://teia-multisig.onrender.com/
+https://core-team-multisig.onrender.com/
 
-We will probably soon register Teia as an official DAO legal entity in the Republic of Marshal Islands that recognizes DAOs as legal entity with members being wallet adresses on the Blockchain. The initial model of the DAO will be a very simple one to gurantee a soft transition towards the fully formed DAO with broad distribution of the governance tokens. [**for more info on the DAO registration see also the current legal roadmap discourse thread**](https://discourse.hencommunity.quest/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1)
+We will soon register Teia as an official DAO legal entity in the Republic of Marshal Islands that recognizes DAOs as legal entity with members being wallet adresses on the Blockchain. The initial model of the DAO will be a very simple one to gurantee a soft transition towards the fully formed DAO with broad distribution of the governance tokens. [**for more info on the DAO registration see also the current legal roadmap discourse thread**](https://discourse.hencommunity.quest/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1)
 
 
-The intermediate ways how community wide consesnus is formed are via discussions with soft consensus, discord polls for small decisions and for bigger decisions we use on-chain voting via the [Teia Vote Tool](https://vote.hencommunity.quest/), where everybody with a TEIA account (wallet) created before a set date has the right to vote. Votes cast on the website are recorded on the blockchain, and a script tallies and displays the votes on the website after the voting period ends. These results can be independently verified by the voters using the unchangeable blockchain data. 
+The intermediate ways how community wide consesnus is formed are via discussions with soft consensus, [the core team voting tool](https://core-team-vote.onrender.com/proposals), discord polls for small decisions and for bigger decisions we use on-chain community voting via the [Teia Vote Tool](https://vote.hencommunity.quest/), where everybody with a TEIA account (wallet) created before a set date has the right to vote. Votes cast on the website are recorded on the blockchain, and a script tallies and displays the votes on the website after the voting period ends. These results can be independently verified by the voters using the unchangeable blockchain data. 
+
+
 
 Currently, all major proposals and questions are discussed at the [Teia Community Discord Server](https://discord.gg/bXyTPRx2) and the [Community Discourse Forum](https://discourse.hencommunity.quest/) before being put up for a vote. Whoever wants to submit a proposal can access the TEIA Discord Channel where the proposal will be discussed by the entire community and taken to vote. 
 
