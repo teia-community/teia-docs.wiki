@@ -14,7 +14,7 @@ The address is handled by [SimonSays](https://twitter.com/0xSimonSays) of [Crypt
 
 ## About United for Iran
 
-** Attention: We have been informed that United for Iran might not be elligible to receive funds in our current setup due to tax complications. We are currently trying to clarify and look for similar organsiations as alternatives. More details will be announced soon on our blog blog.teai.art **
+**Attention: We have been informed that United for Iran might not be elligible to receive funds in our current setup due to tax complications. We are currently trying to clarify and look for similar organsiations as alternatives. More details will be announced soon on our blog blog.teai.art **
 
 [United for Iran (U4I)]((https://united4iran.org)) is an independent nonprofit organization based in the San Francisco Bay Area working for civil liberties in Iran. U4I achieves their mission by improving human rights conditions, increasing the capacity of civil society, and engaging citizens through technology.
 
