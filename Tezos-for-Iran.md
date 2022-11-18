@@ -8,21 +8,15 @@ Is the donation address for this event. (PLEASE don't sent NFTs to this address!
 This contract is the same type of contract that is also used for the SavePakistan Fundraiser: The Admin can only add/remove donation addresses if needed between which funds in the contract get split up once the "withdraw" function is called. anyone can call this withdraw function
 
 Currently, there is only one donation address to wich the above mentioned donation address withdraws to 
-(tz2XPwV4gWN5oereTidtqMvn9KDZtyph41WC). All funds sent to this address will be ramped off to [United 4 Iran](https://united4iran.org/en/who-we-are.html). The address is handled by [SimonSays](https://twitter.com/0xSimonSays) of [Crypto for Charity](https://www.cryptoforcharity.io/donate-crypto)
+(tz2XPwV4gWN5oereTidtqMvn9KDZtyph41WC). All funds sent to this address will be ramped off to Organisations that focus on supporting the iranian fight for freedom and documenting human rights issues in Iran. 
+
+The address is handled by [SimonSays](https://twitter.com/0xSimonSays) of [Crypto for Charity](https://www.cryptoforcharity.io/donate-crypto)
 
 ## About United for Iran
 
+** Attention: We have been informed that United for Iran might not be elligible to receive funds in our current setup due to tax complications. We are currently trying to clarify and look for similar organsiations as alternatives. More details will be announced soon on our blog blog.teai.art **
+
 [United for Iran (U4I)]((https://united4iran.org)) is an independent nonprofit organization based in the San Francisco Bay Area working for civil liberties in Iran. U4I achieves their mission by improving human rights conditions, increasing the capacity of civil society, and engaging citizens through technology.
-
-There are four main program areas:
-
-1) Technology to support activists from afar, breaking down walls of censorship, isolation, and oppression.
-
-2) Iran Prison Atlas, documenting the conditions of Iran's political prisoners, the judges that convict these prisoners, and the prisons that hold them.
-
-3) Campaigns that lead to direct pressure on the Islamic Republic of Iran (IRI). The campaigns are aimed at saving lives, releasing prisoners or stopping prosecutions of people who post something on Facebook, show up at a rally, or otherwise exercise their right to have a voice in the country they love.
-
-4) Support for the movement inside Iran. The thousands of people who are willing to risk their freedom in Iran need support. U4I's network of activists and organizations worldwide collects best practices and offers resources to the people of Iran. They also provide them with strategic and organizational support.
 
 
 ## How to contribute
@@ -46,8 +40,7 @@ Similar to the #SavePakistan Fundraiser we set up 2 places for showing #Tezos4Ir
 - [tezos4Iran.teia.rocks](https://tezos4iran.teia.rocks/) - a event page powered by teztok that lists all pieces minted with the Hashtag #Tezos4Iran on all tezos marketplaces. Note that this page does not check for split % of the pieces.
 
 
-## Why a fundraiser? Why United for Iran?
-
+## Why a fundraiser? 
 We want to acknowledge the human rights crisis in Iran and try to do what we can to highlight the situation. 
 However, due to sanctions in place against Iran it is exeptionally hard set up official, impactful fundraisers and finding legal ways for a marketplace to support the protests, especially as an aspiring non profit organistaion like Teia.  Therefore the community is needed to amplify creative initiatives, set up decentralised efforts for highlighting these human rights issues.
 
@@ -58,9 +51,9 @@ It also got clear that this event will be more about raising awareness than rais
 And with an minting event for highlighting huma rights issues, it would be strange to not at least suggest a donation address to donate to; the non-Iranian artists minting fundraiser pieces should be incentivised to create these pieces for a good cause and not for personal gain.
 
 The Team has looked into a list of possible organisations under the following criteria: The orgs should be legal for a RMI non-profit LLC (the legal setup we plan to register Teia as soon) to work with, it should not work with extremist groups, they need to be willing to take crypto/Tezos donations and should actually have some kind of impact for Iranian protestors. 
-We also consulted [SimonSays](https://twitter.com/0xSimonSays) who has a long history of charity work for Greenpeace and has good connections with various NGOs and was able to help us getting in touch with organisations as well as setting up crypto donation wallets for them. After evaluating all the charity orgs we had on the table, United 4 Iran was the one we were all able to agree upon in a timely manner. Especially the focus of the org to document human rights issues and actively supporting the protests.
+We also consulted [SimonSays](https://twitter.com/0xSimonSays) who has a long history of charity work for Greenpeace and has good connections with various NGOs and was able to help us getting in touch with organisations as well as setting up crypto donation wallets for them. 
 
-We will provide more info on United for Irans impact and keep the community posted as much as possible about their work.
+We will provide more info on and keep the community posted as much as possible about their work.
 
 Also: Since we are using a donation split smartcontract as donation address. This means we can add/remove addresses and organisations to the setup between which the donations will be split. This means feedback and suggestions for more ORGs to benefit from the fundraisers are very much appreciated. 
 
