@@ -12,13 +12,6 @@ Currently, there is only one donation address to wich the above mentioned donati
 
 The address is handled by [SimonSays](https://twitter.com/0xSimonSays) of [Crypto for Charity](https://www.cryptoforcharity.io/donate-crypto)
 
-## About United for Iran
-
-**Attention: We have been informed that United for Iran might not be elligible to receive funds in our current setup due to tax complications. We are currently trying to clarify and look for similar organsiations as alternatives. More details will be announced soon on our blog blog.teai.art**
-
-[United for Iran (U4I)]((https://united4iran.org)) is an independent nonprofit organization based in the San Francisco Bay Area working for civil liberties in Iran. U4I achieves their mission by improving human rights conditions, increasing the capacity of civil society, and engaging citizens through technology.
-
-
 ## How to contribute
 
 To join the Event, mint a fundraiser piece with either a [split contract on Teia.art](https://github.com/teia-community/teia-docs/wiki/Collab-contract-Guide#setting-up-a-contract-for-fundraisers) or any other Tezos Marketplace or use [objktcoms "advanced listing" to set up a split swap of an already minted NFT](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser#how-to-set-up-a-split-swap-towards-the-cause-on-objktcom) to direct the sales directly and verifiably towards the donation Address (KT1KYfj97fpdomqyKsZSBdSVvh9afh93b4Ge).
@@ -36,10 +29,29 @@ Please note that, as always, Teia will be enforcing the [Code of Conduct](https:
 
 Similar to the #SavePakistan Fundraiser we set up 2 places for showing #Tezos4Iran pieces:
 
-- Teias "Iran" feed: On [teia.art](TBD) click on the Iranian Flag to see a feed of pieces minted with at least 50% of revenues going towards the donation address
+- [The "Iran" feed on Teia](https://teia.rocks/feed/iran) - A feed of pieces minted with at least 50% of revenues going towards the donation address
 - [tezos4Iran.teia.rocks](https://tezos4iran.teia.rocks/) - a event page powered by teztok that lists all pieces minted with the Hashtag #Tezos4Iran on all tezos marketplaces. Note that this page does not check for split % of the pieces.
 
+## Fund Distribution
 
+**Attention:** Unfortunately the initially picked Organisazion "United 4 Iran" is no longer elligible to receive donations via our offramping partners of Crypto For Charity. Therefore, we had to change the Orgs that the raised Funds will be distributed to. You can read the details of this change on our [Blog Annoncement](https://blog.teia.art/blog/Tezos4Iran-Fund-Distribution-Update)
+
+Currently the following orgs will be donated to in a 50/50 split:
+
+- [Abdorrahman Boroumand Center for Human Rights in Iran](https://www.iranrights.org/) (ABC): This organisation has [been suggested to us by United 4 Iran](https://blog.teia.art/blog/tezos4iran-fund-distribution-update#statement-by-firuzeh-of-united-4-iran). It has a long history in advocating for civil rights for Iranian people as well as documenting human rights violations by the Iranian regime and supporting protests. They maintain the Omid Memorial which documents info on over 25,000 prisoners and maintain databases of executions, assassinations and floggings.
+
+- [Center For Human rights in Iran](https://iranhumanrights.org/): (CHRI) is an independent, nonpartisan, nonprofit organisation working to protect and promote human rights in Iran. Headquartered in New York, CHRI is comprised of award-winning journalists, researchers, lawyers, activists, writers, multimedia specialists and advocates based around the world who work to support the basic rights and freedoms of the Iranian people.
+
+going forward, more orgs and causes could be added to the fund/split. If you have ideas, questions or suggestions, or want to give your feedback, feel free to join the conversation there in the Thread [“Solidarity with Iranian Artists”](https://discord.com/channels/908672304236625970/1022187559083843615) under the channel “Event-Planning”. You can also read up on all the previous convos that lead to this point. This is just the second fundraiser event Teias charity has set up thus far and having more people on the Team would help immensely to further improve our charity efforts and strategies.
+
+### Transaction reports:
+
+- Oct30: [3.104,744424 tez withdrawn to Crypto4Charitys Offramping account](https://tzkt.io/opCT4Hp3Nsb61MEk1ieTWNaJk8ZYkELzfZ2An2mDsYUZq26i9QU/11342033/0)
+- [Nov15: 2.218,195114 tez withdrawn to Crypto4Charitys Offramping account](https://tzkt.io/oowQNdjVx8ARfcab1mDv2FytuwJH1zptQ7W7vwWbCthiBcFnZS5/11342028/0)
+- Nov23: 5.322,939538 tez (fiat value pending) sent to ABC and CHRI in a 50/50 split in fiat. (ABC: Check is in process w/ recipient address confirmed, scheduled to arrive on Nov 29, CHRI: ACH transfer details confirmed, to process Nov 25 and arrive by Nov 30)
+
+
+ 
 ## Why a fundraiser? 
 We want to acknowledge the human rights crisis in Iran and try to do what we can to highlight the situation. 
 However, due to sanctions in place against Iran it is exeptionally hard set up official, impactful fundraisers and finding legal ways for a marketplace to support the protests, especially as an aspiring non profit organistaion like Teia.  Therefore the community is needed to amplify creative initiatives, set up decentralised efforts for highlighting these human rights issues.
