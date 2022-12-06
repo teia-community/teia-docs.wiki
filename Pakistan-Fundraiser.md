@@ -125,9 +125,10 @@ We will be sharing more pictures and videos from the ground soon. Moreover, we a
 ![IMG-20221027-WA0017](https://user-images.githubusercontent.com/97635650/200261289-d06c2b33-6e14-477a-a62d-79d43a158e1a.jpg)
 ![IMG-20221102-WA0049](https://user-images.githubusercontent.com/97635650/200261313-ec9a1ce1-ac3b-4f96-8ad4-f338e1ebfccc.jpg)
 
-### Detailed Impact Report from Tayaba (Sept)
+### Detailed Impact Reports from Tayaba
 
-[Read report here](https://github.com/teia-community/teia-docs/blob/main/DocumentArchive/Flood_Facilitation-Swat-September-22-TWIA.pdf)
+* [Impact Report Tayaba - September 2022](https://github.com/teia-community/teia-docs/blob/main/DocumentArchive/Flood_Facilitation-Swat-September-22-TWIA.pdf)
+* [Impact Report Tayaba - November 2022](https://github.com/teia-community/teia-docs/blob/main/DocumentArchive/Flood_Facilitation-Mirpur_Khas-November-2022-SavePak.pdf)
 
 ## The donation contract
 
