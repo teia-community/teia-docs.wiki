@@ -1,20 +1,16 @@
-**Charity**
-* [Tezos4Iran](https://github.com/teia-community/teia-docs/wiki/Tezos-for-Iran)
-* [SavePakistan](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser)
-* [Ukraine](https://github.com/teia-community/teia-docs/wiki/Ukranian-Fundraising)
-
 **General**
 * [Home](https://github.com/teia-community/teia-docs/wiki)
 * [Core Values/Code of Conduct/Terms & Conditions](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions)
-* [Restricted accounts (report abuse/request unban)](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#content-moderation)
-* [Copyright and Licensing Guide](https://github.com/teia-community/teia-docs/wiki/Copyright-and-License-Guide)
 * [User safety guide](https://github.com/teia-community/teia-docs/wiki/User-safety)
 * [list of Multisig Wallets used by Teia](https://github.com/teia-community/teia-docs/wiki/Teia-Multisig-wallets)
 * [Resources (Articles/Essays/Blog Posts)](https://github.com/teia-community/teia-docs/wiki/Resources-(Articles-Essays-Blogposts))
 * [Tools Made By the Community](https://github.com/teia-community/teia-docs/wiki/Tools-made-by-the-community)
-* [List of trusted Teia/Hicetnunc mirrors](https://github.com/teia-community/teia-docs/wiki/Mirror-List)
-
-
+---
+**Copyright, Copymint and Restrictions**
+* [Restricted accounts(report abuse/request unban)](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#content-moderation)
+* [Copyright and Licensing Guide](https://github.com/teia-community/teia-docs/wiki/Copyright-and-License-Guide)
+* [Beware Copyminters!](https://github.com/teia-community/teia-docs/wiki/Beware-copyminters!)
+* [NFT Creators' Code of Ethics](https://github.com/teia-community/teia-docs/wiki/NFT-Creators-Code-of-Ethics)
 ---
 **Getting Started**
 * [Introduction](https://github.com/teia-community/teia-docs/wiki/Introduction)
@@ -44,12 +40,15 @@
 * [Marketplace Fees](https://github.com/teia-community/teia-docs/wiki/Marketplace-Fees)
 * [Visibility of Teia swaps](https://github.com/teia-community/teia-docs/wiki/Visibility-of-Teia-swaps)
 * [Governance on Teia](https://github.com/teia-community/teia-docs/wiki/Governance-on-Teia)
-
-
----
-**Misc**
+* [List of trusted Teia/Hicetnunc mirrors](https://github.com/teia-community/teia-docs/wiki/Mirror-List)
 * [IPFS Pinning](https://github.com/teia-community/teia-docs/wiki/IPFS-pinning)
-* [Beware Copyminters!](https://github.com/teia-community/teia-docs/wiki/Beware-copyminters!)
-* [NFT Creators' Code of Ethics](https://github.com/teia-community/teia-docs/wiki/NFT-Creators-Code-of-Ethics)
+---
+**Charity**
+* [Tezos4Iran](https://github.com/teia-community/teia-docs/wiki/Tezos-for-Iran)
+* [SavePakistan](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser)
+* [Ukraine](https://github.com/teia-community/teia-docs/wiki/Ukranian-Fundraising)
+
+
+
 
 
