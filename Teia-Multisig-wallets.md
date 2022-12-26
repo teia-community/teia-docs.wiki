@@ -6,30 +6,29 @@ To create your own multisg you can use https://teia-multisig.onrender.com/origin
 For more info about the multisig smartcontract read the [multisig documentation](https://github.com/jagracar/multisign-app/blob/main/documentation.md)
 
 
-## Core Team Multisig
+## Man Multisig: Core Team Multisig
 
 **KT1J9FYz29RBQi1oGLw8uXyACrzXzV1dHuvb** [(on tzkt)](https://mainnet.tzkt.io/KT1J9FYz29RBQi1oGLw8uXyACrzXzV1dHuvb)
 
 The main governance contract for Teia until the DAO contracts will be official owners of the LLC.
-This mutisig should always have at least 11 members.
+This mutisig should always have at least 11 members and should reflect the most active Teia contributors.
+This Multisig is also the admin of the Teia marketplace smart contract.
 
 this multisig has its dedicated UI. Members use it to vote with the multisig and anyone can check the votes and members on it:
 https://core-team-multisig.onrender.com/
 
-the core team will use this contract to manage fees, the marketplace contract and vote on roles within the llc
+the core team will use this contract to manage fees, the marketplace contract and vote on roles within the Teia DAO LLC
 there is also a dedicated voting tool for the core team here: https://core-team-vote.onrender.com/proposals
 
-## Marketplace Contract Admin Multisig (temp)
-
-**KT1PKBTVmdxfgkFvSeNUQacYiEFsPBw16B4P** [(on tzkt)](https://tzkt.io/KT1PKBTVmdxfgkFvSeNUQacYiEFsPBw16B4P)
-
-Was set up to manage Teias marketplace contract and other smartcontracts. This will soon be fully replaced by the core team multisig
 
 ## Cross Marketplace Collab Multisig
 
 **KT1CD8gUhrkyfpSxGgxrXheszcC6GvEMVBJD** [(on tzkt)](https://tzkt.io/KT1CD8gUhrkyfpSxGgxrXheszcC6GvEMVBJD)
 
 Multisig signed by diverse representatoives from different tezos marketplaces. Currently used for handling shared charity funds, can potentially be used for more collaboratiions/initiatives in the future.
+
+
+# Donation addresses 
 
 ## Teia Fountain
 
@@ -45,11 +44,6 @@ Fountain Squad Multisig address, can be used for donations towards the fountain.
 This is an intermediate Multisig wallet for gathering donations for community/equity representatives.
 It will probably be replaced by the DAO rep multisig at the Teia DAO Launch.
 Donations will go towards events and work for underrepresented communities and equity for the tezos art ecosystem.
-
-
-
-
-
 
 
 ## Donation Address for Pakistan Initiative: 
@@ -71,5 +65,14 @@ Currently, only withdraws to (tz2XPwV4gWN5oereTidtqMvn9KDZtyph41WC, Gemini walle
 
 more info: [Tezos4Iran Wiki Article](https://github.com/teia-community/teia-docs/wiki/Tezos-for-Iran)
 
+
+
+# Legacy Setups
+
+## Initial teia Multisig (outdated)
+
+**KT1PKBTVmdxfgkFvSeNUQacYiEFsPBw16B4P** [(on tzkt)](https://tzkt.io/KT1PKBTVmdxfgkFvSeNUQacYiEFsPBw16B4P)
+
+Was set up to manage Teias marketplace contract and other smartcontracts and is now replaced by the Teia Core Members Multisig (see above)
 
 
