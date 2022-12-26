@@ -1,44 +1,62 @@
+
 > "We believe in shared ownership on the platform, no one should have exclusive rights over others"
 
-_(from the Teia Core Values Manifesto)_
-
-***
-
-The [fundamental principles that shape the community](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#core-values) are the same as those for its governance: Inclusivity, Respect, Community/Solidarity, Decentralization, Simplicity, Accessibility, Sustainability and Creativity.
+_(from the [Teia Core Values Manifesto](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#core-values))_
 
 ## Dao as a Goal
 
 > “Decentralized autonomous organization (DAO) governance is coordinated using tokens or NFTs that grant voting powers. Admission to a DAO is limited to people who have a confirmed ownership of these governance tokens in a cryptocurrency wallet, and membership may be exchanged. Governance is conducted through a series of proposals that members vote on through the blockchain, and the possession of more governance tokens often translates to greater voting power. Contributions from members towards the organizational goals of a DAO can sometimes be tracked and internally compensated.”
 
-_(From Wikipedia, DAO Governance. https://en.wikipedia.org/wiki/Decentralized_autonomous_organization)_
+_(From [Wikipedia](https://en.wikipedia.org/wiki/Decentralized_autonomous_organization))_
 
+We want to be able to vote on pressing decisions transparently and on-chain. We believe that, together, we can create tools, applications and processes respecting the community’s needs and wishes and that we are all building the future of the Teia ecosystem together. The Goal is to hand over the governance of Teia to a set of DAO smartcontracts and registering Teia as an legal, non-profit entity that reflects is decentralised nature.
 
-We want to be able to vote on pressing decisions transparently and on-chain. We believe that, together, we can create tools, applications and processes respecting the community’s needs and wishes and that we are all building the future of the TEIA ecosystem together.
-
-The Goal is to hand over the governance of Teia to a set of DAO smartcontracts and registering Teia as an legal, non profit entity that reflects is decentralised nature.
+The [fundamental principles that shape the community](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#core-values) are the same as those for its governance: Inclusivity, Respect, Community/Solidarity, Decentralization, Simplicity, Accessibility, Sustainability and Creativity.
 
 Teia's DAO is currently under construction, a process in which the whole community is invited to participate. We anticipate a long development phase in order to respect the main points of the Manifesto, such as recognizing diversity and facilitating inclusion. We anticipate that once created, the Teia DAO will continue to morph and improve, in order to respect the evolution of the platform and all of the communities to be represented.
 
 The decision-making process of TEIA is horizontal and will take into account the needs and policies decided by all the groups represented. These groups will also have some economic autonomy in decision-making. 
 
-### Incorporating Teia
+## Legal status: Non-profit LLC DAO
 
-The first step towards the DAO will be incorporate Teia as a non-profit, limited liability corporation (LLC) on the Republic of Marshall islands (RMI) that [formely recognizes DAOs governed](https://www.globenewswire.com/news-release/2022/02/15/2385589/0/en/The-Republic-of-the-Marshall-Islands-Formally-Recognizes-DAO-Incorporation.html) on the blockchain by crypto addresses as members. This means the members of the LLCs will be everyone who holds a Teia DAPO Token (after the drop).
+The paperwork is completed (dec 2022) and in early 2023 Teia will officially be incorporated as a non-profit, limited liability corporation (LLC) on the Republic of Marshall islands (RMI) that [formely recognizes DAO governance](https://www.globenewswire.com/news-release/2022/02/15/2385589/0/en/The-Republic-of-the-Marshall-Islands-Formally-Recognizes-DAO-Incorporation.html) and digital ledger addresses as members. 
 
-We already started the process of incorporation, and hope we will have a legal entity in fall 2022.
+This means that Teias "owners" (=members) can be defined by Token ownership or assignemnt to a multisig address withou the need of members doing KYC (as long as they stay below 10% of voting power, which will be implemented on a smartcontract level)
 
-### Equity
+Relevant legal texts (Marshall Islands law):
 
-Our mission to reach true decentralization and equity includes a community-decided allotment to guarantee marginalized communities are 
-included in governance. We understand that now is the time to take a novel, genuine approach to equitable governance and acknowledging the needs of our most underrepresented communities in a concrete way. 
+* [Non-profit Entities Act  (pdf)](https://www.google.com/url?q=https://rmicourts.org/wp-content/uploads/2021/12/P.L.-2021-29-NB-No.-31ND1-Non-Profit-Entities-Act-2020-1.pdf&sa=D&source=docs&ust=1672071429786354&usg=AOvVaw0gFLR1lopeMUg7prehxSgj)  
+* [MIDAO’s Non-Profit Entities Act Amendment](https://www.google.com/url?q=https://drive.google.com/file/d/1dlLt8wKcDf99SKuii5SjLIzwkWI1_fwv/view?usp%3Dsharing&sa=D&source=docs&ust=1672071429786492&usg=AOvVaw1tjZoUR5eOHNzYNrK5WJnL)
+* [LLC Act](https://www.google.com/url?q=https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/19/1990-93/LimitedLiabilityCompanyAct1990_2.pdf&sa=D&source=docs&ust=1672071429786540&usg=AOvVaw2tpz7VIluXJgiikzHW32Yv)
+* [Business Corporations Act  (pdf)](https://www.google.com/url?q=https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/1990/1990-0091/BusinessCorporationsAct1990_8.pdf&sa=D&source=docs&ust=1672071429786584&usg=AOvVaw042kKxetnvj5Ga9dSKpnbP)
 
-There will be a % of overall voting powers for so called "representatives" that are appointed to represent certain subcommunities and regions.
-However, in order to make this work, these groups need to form and discuss the way forward. Until then the representative roles are written into the contracts but wont be used until there is a working system for this in place.
+## Governance before the DAO is formed
 
-Leaders within these groups are being nominated by the community and [will 
-be included in the weaving of the new Teia DAO](https://github.com/teia-community/teia-docs/wiki/Governance-on-Teia#representatives-contract).
+In the first phase, before the Teia DAO Tokens have been distributed, the ["Core Team Multisig"](https://github.com/teia-community/teia-docs/wiki/Teia-Multisig-wallets#man-multisig-core-team-multisig) will be the official owner of Teias legal entity.
 
-## Teia DAO Token Distribution
+**During this initial phase, Teia will be governed in accordance [Teias Operational agreement v1.1](https://github.com/teia-community/teia-docs/wiki/Teia-Operating-Agreement-v1.1-(pre-DAO))** this document will be updated for the next Phase of Teias DAO launch.
+
+The Multisig consists of the at least 11 most active contributors to Teia and will be used to vote on trasnactions of Teias assets, changing membership status of the core team multisig and to manage the teia marketplace smart contracts - for example to change the [marketplace fee](https://github.com/teia-community/teia-docs/wiki/Marketplace-Fees) (with a quorum of 55% required to complete transactions). 
+
+Take a look at the Multisig here:
+https://core-team-multisig.onrender.com/
+
+Tezos wallets can be proposed to be added or removed from that multisig via a majority vote of at least 55% among the multisig members. Added wallet addresses need to accept the addition and can also leave the multisig without a vote.
+
+Among the core team multsig members there will be contributors assigned to a coordinating role for operations and tech coorination. These coordinators are allowed to decide smaller, day to day decisions (managing members/Coordinators)
+
+
+The intermediate ways how community wide consensus is formed are via discussions, with soft consensus, a on-chain vote with [the core team voting tool](https://core-team-vote.onrender.com/proposals), discord polls for small decisions and for bigger decisions we use on-chain community voting via the [Teia Vote Tool](https://vote.hencommunity.quest/), where everybody with a TEIA account (wallet) created before a set date has the right to vote. 
+
+Votes cast with the teia vote tool are recorded on the blockchain, and a script tallies and displays the votes on the website after the voting period ends. These results can be independently verified by the voters using the unchangeable blockchain data. 
+
+Currently, all major proposals and questions are discussed at the [Teia Community Discord Server](https://discord.gg/bXyTPRx2) and the [Community Discourse Forum](https://discourse.hencommunity.quest/) before being put up for a vote. Whoever wants to submit a proposal can access the TEIA Discord Channel where the proposal will be discussed by the entire community and taken to vote. 
+
+![teiavote](https://user-images.githubusercontent.com/97635650/159079191-a87b08dd-7b13-4efc-8df5-3710d651bc22.png)
+
+## Building towards the actual DAO
+
+### Teia DAO Token Distribution
 
 The Teia DAO Tokens will be distributet in 1-2 drops. 
 
@@ -64,19 +82,28 @@ https://discourse.teia.art/t/teia-dao-token-distribution-discussion/605
 
 -> If you want to voice your opinions or suggestions please write them dwn under this discourse thread or in the #general-dao channel of the teia discord server
 
-
-
 There is also a (outdated) [working doc on the tokenomics](https://docs.google.com/document/d/19e-UrTX5ME5ZUVpyc7ZunrTckJgei5UQsCeCHfB0nnk/edit#) and a [discourse thread](https://discourse.teia.art/t/the-hic-et-nunc-dao-implementation-discussion/286/21), the model will need to be adjusted along the [legal discusion](https://discourse.teia.art/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1) the current prototype follows the FA2 standard and includes many on-chain views + an integrated token balance history via checkpoints
+
+### Equity
+
+Our mission to reach true decentralization and equity includes a community-decided allotment to guarantee marginalized communities are 
+included in governance. We understand that now is the time to take a novel, genuine approach to equitable governance and acknowledging the needs of our most underrepresented communities in a concrete way. 
+
+There will be a % of overall voting powers for so called "representatives" that are appointed to represent certain subcommunities and regions.
+However, in order to make this work, these groups need to form and discuss the way forward. Until then the representative roles are written into the contracts but wont be used until there is a working system for this in place.
+
+Leaders within these groups are being nominated by the community and [will 
+be included in the weaving of the new Teia DAO](https://github.com/teia-community/teia-docs/wiki/Governance-on-Teia#representatives-contract).
 
 ## Open Questions and Tasks for the DAO implementation
 
 The next big challenge will be setting the above mentioned parameters in the main DAO governance contract. 
-A lot of important questions need to be answered, such as:
 
-- decide on a roadmap for the DAO launch and voting on the registration and the first budget along with the roadmap (s working doc: https://docs.google.com/document/d/1bdg8_jPRuK-6Q6r6xj6zgEiHDNR9fcsj8hNsu8zS2Ho/edit?usp=sharing)
+Some open questions need to be answered, such as:
+
+- due to low response from contacted representatives, it is currently not clear if there will be enough represetentative figures at lauch to make the representative voting possible. However, there is a dedicated place for representatives in the contracts that can be activated as soon as there is a substantial amount of self-organised representatives that are willing and ready to take the responsibility.
 - Deciding on the distribution models (see above) and doing the drop
 - Improving the User Interfaces for all DAO sites (looking for frontend DEVs)
-k)
 
 
 ## DAO Smart-Contract Development
@@ -198,35 +225,11 @@ That could happen by sending a sybill attach or taking advantage of a period whe
 The DAO guardians contract is the same as the Teia multisig contract that we are already using. In order to cancel a proposal, guardians need to create a proposal in the multisig and execute it.
 
 
-## Governance before the DAO is formed
-
-Until the DAO smartcontracts are launched and officially holding the ownership over Teia, a Multisig of the 20 most active team members will be official owner of Teias LLC. 
-
-Tezos wallets can be proposed to be added or removed from that multisig via a majority vote of at least 55% among the multisig members. Added wallet addresses need to accept the addition and can also leave the multisig without a vote.
-
-Among the core team multsig members there will be contributors assigned to a coordinating role for operations and tech coorination. These coordinators are allowed to decide smaller, day to day decisions
-
-, a multisig wallet with ~15 rotating people has control of the platform’s funds gained via the [marketplace fee](https://github.com/teia-community/teia-docs/wiki/Marketplace-Fees) (with a quorum required to complete transactions). 
-
-Take a look at the Multisig here:
-https://core-team-multisig.onrender.com/
-
-We will soon register Teia as an official DAO legal entity in the Republic of Marshal Islands that recognizes DAOs as legal entity with members being wallet adresses on the Blockchain. The initial model of the DAO will be a very simple one to gurantee a soft transition towards the fully formed DAO with broad distribution of the governance tokens. [**for more info on the DAO registration see also the current legal roadmap discourse thread**](https://discourse.hencommunity.quest/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1)
-
-
-The intermediate ways how community wide consesnus is formed are via discussions with soft consensus, [the core team voting tool](https://core-team-vote.onrender.com/proposals), discord polls for small decisions and for bigger decisions we use on-chain community voting via the [Teia Vote Tool](https://vote.hencommunity.quest/), where everybody with a TEIA account (wallet) created before a set date has the right to vote. Votes cast on the website are recorded on the blockchain, and a script tallies and displays the votes on the website after the voting period ends. These results can be independently verified by the voters using the unchangeable blockchain data. 
-
-
-
-Currently, all major proposals and questions are discussed at the [Teia Community Discord Server](https://discord.gg/bXyTPRx2) and the [Community Discourse Forum](https://discourse.hencommunity.quest/) before being put up for a vote. Whoever wants to submit a proposal can access the TEIA Discord Channel where the proposal will be discussed by the entire community and taken to vote. 
-
-![teiavote](https://user-images.githubusercontent.com/97635650/159079191-a87b08dd-7b13-4efc-8df5-3710d651bc22.png)
 
 
 
 
-
-## ORG-Structure
+## ORG-Structure suggestions
 
 for the structure of the Org there are two proposals that seem to be good corner stones reflecting what structure we want to build towards:
 
@@ -237,5 +240,3 @@ for the structure of the Org there are two proposals that seem to be good corner
 
 ### babycommandos Guild proposal
 We are also planning on implementing Multisig contracts for multiple Guilds (=Working Groups) that will enable a voting mechanism on decisions that are better decided by the people working on certain parts of the project in order to make decisionmaking more flexible and faster. [find babycommandos Guild proposal here](https://docs.google.com/document/d/10Or12QOKJ-xdO_Lkz33-86aVHyuz5lmheLhMwXgpEI0/edit?usp=sharing)
-
-
