@@ -2,15 +2,12 @@
 * [Home](https://github.com/teia-community/teia-docs/wiki)
 * [Core Values/Code of Conduct/Terms & Conditions](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions)
 * [User safety guide](https://github.com/teia-community/teia-docs/wiki/User-safety)
-* [list of Multisig Wallets used by Teia](https://github.com/teia-community/teia-docs/wiki/Teia-Multisig-wallets)
-* [Resources (Articles/Essays/Blog Posts)](https://github.com/teia-community/teia-docs/wiki/Resources-(Articles-Essays-Blogposts))
 * [Tools Made By the Community](https://github.com/teia-community/teia-docs/wiki/Tools-made-by-the-community)
 ---
 **Copyright, Copymints and Restrictions**
-* [Restricted accounts(report abuse/request unban)](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#content-moderation)
+* [Account restrictions/Rules (report abuse/request unban)](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#content-moderation)
 * [Copyright and Licensing Guide](https://github.com/teia-community/teia-docs/wiki/Copyright-and-License-Guide)
 * [Collect NFTs safely (Tips for collectors)](https://github.com/teia-community/teia-docs/wiki/Collecting-NFTs-safely)
-* [NFT Creators' Code of Ethics](https://github.com/teia-community/teia-docs/wiki/NFT-Creators-Code-of-Ethics)
 ---
 **Getting Started**
 * [Introduction](https://github.com/teia-community/teia-docs/wiki/Introduction)
@@ -20,14 +17,11 @@
 * [How to cancel ❌](https://github.com/teia-community/teia-docs/wiki/How-to-cancel-❌)
 * [How to burn 🔥](https://github.com/teia-community/teia-docs/wiki/How-to-burn-🔥)
 * [How to resell 🏪](https://github.com/teia-community/teia-docs/wiki/How-to-resell-🏪)
-* [Collecting NFTs safely](https://github.com/teia-community/teia-docs/wiki/Collecting-NFTs-Safely)
 
----
 **How-Tos**
 * [Edit your profile](https://github.com/teia-community/teia-docs/wiki/Edit-your-profile)
 * [Interactive OBJKTs](https://github.com/teia-community/teia-docs/wiki/Interactive-OBJKTs)
 * [Collab Contract Guide](https://github.com/teia-community/teia-docs/wiki/Collab-contract-Guide)
-* [Ukraine Fundraising](Ukranian-Fundraising)
 
 **Dev How-Tos**
 * [Set up a Teia Clone/Mirror](https://github.com/teia-community/teia-docs/wiki/How-to-set-up-a-Teia-Mirror)
@@ -39,15 +33,19 @@
 * [Troubleshooting](https://github.com/teia-community/teia-docs/wiki/Troubleshooting)
 * [Marketplace Fees](https://github.com/teia-community/teia-docs/wiki/Marketplace-Fees)
 * [Visibility of Teia swaps](https://github.com/teia-community/teia-docs/wiki/Visibility-of-Teia-swaps)
-* [Governance on Teia](https://github.com/teia-community/teia-docs/wiki/Governance-on-Teia)
-* [List of trusted Teia/Hicetnunc mirrors](https://github.com/teia-community/teia-docs/wiki/Mirror-List)
-* [IPFS Pinning](https://github.com/teia-community/teia-docs/wiki/IPFS-pinning)
 ---
-**Charity**
+**Charity Initiatives**
 * [Tezos4Iran](https://github.com/teia-community/teia-docs/wiki/Tezos-for-Iran)
 * [SavePakistan](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser)
 * [Ukraine](https://github.com/teia-community/teia-docs/wiki/Ukranian-Fundraising)
-
+---
+**Resources/Lists**
+* [Resources (Articles/Essays/Blog Posts)](https://github.com/teia-community/teia-docs/wiki/Resources-(Articles-Essays-Blogposts))
+* [list of Multisig Wallets used by Teia](https://github.com/teia-community/teia-docs/wiki/Teia-Multisig-wallets)
+* [List of trusted Teia/Hicetnunc mirrors](https://github.com/teia-community/teia-docs/wiki/Mirror-List)
+* [Governance on Teia](https://github.com/teia-community/teia-docs/wiki/Governance-on-Teia)
+* [IPFS Pinning](https://github.com/teia-community/teia-docs/wiki/IPFS-pinning)
+* [Tools Made By the Community](https://github.com/teia-community/teia-docs/wiki/Tools-made-by-the-community)
 
 
 
