@@ -6,10 +6,10 @@
 * [Resources (Articles/Essays/Blog Posts)](https://github.com/teia-community/teia-docs/wiki/Resources-(Articles-Essays-Blogposts))
 * [Tools Made By the Community](https://github.com/teia-community/teia-docs/wiki/Tools-made-by-the-community)
 ---
-**Copyright, Copymint and Restrictions**
+**Copyright, Copymints and Restrictions**
 * [Restricted accounts(report abuse/request unban)](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#content-moderation)
 * [Copyright and Licensing Guide](https://github.com/teia-community/teia-docs/wiki/Copyright-and-License-Guide)
-* [Beware Copyminters!](https://github.com/teia-community/teia-docs/wiki/Beware-copyminters!)
+* [Collect NFTs safely (Tips for collectors)](https://github.com/teia-community/teia-docs/wiki/Collecting-NFTs-safely)
 * [NFT Creators' Code of Ethics](https://github.com/teia-community/teia-docs/wiki/NFT-Creators-Code-of-Ethics)
 ---
 **Getting Started**
