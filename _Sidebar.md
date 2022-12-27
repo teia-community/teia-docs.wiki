@@ -4,7 +4,8 @@
 * [User safety guide](https://github.com/teia-community/teia-docs/wiki/User-safety)
 * [Tools Made By the Community](https://github.com/teia-community/teia-docs/wiki/Tools-made-by-the-community)
 ---
-**Copyright, Copymints and Restrictions**
+**Copyright, Moderation, Restrictions**
+* [Report Harassent or Scams](https://docs.google.com/forms/d/e/1FAIpQLSeuBmNJjTiROSbHXXiQ5e-ia6fFywHKZ7Dj4-7sZtyltGY3yA/viewform)
 * [Account restrictions/Rules (report abuse/request unban)](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#content-moderation)
 * [Copyright and Licensing Guide](https://github.com/teia-community/teia-docs/wiki/Copyright-and-License-Guide)
 * [Collect NFTs safely (Tips for collectors)](https://github.com/teia-community/teia-docs/wiki/Collecting-NFTs-safely)
