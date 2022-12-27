@@ -20,6 +20,8 @@ the sum of our members.
 - [Teia Vote](https://vote.hencommunity.quest/)
 - [Notion (idle)](https://teia-community.notion.site/teia-community/TEIA-COMMUNITY-3a21f2ddd52b40069c7809b85a7ffbf3)
 
+- [Report Harassent or Scams via the Report Form](https://docs.google.com/forms/d/e/1FAIpQLSeuBmNJjTiROSbHXXiQ5e-ia6fFywHKZ7Dj4-7sZtyltGY3yA/viewform)
+
 ## Tezos
 
 Teia is build on Tezos blockchain, “a pioneering layer 1 Proof-of-Stake 
