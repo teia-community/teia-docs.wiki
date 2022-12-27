@@ -10,7 +10,6 @@
 * [Collect NFTs safely (Tips for collectors)](https://github.com/teia-community/teia-docs/wiki/Collecting-NFTs-safely)
 ---
 **Getting Started**
-* [Introduction](https://github.com/teia-community/teia-docs/wiki/Introduction)
 * [Getting started with Tezos](https://github.com/teia-community/teia-docs/wiki/Getting-Started-with-Tezos)
 * [How to mint 🌿](https://github.com/teia-community/teia-docs/wiki/How-to-mint-🌿)
 * [How to swap 🔃](https://github.com/teia-community/teia-docs/wiki/How-to-swap-🔃)
