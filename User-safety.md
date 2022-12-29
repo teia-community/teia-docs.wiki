@@ -1,7 +1,5 @@
 This page collects resources and guidelines for avoding scammers and common scam tactics. Currently an unbelievable amount of scams pop up everyday in the cryptosphere. Stay safe! If you come across a scam, help others and consider reporting it. See [reporting section](https://github.com/teia-community/teia-docs/wiki/User-safety/#reporting) 
 
-# User Safety Guide
-
 ## General:
 - Teia will very rarely reach out to users via mail, currently there is only the following official, trusted e-mail addresses used by the Teia community for official Mails: `hicetnunccommunity@protonmail.com`, `teia.art@protonmail.com` and `teia.community.art@gmail.com`
 - If someone contacts you about [possible art comissions](https://github.com/teia-community/teia-docs/wiki/User-safety#fake-art-comission) or [copyright accusations](https://github.com/teia-community/teia-docs/wiki/User-safety#copyright-infringement-notice), be very cautious.
@@ -54,8 +52,11 @@ example:
 
 <img width="450" alt="Fake comission message" src="https://user-images.githubusercontent.com/97635650/161391549-c0074945-0a55-43a2-92fc-223604554c46.JPG">!
 
-***
-## Copyright Infringement notice
+![reptile](https://user-images.githubusercontent.com/97635650/209993286-ee6a1d0b-cc00-431e-8157-63e85a4c0057.PNG)
+
+
+
+### Copyright Infringement notice
 
 >“You have violated copyrights and posted work partially copied from our studio concept, which was published in February 2021."
 
@@ -86,19 +87,21 @@ some def. fake, possibly all. Check very carefully before entering into any coin
 
 ### Here are my keys!
 
-![keyscam](https://user-images.githubusercontent.com/97635650/188204440-803487f0-1e2a-4681-9295-86910112c0cc.jpg)
-
 This is basically the reverse of the classical "i trick you into giving me your seedphrase to help me" - here the cammer gives you their private keys and asks you for help (as an expert) but in order to do anything with the given wallet, you need to first send funds in to pay for gas (yes, this is mostly ETH wallets) which then gets drained quickly by the scammer.
 
 See this articleabout this scam scheme on [/cryptoadventure.com](https://cryptoadventure.com/heres-my-private-key-the-crypto-reverse-scam-you-ought-to-beware/)
 
+Examples:
+ 
+![btc](https://user-images.githubusercontent.com/97635650/209992823-3e6c47c5-5df2-4f11-846c-69060da95c41.PNG)
 
-***
+![keyscam](https://user-images.githubusercontent.com/97635650/188204440-803487f0-1e2a-4681-9295-86910112c0cc.jpg)
+
 ### Send us Crypto!
 >“send us BTC / ETH etc and whatever you send we will send you double” 
 
 No. They will keep what you sent. Usually via youtube videos with faked versions of Vitalik/Musk/other supposedly important influencer.
-***
+
 ### Tech support
 
 >“you asked for technical advice/support with your wallet etc. xxx will help you, see their Instagram”  
@@ -112,8 +115,6 @@ or
 likely you are about to be socially engineered out of your seed phrase (NEVER give anyone your seed phrase, ever)
 Please remember that if you asked a question on our discord, noone from the team will use direct messages to get in touch for you.
 All user questions will be answered directly in the open channels.
-
-
 
 example:
 
@@ -152,7 +153,7 @@ example:
 
 ***
 
-## Reporting
+# Reporting
 
 - ### wetransfer  
 If you receive a link to download a suspicious file from wetransfer, they have a convoluted reporting system, but they will investigate if you report:
@@ -163,7 +164,6 @@ Then select; Legal/Security > Suspicious Emails > Spam or Phishing
 
 This will lead you to a form to report the details of the transfer and we will investigate further. If the transfer is found to be malicious, we will remove it from our servers. "
 
-***
 
 ## External resources  (various blockchains)
 
