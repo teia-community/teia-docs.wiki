@@ -53,7 +53,7 @@ In order for those swaps to appear on other marketplaces like hicetnunc, hic.af,
 In the [community vote for mutual Teia/objkt.com listings](https://vote.hencommunity.quest/vote/QmPDYWmGdxae8gUxqiPa4rkuQCc8P6sggLvUi5HQrrCzug) the Teia community decided that it wants to show swaps done on objktcom on teia.art as long as objktcom supports teia swaps.
 Since March 9th, 2022 mutual swap support for teia and objktcom is live
 
-Versum.xyz is planning to index OBJKT Tokens soon and Teia and Versum will show swaps done on each others marketplaces. Similar to the ObjktcomxTeia swap integration, this has been decided via a [Community Vote](https://vote.hencommunity.quest/vote/QmQdgL954By1DNuam2abaQd4B8o9UzWaJgrfsK9xjabWQg#votes). The TeiaxVersum swap integration is not live yet. (October 30th, 2022)
+Versum.xyz is indexing OBJKT Tokens now and Teia and Versum will show swaps done on each others marketplaces. Similar to the ObjktcomxTeia swap integration, this has been decided via a [Community Vote](https://vote.hencommunity.quest/vote/QmQdgL954By1DNuam2abaQd4B8o9UzWaJgrfsK9xjabWQg#votes). The TeiaxVersum swap integration is not live yet. (October 30th, 2022)
 
 The Teia is always looking for ways to increase the visibility of the Teia marketplace contract by getting more such swap integrations with other marketplaces ready. The OBJKT pages at Teia could become a place where collectors can find all the listing prices from different marketplaces and compare all the available listing prices. 
 
@@ -64,7 +64,7 @@ The Teia is always looking for ways to increase the visibility of the Teia marke
 #### your listing prices will appear on:
 - Teia.art
 - Objkt.com
-- Versum.xyz (soon)
+- Versum.xyz
 - Henext.xyz
 - Nftbiker.xyz (live feed and other tools)
 
