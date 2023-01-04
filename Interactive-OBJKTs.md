@@ -1,6 +1,6 @@
 Below is a guide to minting an interactive OBJKT.
 
-Also check out the [templates](https://github.com/teia-community/teia-ui/tree/main/templates) for p5.js, shaders, html, and svg.
+Also check out the [templates](https://github.com/teia-community/teia-templates) for p5.js, shaders, html, and svg.
 
 
 ***
@@ -9,7 +9,7 @@ author: @pichiste (Daniel Massey)
 
 # About
 
-Teia enables you to publish web-based interactive and generative artworks by uploading a zip archive. If you're starting on a new project, have a look at our starter [templates](https://github.com/teia-community/teia-ui/tree/main/templates). The following guide walks you through the process of minting your first interactive OBJKT.
+Teia enables you to publish web-based interactive and generative artworks by uploading a zip archive. If you're starting on a new project, have a look at our starter [templates](https://github.com/teia-community/teia-templates). The following guide walks you through the process of minting your first interactive OBJKT.
 
 # Getting Started
 
@@ -47,40 +47,40 @@ xr-spatial-tracking
 ## Allowed Domains
 Interactive OBJKTS can access the following external domains:
 
-| domain        | img-src | media-src | font-src | prefetch-src | connect-src |
-| ------------- |:-------------:| -----:| -----:| -----:| -----:|
-| https://ipfs.infura.io/ | ✅ | ✅ | ✅ | ✅ |
-| https://*.infura-ipfs.io/ | |✅ | | ✅ | ✅
-| https://infura.io/ | | | |  | ✅|
-| https://cloudflare-ipfs.com/ | ✅ | ✅ | ✅ | ✅ |
-| https://ipfs.io/ | ✅ | ✅ | ✅ | ✅ |
-| https://gateway.pinata.cloud/ | ✅ | ✅ | ✅ | ✅ |
-| https://fonts.googleapis.com/ | | | ✅ | ✅ |
-| https://better-call.dev/ | | | | | ✅ |
-| https://*.better-call.dev/ | | | | | ✅ |
-| https://*.cryptonomic-infra.tech/ | | | | | ✅ |
-| https://cryptonomic-infra.tech/ | | | | | ✅ |
-| bootstrap.libp2p.io | | | | | ✅ |
-| preload.ipfs.io | | | | | ✅ |
-| https://api.etherscan.io/ | | | | | ✅ |
-| https://api.thegraph.com/ | | | | | ✅ |
-| https://*.tzkt.io/ | | | | | ✅ |
-| https://api.tzstats.com/ | | | | | ✅ |
-| https://*.wikidata.org/ | | | | | ✅ |
-| https://*.coinmarketcap.com/ | | | | | ✅ |
-| https://api.openweathermap.org/ | | | | | ✅ |
-| https://teia.art/ | | | | | ✅ |
-| https://*.teia.art/ | | | | | ✅ |
-| https://api.hicdex.com/ | | | | | ✅ |
-| https://*.infura.io/ | | | | | ✅ |
-| https://mainnet.smartpy.io/ | | | | | ✅ |
-| https://mainnet-tezos.giganode.io/ | | | | | ✅ |
-| https://hdapi.teztools.io/ | | | | | ✅ |
-| https://hicetnunc.xyz/ | | | | | ✅ |
-| https://*.hicetnunc.xyz/ | | | | | ✅ |
-| https://*.hicetnunc.art/ | | | | | ✅ |
-| https://services.tzkt.io |✅ | | | |  |
-| https://templewallet.com/logo.png |✅ | | | |  |
+| domain                             | img-src | media-src | font-src | prefetch-src | connect-src |
+| ---------------------------------- | :-----: | --------: | -------: | -----------: | ----------: |
+| https://ipfs.infura.io/            |    ✅    |         ✅ |        ✅ |            ✅ |
+| https://*.infura-ipfs.io/          |         |         ✅ |          |            ✅ |           ✅ |
+| https://infura.io/                 |         |           |          |              |           ✅ |
+| https://cloudflare-ipfs.com/       |    ✅    |         ✅ |        ✅ |            ✅ |
+| https://ipfs.io/                   |    ✅    |         ✅ |        ✅ |            ✅ |
+| https://gateway.pinata.cloud/      |    ✅    |         ✅ |        ✅ |            ✅ |
+| https://fonts.googleapis.com/      |         |           |        ✅ |            ✅ |
+| https://better-call.dev/           |         |           |          |              |           ✅ |
+| https://*.better-call.dev/         |         |           |          |              |           ✅ |
+| https://*.cryptonomic-infra.tech/  |         |           |          |              |           ✅ |
+| https://cryptonomic-infra.tech/    |         |           |          |              |           ✅ |
+| bootstrap.libp2p.io                |         |           |          |              |           ✅ |
+| preload.ipfs.io                    |         |           |          |              |           ✅ |
+| https://api.etherscan.io/          |         |           |          |              |           ✅ |
+| https://api.thegraph.com/          |         |           |          |              |           ✅ |
+| https://*.tzkt.io/                 |         |           |          |              |           ✅ |
+| https://api.tzstats.com/           |         |           |          |              |           ✅ |
+| https://*.wikidata.org/            |         |           |          |              |           ✅ |
+| https://*.coinmarketcap.com/       |         |           |          |              |           ✅ |
+| https://api.openweathermap.org/    |         |           |          |              |           ✅ |
+| https://teia.art/                  |         |           |          |              |           ✅ |
+| https://*.teia.art/                |         |           |          |              |           ✅ |
+| https://api.hicdex.com/            |         |           |          |              |           ✅ |
+| https://*.infura.io/               |         |           |          |              |           ✅ |
+| https://mainnet.smartpy.io/        |         |           |          |              |           ✅ |
+| https://mainnet-tezos.giganode.io/ |         |           |          |              |           ✅ |
+| https://hdapi.teztools.io/         |         |           |          |              |           ✅ |
+| https://hicetnunc.xyz/             |         |           |          |              |           ✅ |
+| https://*.hicetnunc.xyz/           |         |           |          |              |           ✅ |
+| https://*.hicetnunc.art/           |         |           |          |              |           ✅ |
+| https://services.tzkt.io           |    ✅    |           |          |              |             |
+| https://templewallet.com/logo.png  |    ✅    |           |          |              |             |
 ## User Data
 
 Your project will be displayed within a sandboxed iframe, meaning it won't have access to any user data from the [teia.art](http://teia.art) site. However, the viewer and creator addresses are passed into the iframe via URL query parameters:
