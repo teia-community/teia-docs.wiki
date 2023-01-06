@@ -46,8 +46,8 @@ going forward, more orgs and causes could be added to the fund/split. If you hav
 
 ### Transaction reports:
 
-- **Oct30**: [3.104,744424 tez withdrawn to Crypto4Charitys Offramping account](https://tzkt.io/opCT4Hp3Nsb61MEk1ieTWNaJk8ZYkELzfZ2An2mDsYUZq26i9QU/11342033/0)
-- **Nov15**: [2.218,195114 tez withdrawn to Crypto4Charitys Offramping account](https://tzkt.io/oowQNdjVx8ARfcab1mDv2FytuwJH1zptQ7W7vwWbCthiBcFnZS5/11342028/0)
+- **Oct30**: [3.104,744424 tez withdrawn to Crypto4Charitys Offramping account](https://tzkt.io/oowQNdjVx8ARfcab1mDv2FytuwJH1zptQ7W7vwWbCthiBcFnZS5/11342028/0)
+- **Nov15**: [2.218,195114 tez withdrawn to Crypto4Charitys Offramping account](https://tzkt.io/opCT4Hp3Nsb61MEk1ieTWNaJk8ZYkELzfZ2An2mDsYUZq26i9QU/11342033/0)
 - **Nov23**: 5.322,939538 tez (fiat value pending) sent to ABC and CHRI in a 50/50 split in fiat. (ABC: Check is in process w/ recipient address confirmed, scheduled to arrive on Nov 29, CHRI: ACH transfer details confirmed, to process Nov 25 and arrive by Nov 30)
 
 
@@ -60,7 +60,7 @@ After getting feedback from Iranian Artists on how to set up this event and give
 
 It also got clear that this event will be more about raising awareness than raising donations. The Team put a lot of time into to brainstorming ideas and see what we can do to help, what options we as Teia have to make any kind of impact. A "minting event" looked like one of the most promising options for an official event, because it can be set up in a timely manner and can help highlighting the issue and hopefully kick-start more decentralised, grass roots initiatives with more direct impact from the community as well as having impact on the ground.
 
-And with an minting event for highlighting huma rights issues, it would be strange to not at least suggest a donation address to donate to; the non-Iranian artists minting fundraiser pieces should be incentivised to create these pieces for a good cause and not for personal gain.
+And with an minting event for highlighting human rights issues, it would be strange to not at least suggest a donation address to donate to; the non-Iranian artists minting fundraiser pieces should be incentivised to create these pieces for a good cause and not for personal gain.
 
 The Team has looked into a list of possible organisations under the following criteria: The orgs should be legal for a RMI non-profit LLC (the legal setup we plan to register Teia as soon) to work with, it should not work with extremist groups, they need to be willing to take crypto/Tezos donations and should actually have some kind of impact for Iranian protestors. 
 We also consulted [SimonSays](https://twitter.com/0xSimonSays) who has a long history of charity work for Greenpeace and has good connections with various NGOs and was able to help us getting in touch with organisations as well as setting up crypto donation wallets for them. 
