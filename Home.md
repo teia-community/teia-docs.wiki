@@ -15,7 +15,7 @@ the sum of our members.
 - [teia.art (Main Page)](https://teia.art)
 - [The Teia Blog](https://blog.teia.art)
 - [Teia Community Discord Server](https://discord.gg/fmNTjfBdyV)
-- [Teias Mastodon Instance](https://mastodon.teia.art/home)
+- You can [Sign up at Teias own Mastodon Instance here](https://mastodon.teia.art/home) and [follow Teias Mastodon account](https://mastodon.teia.art/@TeiaCommunity)
 - [Discourse Forum](https://discourse.teia.art/)
 - [Teia Vote](https://vote.hencommunity.quest/)
 - [Notion (idle)](https://teia-community.notion.site/teia-community/TEIA-COMMUNITY-3a21f2ddd52b40069c7809b85a7ffbf3)
