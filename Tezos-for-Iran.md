@@ -1,6 +1,6 @@
-Please [click here to jump to the Chinese Translation](https://github.com/teia-community/teia-docs/wiki/Tezos-for-Iran#tezos4iran---chinese-translation) of this Article.
+**Please [click here to jump to the Chinese Translation](https://github.com/teia-community/teia-docs/wiki/Tezos-for-Iran#tezos4iran---chinese-translation) of this Article.**
 
-===
+***
 
 In the wake of the historic protests against the killing of young Iranian women, Teia has set up a charity fundraiser in solidarity with the protests and to raise awareness for womens rights in Iran.
 
