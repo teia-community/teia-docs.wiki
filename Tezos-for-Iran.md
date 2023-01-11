@@ -1,4 +1,4 @@
-**Please [click here to jump to the Chinese Translation](https://github.com/teia-community/teia-docs/wiki/Tezos-for-Iran#tezos4iran---chinese-translation) of this Article.**
+**Please [click here to jump to the Chinese translation](https://github.com/teia-community/teia-docs/wiki/Tezos-for-Iran#tezos4iran---chinese-translation) of this Article.**
 
 ***
 
