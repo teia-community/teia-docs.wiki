@@ -61,12 +61,13 @@ Due to the open source nature of Teia/hicetnunc, a lot of tools have been build 
 * [Secondary market sales on hicdex.com](https://hicdex.com/my-secondary-market-sales)
 
 ***
+* [glry.xyz - Collection Appraisal](https://glry.xyz/value)
+
+* [glry.xyz - Capital Gains and Losses](https://glry.xyz/gains) for Hic et Nunc Sales History, Gains and Losses.
 
 * [Audit tool](https://hicetnunc.miketyka.com/audit) by Mike Tyka Audit your creations and collection, see transaction histories. **data seems outdated**
 
-* [glry.xyz - Collection Appraisal](https://glry.xyz/value) **needs indexer update**
 
-* [glry.xyz - Capital Gains and Losses](https://glry.xyz/gains) for Hic et Nunc Sales History, Gains and Losses. **needs indexer update**
 
 
 
