@@ -136,7 +136,7 @@ https://digitalcommons.unl.edu/cgi/viewcontent.cgi?referer=https://www.google.co
 
 - Ownership of “NFT Token” belongs to the purchaser of “NFT Token”.
 
-- The User agrees that the Code of Conduct can be changed to other official documents or updated versions therof. Changes of Manifesto/Code of Conduct/Terms & Conditions will be announced through the official [Teia Blog](blog.teia.art)
+- The User agrees that the Code of Conduct can be changed to other official documents or updated versions thereof. Changes of Manifesto/Code of Conduct/Terms & Conditions will be announced through the official [Teia Blog](blog.teia.art)
 
 - In case of replacement or change of this Code of Conduct with other official documents, User must either accept new official documents or refrain from using the Teia platform.
 
