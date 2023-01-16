@@ -153,7 +153,7 @@ https://digitalcommons.unl.edu/cgi/viewcontent.cgi?referer=https://www.google.co
 
 ## Content Warning  
 
-- The art on the Teia.art marketplace is user-created and some of it might not be suitable for all ages. If you are underaged, don’t use the platform without your legal guardians.
+The art on the Teia.art marketplace is user-created and some of it might not be suitable for all ages. If you are underaged, don’t use the platform without your legal guardians.
 
 ##  Unacceptable behavior 
 
