@@ -44,11 +44,11 @@ We want, however, to protect and preserve the spirit of Teia. Those core values 
 - 3.1 We are an egalitarian community. Our community is not about rank, status, or popularity. It’s about contributing, building together, fostering connections, encouraging community interactions, providing support, and growing together.
 - 3.2 The community must ensure the freedom of the individual, but this freedom ends where it endangers the well-being of the community (see [COC](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#code-of-conduct))
 - 3.3 We want to
-- 3.3.1 Avoid displaying indications of rank, status, or popularity
-- 3.3.2 Build what benefits the whole community, not just a select few.
-- 3.3.3 Create systems that are inclusive to the community as a whole.
-- 3.3.4 avoid systems that could be exclusive in any shape or form.
-- 3.3.5 Protect the community and their intellectual property from threats.
+    - 3.3.1 Avoid displaying indications of rank, status, or popularity
+    - 3.3.2 Build what benefits the whole community, not just a select few.
+    - 3.3.3 Create systems that are inclusive to the community as a whole.
+    - 3.3.4 avoid systems that could be exclusive in any shape or form.
+    - 3.3.5 Protect the community and their intellectual property from threats.
 
 ## **§4 Decentralization**
 We believe in shared ownership on the platform, no one should have exclusive rights over others. 
