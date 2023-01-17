@@ -90,19 +90,43 @@ What happens in private is probably of little concern here – if you copy a wor
 If however, you decide to show such work publicly and especially if you put a price on that work, you step into an area where others will rightly want to know if the work is your own, if it is a tribute, whether it used copyrighted material or whether it’s a direct copy and intended to fool them into parting with some money.
 If you mint an NFT, the platform may want to be sure that you have rights to use the content, especially if the item is a tribute or somehow refers to other prominent existing work. United States copyright law has a ‘notice-and-takedown system’ where rights-holders send notice to an online service and the service is obligated to act on that takedown quickly. Most platforms will not have resources to check and will immediately remove the item. You will be notified by the platform and then it is up to you to counter the takedown.    
 
+## Fanart
+
+Art that is using someone elses intellectual material to pay tribute or "spin off" new material that is built on the IP of others.
+
+In many cases, fanart is de jure infringing copyright, however it is often tolerated by the owners of the IP. When doing fanart you should be aware that this could lead to a ban. Teia doesnt explicitly forbid fanart but if the copyright owner for example reports the pieces this would lead to a direct restriction and you might end up with an restricted account. 
+
+You should also swap your fanart at extremely low prices: We wil, also restrict accounts that commercially sell fanart.
+
 ## Copyright
 
 Laws exist in most countries giving rights of use or control over artistic creations. These are usually limited in time. After that time – often some years after the artists death – the work *may* become copyright-free.
 Much discussion on copyright revolves around the particular case of US law, which is not always appropriate. Whilst the US has tried hard to get their version of copyright laws into other country’s domestic laws, many countries have quite different laws around such ownership of creative material and the issue becomes more complex when work is shown and sold across borders.
 An aspect of copyright in relation to digital art right now (2022) is the use of copyrighted work in the training of AI systems. Rightclicksave.com have a discussion that argues such training should be considered Fair-Use [https://www.rightclicksave.com/article/gan-art-and-the-fair-use-of-nfts]
  
-## Derivative work
+## Derivative work/Transformation/Remix
 
-This is a term in copyright law that defines a work that is based on or includes part of another original work. True derivative works gain their own rights, but the adaption must be substantial, and should show the artistic personality of the deriving artist.
+"Derivative work" is a term in copyright law that defines a work that is based on or includes part of another original work. 
+True derivative works gain their own rights, but the adaption must be substantial, and should show the artistic personality of the deriving artist.
 
-(US law) Right to Prepare Derivative Works
 
-"Only the owner of copyright in a work has the right to prepare, or to authorize someone else to create, an adaptation of that work. The owner of a copyright is generally the author or someone who has obtained the exclusive rights from the author. In any case where a copyrighted work is used without the permission of the copyright owner, copyright protection will not extend to any part of the work in which such material has been used unlawfully. The unauthorized adaptation of a work may constitute copyright infringement."
+> "Only the owner of copyright in a work has the right to prepare, or to authorize someone else to create, an adaptation of that work. The owner of a copyright is generally the author or someone who has obtained the exclusive rights from the author. In any case where a copyrighted work is used without the permission of the copyright owner, copyright protection will not extend to any part of the work in which such material has been used unlawfully. The unauthorized adaptation of a work may constitute copyright infringement."
+_(US law) Right to Prepare Derivative Works_
+
+If you as an artist want to create derivative works, you might prepare yourself to defend your creations against two potential accusations: plagiarism (pretending to be only the author of something you did not create on your own) and Copyright violation.
+
+To defend you and your piece against the reproach of plagiarism, simply put a clear citation of your sources into the description of your NFT, describing who is the original authors of the material you used. This way you can argue you are fully transparent about the material used and don't sell creations of someone else as your own.
+
+In regards to the copyright, it gets tricky. 
+Generally speaking, the more you transform the base material, the easier it gets for you to defend your piece as your "own creation".
+Apart from that, it makes sense to ask yourself a few key questions:
+
+
+- What exactly is the copyright situation of the material i want to incorporate in my piece? For example: Is it in the public domain (in which case its totally fine to use and you shouldn't get in trouble anyways), or was it a commissioned work (in which case the chances that the copyright owner has a vested interested in defending their licensing rights), is some kind of license attached to it (like with stock material), etc. 
+
+- Why exactly do i *need* to use the material for my piece? How does the concept of my piece require the use of third party material (example: My piece is a satirical take on brand culture - therefore i needed to incorporate the logos of adidas and nike to properly express my artistic concept.
+
+- What separates my artwork from the base baterial i use from someone else? is there enough difference/transformation to make it a completely separate piece of art?
  
 ## Copyminting
 
