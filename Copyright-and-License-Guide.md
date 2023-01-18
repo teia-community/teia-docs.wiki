@@ -5,7 +5,7 @@ These rights vary in different legal jurisdictions, since countries make differe
 
 Generally, an artist will have full rights to their own work unless it was made in the course of working for someone else (eg if you designed something for your  workplace or created art (or code) in the course of your job).
 
-After a certain period after the orignal creator has died (varies from legislation to legislation, often between 70-90 years) the rights of a creations become public domain, meaning they can be used freely. (please note that even thogh something is in public domain, we encourage fair attribution, the fact that something is in public domain does not mean you can plagiarise the work on the Teia marketplace)
+After a certain period after the orignal creator has died (varies from legislation to legislation, often between 70-90 years) the rights of a creation become public domain, meaning they can be used freely. (please note that even though something is in public domain, we encourage fair attribution, the fact that something is in public domain does not mean you can plagiarise the work on the Teia marketplace)
 
 At all times please check also the code of conduct:
 https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#copyright-and-intellectual-property
@@ -13,7 +13,7 @@ https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Ter
  
 ## Artists
 
-Whenever someone creates any kind of creative work, all rights soleley belong to the creator (=all rights reserved).
+Whenever someone creates any kind of creative work, all rights solely belong to the creator (=all rights reserved).
 The creator may or may not choose to put their creation under a specific license afterwards, that might change the availability of the intellectual property to others but the creator still holds the intellectual property to the work.
 
 A license can specify how others are allowed to use the content: For example it can be put into public domain, meaning everyone is now allowed to use, remix, transform the content without limits. If no license is specified by the creator, the rights to the content remain reserved.
@@ -38,7 +38,7 @@ Teia.art now has a dropdown to select the license under which you want to place 
 
 If you don’t select anything, or select None (all rights reserved), your collectors have ownership of your work and are allowed to put it up for resale, but they do not gain any copyright or rights to reuse or rework your original.
 
-In the dropdown menue, you can assign more liberal rights
+In the dropdown menu, you can assign more liberal rights
 For more details on the licensing options, see [https://creativecommons.org/licenses](https://creativecommons.org/licenses)
 
 ### NONE
@@ -92,11 +92,11 @@ If you mint an NFT, the platform may want to be sure that you have rights to use
 
 ## Fanart
 
-Art that is using someone elses intellectual material to pay tribute or "spin off" new material that is built on the IP of others.
+Art that is using someone else's intellectual material to pay tribute or "spin off" new material that is built on the IP of others.
 
-In many cases, fanart is de jure infringing copyright, however it is often tolerated by the owners of the IP. When doing fanart you should be aware that this could lead to a ban. Teia doesnt explicitly forbid fanart but if the copyright owner for example reports the pieces this would lead to a direct restriction and you might end up with an restricted account. 
+In many cases, fanart is de jure infringing copyright, however it is often tolerated by the owners of the IP. When doing fanart you should be aware that this could lead to a ban. Teia doesn't explicitly forbid fanart but if the copyright owner for example reports the pieces this would lead to a direct restriction and you might end up with an restricted account. 
 
-You should also swap your fanart at extremely low prices: We wil, also restrict accounts that commercially sell fanart.
+You should also swap your fanart at extremely low prices: We will also restrict accounts that commercially sell fanart.
 
 ## Copyright
 
@@ -126,7 +126,7 @@ Apart from that, it makes sense to ask yourself a few key questions:
 
 - Why exactly do i *need* to use the material for my piece? How does the concept of my piece require the use of third party material (example: My piece is a satirical take on brand culture - therefore i needed to incorporate the logos of adidas and nike to properly express my artistic concept.
 
-- What separates my artwork from the base baterial i use from someone else? is there enough difference/transformation to make it a completely separate piece of art?
+- What separates my artwork from the base material i use from someone else? is there enough difference/transformation to make it a completely separate piece of art?
  
 ## Copyminting
 
