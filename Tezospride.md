@@ -46,17 +46,20 @@ Please note that starting a collab can cost more than regular minting. When esta
 Suggested Beneficiaries: 
 
 **QMoDA (Queer Museum of Digital Art)**
+
 tz1T6J7gxrXyuT3hwrFWzwwHP7HwyDzm16hZ
 
 https://twitter.com/MuseumOfQueer?t=2Rcnz6h3oKE_wLL1uFcdQA&s=09 
 
-***
 
 **Teia Representative Multisig**
+
 KT1TGJGjh9oMntcny4J7eVn1NDPgCXimHqss 
+
 Community Equity Reps are those who represent communities who have barriers to access, for example 2SLGBTQ+, Disability, Racialized, Women and Nonbinary, and based on geography and language. This fund is for future events and supports for these underserved and underrepresented communities to provide opportunities
 
 **Teia Fountain Multisig**
+
 KT1EsvmkijLKPQmcJMbjDeKRXdwky1LWvwpG
 
 For more information about the Teia Community Multisig Wallets, please visit this link: 
