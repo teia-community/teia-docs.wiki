@@ -35,6 +35,7 @@
 * [Inside Brazil’s DIY, eco-friendly NFT art marketplace](https://restofworld.org/2021/inside-brazils-diy-nft-art-marketplace/) by Claire L. Evans
 * [Not Another JPEG](https://www.plummerfernandez.com/works/not-another-jpeg/) by M Plummer-Fernández
 * [hic et nunc and friends x VerticalCrypto](https://youtu.be/ybuT_aPU5Cg)
+* [On the Early Days of Hic Et Nunc - Tais Koshino and Michael Straeubig reflect on the moment when crypto art converged on Tezos](https://www.rightclicksave.com/article/on-the-early-days-of-hic-et-nunc) on rightclicksave.com
 
 ### Henexploit/AMA
 * [The AMA recording](https://www.youtube.com/watch?v=8iGMIxTap7A) on youtube and [Full transcript](https://xandermerricks.medium.com/hicetnunc-ama-transcript-bc50538f83ba) by Xander Merricks
