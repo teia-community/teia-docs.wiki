@@ -37,13 +37,14 @@ Lets spend Pride month educating ourselves, celebrating and amplifying our 2SLGB
 
 For questions or assistance, please join the Teia Discord and hop into the #🌈tezospride channel! If you need assistance navigating, please reach out in #❓help. 
 
+## Setting up a split of the sales for charity causes
 
 Please note that starting a collab can cost more than regular minting. When establishing a collab, updating profile, minting and signing, it will cost around 1-2 tez, so make sure you are calculating that when setting your price and beneficiary split! Make sure you are adding these addresses under collab contracts as "Beneficiary" and not "Collaborator" otherwise your work will remain unsigned and unverified on Teia. For this process, please see the guide for adding a beneficiary as described in the Ukraine Fundraiser Guide, ensuring you use the correct address for the person or entity you wish to collab with!
 
 [A guide on how to set up a collab cobtract for fundraiser events can be found on this wiki article](https://github.com/teia-community/teia-docs/wiki/Collab-contract-Guide#setting-up-a-contract-for-fundraisers)
 
 
-Suggested Beneficiaries: 
+### Suggested Beneficiaries: 
 
 **QMoDA (Queer Museum of Digital Art)**
 
