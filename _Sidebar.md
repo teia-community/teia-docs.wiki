@@ -39,6 +39,7 @@
 * [SavePakistan](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser)
 * [Ukraine](https://github.com/teia-community/teia-docs/wiki/Ukranian-Fundraising)
 * [How to set up a charity split contract on Teia](https://github.com/teia-community/teia-docs/wiki/Collab-contract-Guide#setting-up-a-contract-for-fundraisers)
+* [Tezospride](https://github.com/teia-community/teia-docs/wiki/Tezospride)
 ---
 **Resources/Lists**
 * [Resources (Articles/Essays/Blog Posts)](https://github.com/teia-community/teia-docs/wiki/Resources-(Articles-Essays-Blogposts))
