@@ -46,7 +46,7 @@ Tezos wallets can be proposed to be added or removed from that multisig via a ma
 Among the core team multsig members there will be contributors assigned to a coordinating role for operations and tech coorination. These coordinators are allowed to decide smaller, day to day decisions (managing members/Coordinators)
 
 
-The intermediate ways how community wide consensus is formed are via discussions, with soft consensus, a on-chain vote with [the core team voting tool](https://core-team-vote.onrender.com/proposals), discord polls for small decisions and for bigger decisions we use on-chain community voting via the [Teia Vote Tool](https://vote.hencommunity.quest/), where everybody with a TEIA account (wallet) created before a set date has the right to vote. 
+The intermediate ways how community wide consensus is formed are via discussions, with soft consensus, a on-chain vote with [the core team voting tool](https://core-team-vote.onrender.com/proposals), discord polls for small decisions and for bigger decisions we use on-chain community voting via the [Teia Vote Tool](https://vote.teia.art/), where everybody with a TEIA account (wallet) created before a set date has the right to vote. 
 
 Votes cast with the teia vote tool are recorded on the blockchain, and a script tallies and displays the votes on the website after the voting period ends. These results can be independently verified by the voters using the unchangeable blockchain data. 
 
