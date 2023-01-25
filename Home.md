@@ -17,7 +17,7 @@ the sum of our members.
 - [Teia Community Discord Server](https://discord.gg/fmNTjfBdyV)
 - You can [Sign up at Teias own Mastodon Instance here](https://mastodon.teia.art/home) and [follow Teias Mastodon account](https://mastodon.teia.art/@TeiaCommunity)
 - [Discourse Forum](https://discourse.teia.art/)
-- [Teia Vote](https://vote.hencommunity.quest/)
+- [Teia Vote](https://vote.teia.art/)
 - [Notion (idle)](https://teia-community.notion.site/teia-community/TEIA-COMMUNITY-3a21f2ddd52b40069c7809b85a7ffbf3)
 
 - [Report Harassent or Scams via the Report Form](https://docs.google.com/forms/d/e/1FAIpQLSeuBmNJjTiROSbHXXiQ5e-ia6fFywHKZ7Dj4-7sZtyltGY3yA/viewform)
