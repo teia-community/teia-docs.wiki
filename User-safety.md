@@ -50,7 +50,7 @@ This is an attempt to get your computer infected with malware to get your seed p
 
 example:
 
-<img width="450" alt="Fake comission message" src="https://user-images.githubusercontent.com/97635650/161391549-c0074945-0a55-43a2-92fc-223604554c46.JPG">!
+<img width="450" alt="Fake comission message" src="https://user-images.githubusercontent.com/97635650/161391549-c0074945-0a55-43a2-92fc-223604554c46.JPG" />!
 
 ![reptile](https://user-images.githubusercontent.com/97635650/209993286-ee6a1d0b-cc00-431e-8157-63e85a4c0057.PNG)
 
@@ -76,7 +76,7 @@ No. You’re not.  (via Discord DM or friend request)
 
 example:
 
-<img width="450" alt="Bitcoin giveaway scam message" src="https://user-images.githubusercontent.com/97635650/161426352-d3df327f-60f7-4921-b8d7-9b342bb030e5.JPG">!
+<img width="450" alt="Bitcoin giveaway scam message" src="https://user-images.githubusercontent.com/97635650/161426352-d3df327f-60f7-4921-b8d7-9b342bb030e5.JPG" />!
 
 
 or
@@ -138,7 +138,7 @@ Most commonly seen are .exe, .scr, .pif, MS Office docs with macros. It is gener
 
 example:
 
-<img width="450" alt="File extention scam" src="https://user-images.githubusercontent.com/97635650/161391516-ca3b5308-de54-41f4-8c15-65cbcece71fd.JPG">!
+<img width="450" alt="File extention scam" src="https://user-images.githubusercontent.com/97635650/161391516-ca3b5308-de54-41f4-8c15-65cbcece71fd.JPG" />!
 ***
 ### The similar Domain scam
 
