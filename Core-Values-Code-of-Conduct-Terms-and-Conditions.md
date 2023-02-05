@@ -112,10 +112,8 @@ While some content is free to be used and if specified in the license even comme
 
 - When creating a homage piece to somebody else’s work, an artist should seek consent from the creator of the original, clearly label it as a homage and name the original creator, unless there is an articulable aesthetic basis for not doing so (i.e. pastiche / sampling / collage / satire etc).
 
-<a name="cc-annex">
-The bullet points market with * on copyright/intellectual property were taken from page 11 of 
-https://digitalcommons.unl.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1000&context=scholcom
-</a>
+<a name="cc-annex">[src]</a> see page 11 of [Digital Commons](https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1000&context=scholcom)
+
 
 ## Fair play on the marketplace
 
