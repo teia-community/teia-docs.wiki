@@ -6,17 +6,17 @@ If you want to add ideas/feedback - go to the #core-values-philosophy channel on
 
 # **Table of Contents**
 
-1. [Core Values](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#core-values)
+1. [Core Values](#core-values)
 
-2. [Code of Conduct](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#code-of-conduct)
+2. [Code of Conduct](#code-of-conduct)
 
-3. [Terms & Conditions](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#terms-and-conditions)
+3. [Terms & Conditions](#terms-and-conditions)
 
-3.1 [Account Restrictions and Content Moderation](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#content-moderation)
+3.1 [Account Restrictions and Content Moderation](#content-moderation)
 
 # Core Values
 
-## **PREAMBLE**
+## PREAMBLE
 
 TEIA is an open, digital platform of ideas and works of creativity. It is an artwork made of artworks; Artists and collectors coming together as equal lovers of creativity in order to emancipate and democratize art.
 
@@ -24,25 +24,25 @@ We want to elevate art, no matter how known or unknown the artist. We want to pr
 
 TEIA is a self sustaining organization managed by the community for the community.
 
-TEIA is built and improved by its participants. We believe that we as a collective can be bigger than the sum of our members. We strive to improve TEIA in a decentralised manner. That means we can build and evolve  everything at once, everything follows chaotic growth. This infinite process might at times look disorganized from the outside looking in, but it isn't: The community organizes itself; chaos creates beauty.
+TEIA is built and improved by its participants. We believe that we as a collective can be bigger than the sum of our members. We strive to improve TEIA in a decentralized manner. That means we can build and evolve  everything at once, everything follows chaotic growth. This infinite process might at times look disorganized from the outside looking in, but it isn't: The community organizes itself; chaos creates beauty.
 
 We want, however, to protect and preserve the spirit of Teia. Those core values should guide our decisions moving forward in this rapidly evolving space. This manifesto, collectively written, tries to put this spirit into words.
 
-## **§1 Inclusivity**
+## §1 Inclusivity
 - 1.1 We believe in a community for all users and all art forms.
     - 1.1.1 Inclusive for everyone, no matter your race, ethnicity, religion, class, culture, national background and citizenship status, sexual orientation, gender identity and expression, age, or mental or physical disability, neurotype, health related issues, income level, mental health status or trauma
     - 1.1.2 Inclusive for all participants, no matter the social/economic status.
     - 1.1.3 inclusive for all art forms and mediums including but not limited to: digital, analog, graphics, vr, video, audio, music, fiber, physical and the ones to come.
-- 1.2 We want to reach a parity in voice and contribution between people from all communities and sorts of priviledges and locations. This needs to be reached through concrete action and leveraging power
+- 1.2 We want to reach a parity in voice and contribution between people from all communities and sorts of privileges and locations. This needs to be reached through concrete action and leveraging power
 
-## **§2 Respect**
+## §2 Respect
 - 2.1 We believe in a community that respects one another’s dignity, ideas, thoughts and art.
 - 2.3 We respect our community and value each person's contribution.
 - 2.4 We understand that this is, and always will be, a work in progress and we are empathetic and patient with this process.
 
-## **§3 Community/Solidarity**
+## §3 Community/Solidarity
 - 3.1 We are an egalitarian community. Our community is not about rank, status, or popularity. It’s about contributing, building together, fostering connections, encouraging community interactions, providing support, and growing together.
-- 3.2 The community must ensure the freedom of the individual, but this freedom ends where it endangers the well-being of the community (see [COC](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#code-of-conduct))
+- 3.2 The community must ensure the freedom of the individual, but this freedom ends where it endangers the well-being of the community (see [COC](#code-of-conduct))
 - 3.3 We want to
     - 3.3.1 Avoid displaying indications of rank, status, or popularity
     - 3.3.2 Build what benefits the whole community, not just a select few.
@@ -50,10 +50,10 @@ We want, however, to protect and preserve the spirit of Teia. Those core values 
     - 3.3.4 avoid systems that could be exclusive in any shape or form.
     - 3.3.5 Protect the community and their intellectual property from threats.
 
-## **§4 Decentralization**
+## §4 Decentralization
 We believe in shared ownership on the platform, no one should have exclusive rights over others. 
 - 4.1 We believe in a platform that radically dismantles and democratizes the established art market and methods of distribution.
-- 4.2 Teia should remain open source. We aim to create open solutions and look for ways to limit gatekeeping and share knowledge wherever possible.
+- 4.2 Teia should remain open source. We aim to create open solutions and look for ways to limit gate-keeping and share knowledge wherever possible.
 - 4.3 We want to build a transparent platform that facilitates a rich ecosystem and integrates with the world around it. We encourage third party additions/tools for the Teia core as long they stay true to the spirit of Teia
 - 4.4 We want to build a platform where important decisions are voted on in an open and fair process before being implemented. We want to
     - 4.6.1 Encourage and secure open and free discussions around community voting.
@@ -61,19 +61,19 @@ We believe in shared ownership on the platform, no one should have exclusive rig
     - 4.6.3 Encourage and help all members to participate in community votes.
 - 4.5 The community should respect and encourage all opinions, even if they are against the consensus. The individual should respect consensus reached by the community in the same way.
 
-## **§5 Simplicity and accessibility**
+## §5 Simplicity and accessibility
 - 5.1 Teia should aim to be as accessible as possible. The creation of an account should be simple and fast and possible anonymously and without providing any personal information. Teia should not store or collect personal information about its members.
 - 5.2 We want to provide a simple and easy-to-use platform for all users, including those with accessibility needs.
 - 5.3 We want to help those without access to the platform to get the ability to participate. (i.e. via donations for people who can’t afford to mint)
 - 5.4 We believe in providing access to useful tools for all members of the community
 
-## **§6 Sustainability**
+## §6 Sustainability
 We believe in sustainability. With technology evolving, we as a community need to evolve too and build towards a more viable future. We shall be mindful of the consequences of our actions and evaluate our decisions with that in mind, always pursuing the least destructive path.
 - 6.1 Things that may look responsible now may be problematic for us and everyone in the future. Lifecycle impacts must be considered.
 - 6.2 With that in mind, we should always be open to the possibility of changing the technological foundations of Teia in order to ensure it stays sustainable, transparent and accessible to everyone.
-- 6.3 The community should ensure the security of all the data needed for the platform. This includes but is not limited to the data stored on blockchains. The mediafiles of objkts should be stored in a decentralised and transparent way.
+- 6.3 The community should ensure the security of all the data needed for the platform. This includes but is not limited to the data stored on blockchains. The media files of objkts should be stored in a decentralized and transparent way.
 
-## **§7 Creativity**
+## §7 Creativity
 - 7.1 Creativity has no borders. We want to encourage and organize events that bring the global community together and create bonds and collaborations between us and contribute to shaping the future of art as whole.
 - 7.2 We want to encourage and help the development of new forms and shapes of art through collaborations between the users.
 - 7.3 We believe in providing an open and supportive space for all artists and collectors to express themselves freely and without limitations.
@@ -95,28 +95,29 @@ We want Teia to be a safe and productive environment for everyone. This Code of 
 - Try to share your knowledge with the community.
 - Your participation matters. If you feel that you or the group you identify with is underrepresented or does not have a voice in the community, know that you are welcome here. Be the first to fill that gap, invite your peers, and make yourself heard.
 - Bugs and security flaws in the platform, blockchain or smart contract should be disclosed responsibly, according to regulations and best practices regarding those procedures.
-- If you see something wrong, voice it and try to help people without a voice. ( see [Reporting Guidelines](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#reporting-guidelines))
+- If you see something wrong, voice it and try to help people without a voice. ( see [Reporting Guidelines](#reporting-guidelines))
 
 ## Copyright and intellectual property
 
 As artists and collectors of art, we want to acknowledge and protect intellectual property as it is crucial for our integrity and work but we also acknowledge that some forms of art need to use the works of others (i.e. remixes, tributes, quotes).
 
-- Artists should avoid uses of existing copyrighted material that do not generate new artistic meaning, being aware that a change of medium, without more, may not meet this standard.*
+- Artists should avoid uses of existing copyrighted material that do not generate new artistic meaning, being aware that a change of medium, without more, may not meet this standard. [[src]](#cc-annex)
 
-- The use of a preexisting work, whether in part or in whole, should be justified by the artistic objective, and artists who deliberately repurpose copyrighted works should be prepared to explain their rationales both for doing so and for the extent of their uses.*
+- The use of a preexisting work, whether in part or in whole, should be justified by the artistic objective, and artists who deliberately repurpose copyrighted works should be prepared to explain their rationales both for doing so and for the extent of their uses. [[src]](#cc-annex)
 
-- Artists should avoid suggesting that incorporated elements are original to them, unless that suggestion is integral to the meaning of the new work. *
+- Artists should avoid suggesting that incorporated elements are original to them, unless that suggestion is integral to the meaning of the new work. [[src]](#cc-annex)
 
-- We suggest not to mint content that is in the public domain or under other similar licenses that allow reselling without creative changes or using it as a way of artistic expression. 
-While some content is free to be used and if specified in the license even commercially, there are problematic implications that come with minting unchanged content and selling it as a NFT, such as occurring double mints if multiple people mint the same public domain content (see [Terms & Conditions](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#reasons-for-an-account-restrictionreview)). 
+- We suggest not to mint content that is in the public domain or under other similar licenses that allow reselling without creative changes or using it as a way of artistic expression.  
+While some content is free to be used and if specified in the license even commercially, there are problematic implications that come with minting unchanged content and selling it as a NFT, such as occurring double mints if multiple people mint the same public domain content (see [Terms & Conditions](#reasons-for-an-account-restrictionreview)). 
 
-- When creating a hommage piece to somebody else’s work, an artist should seek constent from the creator of the original, clearly label it as a hommage and name the original creator, unless there is an articulable aesthetic basis for not doing so (i.e. pastiche / sampling / collage / satire etc).
+- When creating a homage piece to somebody else’s work, an artist should seek consent from the creator of the original, clearly label it as a homage and name the original creator, unless there is an articulable aesthetic basis for not doing so (i.e. pastiche / sampling / collage / satire etc).
 
-The bulletpoints market with [*] on copyright/intellectual property were taken from page 11 of 
+<a name="cc-annex">
+The bullet points market with * on copyright/intellectual property were taken from page 11 of 
 https://digitalcommons.unl.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1000&context=scholcom
+</a>
 
-
-## Fairplay on the marketplace
+## Fair play on the marketplace
 
 - In order to make collecting a good experience for everyone, collectors should voluntarily refrain from using automated tools for collecting, from hindering other participants from collecting and from interfering with the smart contract in any way.
 
@@ -199,13 +200,13 @@ We do not condone harassment or abuse against any member in any community enviro
 
 - If a community member engages in unacceptable behavior, the community organizers may take any action they deem appropriate, up to and including a temporary ban or permanent expulsion from the platforms and spaces associated with the Teia community without warning (and without refund in the case of a paid event).
 
-- If a community manager does not actively investigate and fight reported unacceptable behaviour fairly, they will need to be held responsible and might be removed from their position.
+- If a community manager does not actively investigate and fight reported unacceptable behavior fairly, they will need to be held responsible and might be removed from their position.
 
 ## Reporting Guidelines
 
 If you are subject to or witness unacceptable behavior, or have any other concerns, please notify a community organizer as soon as possible either via the [report form](https://docs.google.com/forms/u/3/d/e/1FAIpQLSeuBmNJjTiROSbHXXiQ5e-ia6fFywHKZ7Dj4-7sZtyltGY3yA/viewform), the [discord](https://discord.gg/6yjT7qX8) channel #report or a mail to "teia.community.art@gmail.com" 
 
-For reporting copymints, please use the discord channel #report-copyminters or the above mentioned mail address (If you report acounts via mail, please make sure to include: The full longform tezos address of the reported account, and evidence of unacceptable behavior.)
+For reporting copymints, please use the discord channel #report-copyminters or the above mentioned mail address (If you report accounts via mail, please make sure to include: The full long form tezos address of the reported account, and evidence of unacceptable behavior.)
 
 Additionally, community organizers are available to help community members engage with local law enforcement or to otherwise help those experiencing unacceptable behavior feel safe. In the context of in-person events, organizers will also provide escorts as desired by the person experiencing distress.
 
@@ -227,7 +228,7 @@ Various other Tezos marketplaces also use the TEIA restricted list of accounts, 
 
 Note that other marketplaces, even those using the same minting contracts, may have different Terms and Codes of Conduct, and so account restrictions may sometimes differ between platforms that display the same works. 
 
-Since TEIA is a decentralized application, restricted OBJKTs are only superficially restricted on Teias user interface, meaning that they are still available through APIs and on-chain data etc.
+Since TEIA is a decentralized application, restricted OBJKTs are only superficially restricted on Teia's user interface, meaning that they are still available through APIs and on-chain data etc.
 
 #### “Restricted account”
 
@@ -235,13 +236,13 @@ Accounts that TEIA restricts are labeled “restricted account,” and OBJKTs th
 
 #### “Account under review”
 
-Accounts that are marked as “under review” have been flagged for further investigation or minor misbehaviour or general red flags. Accounts under review can still trade on the Teia UI and will be reviewed. Users whos account has ben put under review are asked to come to the #report-copyminters channel on the Teia community discourse for clarification.   
+Accounts that are marked as “under review” have been flagged for further investigation or minor misbehavior or general red flags. Accounts under review can still trade on the Teia UI and will be reviewed. Users who's account has ben put under review are asked to come to the #report-copyminters channel on the Teia community discourse for clarification.   
 
 ### Reasons for an account restriction/review:  
 
 -   **Copyminting:** Minting another artist(s) work without their consent. Copyminting can also include works based on another artist's work, with minimal filters or modifications applied
     
--   **Double minting:** Minting the same work more than once without artistic merit or an apparent reference for prospective buyers. Of every piece of content there should be only one NFT. Doublemints on multiple marketplaces, contracts or blockchains are treated as copymints. For pieces that are doublemints on the hicetnunc minting contract, this rule is enforced for NFT Tokens minted after 01.01.2022.
+-   **Double minting:** Minting the same work more than once without artistic merit or an apparent reference for prospective buyers. Of every piece of content there should be only one NFT. Double mints on multiple marketplaces, contracts or blockchains are treated as copymints. For pieces that are double mints on the hicetnunc minting contract, this rule is enforced for NFT Tokens minted after 01.01.2022.
     
 -   **Infringed copyright:** The use of artists' work in part or whole in a way that is not in line with the license/copyright of said work or not defendable through artistic merit.
     
@@ -253,7 +254,7 @@ Accounts that are marked as “under review” have been flagged for further inv
     
 -   **Freeloading:** abusing the services or infrastructure of teia in ways that put the platform in danger. Ie by minting excessive amounts of tokens in short periods of time. Cases like this don't necessarily result in a ban but Teia might need to reduce the impact on its infrastructure I. E. By unpinning the content.
     
--   **Illegal content:** Minting material that glorifies human rights violations or is soley pornographic without artistic expression. This applies especially but is not limited to cases of copied or filtered pornographic content stolen from third parties. (Note that NSFW material is generally allowed for artistic expression if classified properly). 
+-   **Illegal content:** Minting material that glorifies human rights violations or is solely pornographic without artistic expression. This applies especially but is not limited to cases of copied or filtered pornographic content stolen from third parties. (Note that NSFW material is generally allowed for artistic expression if classified properly). 
     
 -   **Violating the Terms and conditions or Code of Conduct in other ways:** Mainly if it is overtly abusive to another group, invokes violence, or intimidates, harasses or impersonates.
     
@@ -264,7 +265,7 @@ This rule might get lifted in the future with the implementation of new systems 
 
 ###   Procedure if your Teia account has been restricted
 
-If you are banned, please don’t create new accounts to circumvent the account restriction but request for an unban first, those accounts might get automatically banned. If you want to keep on minting, please discuss with the content moderation team first and discuss the way forward.
+If you are banned, please don’t create new accounts to circumvent the account restriction but request for an un-ban first, those accounts might get automatically banned. If you want to keep on minting, please discuss with the content moderation team first and discuss the way forward.
 
 Contesting restrictions can be made through the #report-copyminters channel in the TEIA Discord. It’s important to notice that errors are possible at this stage, and we apologize for such cases. We ask users to direct such issues exclusively through the channel.
 
