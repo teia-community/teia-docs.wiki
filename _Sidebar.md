@@ -42,7 +42,7 @@
 * [Tezospride](https://github.com/teia-community/teia-docs/wiki/Tezospride)
 ---
 **Resources/Lists**
-* [Resources (Articles/Essays/Blog Posts)](https://github.com/teia-community/teia-docs/wiki/Resources-(Articles-Essays-Blogposts))
+* [Resources (Articles/Essays/Blog Posts)](https://github.com/teia-community/teia-docs/wiki/Resources-Articles-Essays-Blogposts)
 * [list of Multisig Wallets used by Teia](https://github.com/teia-community/teia-docs/wiki/Teia-Multisig-wallets)
 * [List of trusted Teia/Hicetnunc mirrors](https://github.com/teia-community/teia-docs/wiki/Mirror-List)
 * [Governance on Teia](https://github.com/teia-community/teia-docs/wiki/Governance-on-Teia)
