@@ -1,4 +1,6 @@
-if you want to use objktcom to dedicate a % of your swap towards a given charity address, you can set up an "advanced" split swa. This is how it goes:
+if you want to use objktcom to dedicate a % of your swap towards a given charity address, you can set up an "advanced" split swap. 
+This is especially useful when you want to donate a Token that is in your posession and has already been minted, so [Teias split contract](https://github.com/teia-community/teia-docs/wiki/Collab-contract-Guide#setting-up-a-contract-for-fundraisers) is not an option.
+This is how it goes:
 
 of course you need to be logged into the acc you want to swap from, then head over to the page of the token and to the "action" tab (1) and hit "advanced sale" (2)
 
