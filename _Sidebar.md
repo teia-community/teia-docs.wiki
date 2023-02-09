@@ -35,6 +35,7 @@
 * [Visibility of Teia swaps](https://github.com/teia-community/teia-docs/wiki/Visibility-of-Teia-swaps)
 ---
 **Charity Initiatives**
+* [TezQuakeAid - Earthquake Relief](https://github.com/teia-community/teia-docs/wiki/TezQuakeAid)
 * [Tezos4Iran](https://github.com/teia-community/teia-docs/wiki/Tezos-for-Iran)
 * [SavePakistan](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser)
 * [Ukraine](https://github.com/teia-community/teia-docs/wiki/Ukranian-Fundraising)
