@@ -1,4 +1,4 @@
-Tezos Fundraiser: Turkey / Syria Earthquakes:  #TezQuakeAid
+# #TezQuakeAid - Community fundraiser for Earthquake Relief (Turkey/Syria)
 
 
 
