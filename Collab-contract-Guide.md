@@ -67,32 +67,36 @@ The OBJKT is now swapped and ready to be collected.
 
 First, sync your wallet (1), go to the menue and select "collaborate" (2)
 
-![Re01](https://user-images.githubusercontent.com/97635650/193135804-84f8dda2-0939-4651-8958-938afbe84262.JPG)
+![01](https://user-images.githubusercontent.com/97635650/218320091-ec31201e-8cef-44e5-a2d0-97cc34691af4.PNG)
 
-Then go to the "create" tab (3), add your wallet address to "Addresses (4) and give your address shares for the split (this will determine how much shares of the sales revenue will be distributed to your wallet, more on this later. Then, hit "next" (6)
 
-![re02](https://user-images.githubusercontent.com/97635650/193135808-190bb996-5ab9-4f2a-a500-eb631953bd15.jpg)
+Then go to the "create" tab (3), add your wallet address to "Addresses" (4) and give your address shares for the split (this will determine how much shares of the sales revenue will be distributed to your wallet, more on this later. Then, hit "next" (6)
 
-Under "Beneficiaries" select a suggested address/cause. (7)
+![02](https://user-images.githubusercontent.com/97635650/218320161-9da5e9a6-a281-4fcf-b8c3-e827633798b7.PNG)
 
-In this example its the "Pakistan Relief" address, but you can add other addresses manually or from that list if you want to, depending on which fudnraiser address you want to donate to. of course you can also donate to multiple addresses. Note: For most fundraisers there are dedicated feeds on Teias frontpage. For your Fundraiser Pieces to be included in these Feeds, at least 50% of the split needs to go to the events address.
 
-![re03](https://user-images.githubusercontent.com/97635650/193135811-741e5d7a-d539-4677-b9db-7675126a8259.jpg)
+Under "Beneficiaries" set the fundraiser donation address (7.1) or - if available - select it from the suggested addresses/causes (7.2)
 
-You have to give the Beneficiary address shares too (8): The ratio between the shares will be used to calculate the percentage split of revenues between the addresses you listed. This applies to both primary and secondary sales and can't be changed after the contract has been created. Note that in order to appear on Teias dedicated feed for the initiative, you need to at least donate 50% of the splits towards the donation address.
+You can add other addresses manually or from that list if you want to, depending on which fundraiser address you want to donate to. of course you can also donate to multiple addresses. 
+
+You have to give the Beneficiary address shares too (8): The ratio between the shares will be used to calculate the percentage split of revenues between the addresses you listed. This applies to both primary and secondary sales and can't be changed after the contract has been created. 
+
+Note: For most fundraisers there are dedicated feeds on Teias frontpage. For your Fundraiser Pieces to be included in these Feeds, at least 50% of the split needs to go to the events address.
 
 Tip: If you want to donate 100%, put in 1 share for your wallet and 100000 shares for the beneficiary address.
 
 Next, hit ... well ... "next" (9)
 
-![re04](https://user-images.githubusercontent.com/97635650/193135817-def09304-531a-4b52-9905-ccda1ea12396.jpg)
+![03](https://user-images.githubusercontent.com/97635650/218320264-61f25a80-d898-4c53-88c2-946c4d016c36.PNG)
+
 
 Click on "create collaborative contract" - confirm the transaction with your wallet and wait a few moments. 
 Congratulations, you got your collab contract!
 
-![re05](https://user-images.githubusercontent.com/97635650/193135819-75afaf1b-d953-4da1-ad91-34ddcac531fa.jpg)
+![04](https://user-images.githubusercontent.com/97635650/218320375-7d828e2f-6e64-4583-8aca-7eb82fa4d3b5.PNG)
 
-To mint you need to "log in" to your new contract, you can do that in the "manage" tab of the "collaborate" menue point (11+12)
+
+The contract is now ready! To mint, you need to "log in" to your new contract, you can do that in the "manage" tab of the "collaborate" menue point (11+12)
 
 ![re06](https://user-images.githubusercontent.com/97635650/193135821-02e0cc31-49ad-4800-83c4-bb4edbd8703a.JPG)
 
