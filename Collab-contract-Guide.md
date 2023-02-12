@@ -124,8 +124,8 @@ Lets first double check the address is the correct one (2). Then click on "stora
 
 ![02](https://user-images.githubusercontent.com/97635650/218322730-579d492d-f95e-453c-b9cf-dea6318a8ad8.PNG)
 
-Here you can see how the splits are set: 1000 shares go towards the artists wallet (the one with "tz" in the beginning)
-and 9000 towards the donation address (the one with the "KT" in the beginning, in this case its savepakistans donation address, it could be any other address. please check which event has which address). The % is calculated by the ratio of the shares. This means in this case, 90% of the sales will go towards the donation address, while 10% of the shares go towards the artists wallet.
+Here you can see how the splits are set: 10000 shares go towards the artists wallet (the one with "tz" in the beginning)
+and 90000 towards the donation address (the one with the "KT" in the beginning, in this case its savepakistans donation address, it could be any other address. please check which event has which address). The % is calculated by the ratio of the shares. This means in this case, 90% of the sales will go towards the donation address, while 10% of the shares go towards the artists wallet.
 
 ![03](https://user-images.githubusercontent.com/97635650/218322706-2eab076f-9e77-4799-a556-1c4910df8835.PNG)
 
