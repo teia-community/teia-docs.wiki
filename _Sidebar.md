@@ -38,9 +38,11 @@
 * [TezQuakeAid - Earthquake Relief](https://github.com/teia-community/teia-docs/wiki/TezQuakeAid)
 * [Tezos4Iran](https://github.com/teia-community/teia-docs/wiki/Tezos-for-Iran)
 * [SavePakistan](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser)
+* [Tezospride](https://github.com/teia-community/teia-docs/wiki/Tezospride)
 * [Ukraine](https://github.com/teia-community/teia-docs/wiki/Ukranian-Fundraising)
 * [How to set up a charity split contract on Teia](https://github.com/teia-community/teia-docs/wiki/Collab-contract-Guide#setting-up-a-contract-for-fundraisers)
-* [Tezospride](https://github.com/teia-community/teia-docs/wiki/Tezospride)
+* [How to set split sale swaps on objktcom](https://github.com/teia-community/teia-docs/wiki/Advanced-Splits-on-Objktcom-for-fundraisers)
+
 ---
 **Resources/Lists**
 * [Resources (Articles/Essays/Blog Posts)](https://github.com/teia-community/teia-docs/wiki/Resources-Articles-Essays-Blogposts)
