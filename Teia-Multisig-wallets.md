@@ -12,7 +12,7 @@ For more info about the multisig smartcontract read the [multisig documentation]
 
 The main governance contract for Teia until the DAO contracts will be official owners of the LLC.
 This mutisig should always have at least 11 members and should reflect the most active Teia contributors.
-This Multisig is also the admin of the Teia marketplace smart contract.
+This Multisig is also the admin of the Teia marketplace smart contract. It will also be Teias Treasury wallet.
 
 this multisig has its dedicated UI. Members use it to vote with the multisig and anyone can check the votes and members on it:
 https://core-team-multisig.onrender.com/
