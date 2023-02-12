@@ -112,7 +112,7 @@ To make the collab piece appear in your "collab" tab on your teia profile, you h
 
 Congratulations, you are done!
 
-## How to check shares of collab contracts with a blockchain explorer
+## How to verify collab contract splits with tzkt
 
 At the moment (Feb '23) Teias UI doesnt (yet) show the splits of a collab contract in the User interface. However, there is a quick and absolutely trustless way of checking the splits set in a Teia Collab contract: On the Profile page of a Collab contract, click on the Contract address (1). it will take you to tzkt, one of Tezos Blockchain explorers.
 
