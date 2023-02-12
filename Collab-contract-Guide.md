@@ -72,7 +72,8 @@ First, sync your wallet (1), go to the menue and select "collaborate" (2)
 
 Then go to the "create" tab (3), add your wallet address to "Addresses" (4) and give your address shares for the split (this will determine how much shares of the sales revenue will be distributed to your wallet, more on this later. Then, hit "next" (6)
 
-![02](https://user-images.githubusercontent.com/97635650/218320161-9da5e9a6-a281-4fcf-b8c3-e827633798b7.PNG)
+![02_02](https://user-images.githubusercontent.com/97635650/218322192-f54133a3-e8d1-4095-8062-a74bc1185650.PNG)
+
 
 
 Under "Beneficiaries" set the fundraiser donation address (7.1) or - if available - select it from the suggested addresses/causes (7.2)
