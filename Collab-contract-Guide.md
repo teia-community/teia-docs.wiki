@@ -8,7 +8,7 @@ Note that one artist will need to be the lead collaborator, or manager, in the s
 Once an OBJKT is minted, all collaborators will need to sign the work, to verify that they are in fact part of the collab. The OBJKT will appear under ‘collabs’ on each wallet that is a collaborator. It will show as 'unverified' until all collaborators have verified it.
 Some wallet operations will take a little more time – up to a minute or two usually.
 
-For Creating a contract for fundraiser events we highly reccomend using the process as described below, with only one core contributor (the artists address) and the donation address(es) as BENEFICIARY, not contributors. This way, the donation addresses which are oft Contract addresses dont need to sign the piece in order for it to be verified and appearing on the artists profile.
+For Creating a contract for fundraiser events we highly recommend using the process as described below, with only one core contributor (the artists address) and the donation address(es) as BENEFICIARY, not contributors. This way, the donation addresses which are oft Contract addresses don't need to sign the piece in order for it to be verified and appearing on the artists profile.
 
 You can set up multiple Core Collaborators (which would usually be the artists involved with the project) and multiple Beneficiaries (who are usually not creators, but who will get some share when the OBJKT is collected). These might be charities or other organisations who will receive a donation etc.
 Referring to ktorns video, we call the manager or lead collaborator Alice, and the 2nd collaborator Bob. Each has a separate wallet.
@@ -65,7 +65,7 @@ The OBJKT is now swapped and ready to be collected.
 
 ## Setting up a contract for fundraisers
 
-First, sync your wallet (1), go to the menue and select "collaborate" (2)
+First, sync your wallet (1), go to the menu and select "collaborate" (2)
 
 ![01](https://user-images.githubusercontent.com/97635650/218320091-ec31201e-8cef-44e5-a2d0-97cc34691af4.PNG)
 
@@ -82,7 +82,7 @@ You can add other addresses manually or from that list if you want to, depending
 
 You have to give the Beneficiary address shares too (8): The ratio between the shares will be used to calculate the percentage split of revenues between the addresses you listed. This applies to both primary and secondary sales and can't be changed after the contract has been created. 
 
-Note: For most fundraisers there are dedicated feeds on Teias frontpage. For your Fundraiser Pieces to be included in these Feeds, at least 50% of the split needs to go to the events address.
+Note: For most fundraisers there are dedicated feeds on Teia's frontpage. For your Fundraiser Pieces to be included in these Feeds, at least 50% of the split needs to go to the events address.
 
 Tip: If you want to donate 100%, put in 1 share for your wallet and 100000 shares for the beneficiary address.
 
@@ -97,7 +97,7 @@ Congratulations, you got your collab contract!
 ![04](https://user-images.githubusercontent.com/97635650/218320375-7d828e2f-6e64-4583-8aca-7eb82fa4d3b5.PNG)
 
 
-The contract is now ready! To mint, you need to "log in" to your new contract, you can do that in the "manage" tab of the "collaborate" menue point (11+12)
+The contract is now ready! To mint, you need to "log in" to your new contract, you can do that in the "manage" tab of the "collaborate" menu point (11+12)
 
 ![re06](https://user-images.githubusercontent.com/97635650/193135821-02e0cc31-49ad-4800-83c4-bb4edbd8703a.JPG)
 
@@ -114,7 +114,7 @@ Congratulations, you are done!
 
 ## How to verify collab contract splits with tzkt
 
-At the moment (Feb '23) Teias UI doesnt (yet) show the splits of a collab contract in the User interface. However, there is a quick and absolutely trustless way of checking the splits set in a Teia Collab contract: On the Profile page of a Collab contract, click on the Contract address (1). it will take you to tzkt, one of Tezos Blockchain explorers.
+At the moment (Feb '23) Teias UI doesn't (yet) show the splits of a collab contract in the User interface. However, there is a quick and absolutely trustless way of checking the splits set in a Teia Collab contract: On the Profile page of a Collab contract, click on the Contract address (1). it will take you to tzkt, one of Tezos Blockchain explorers.
 
 If its a collab contract, it must start with a "KT" (smart contract address) instead of a "tz" (normal wallet address).
 
