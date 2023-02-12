@@ -25,6 +25,8 @@ there is also a dedicated voting tool for the core team here: https://core-team-
 
 **KT1CD8gUhrkyfpSxGgxrXheszcC6GvEMVBJD** [(on tzkt)](https://tzkt.io/KT1CD8gUhrkyfpSxGgxrXheszcC6GvEMVBJD)
 
+**Please dont donate to this wallet!**
+
 Multisig signed by diverse representatoives from different tezos marketplaces. Currently used for handling shared charity funds, can potentially be used for more collaboratiions/initiatives in the future.
 
 
