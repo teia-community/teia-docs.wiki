@@ -112,7 +112,22 @@ To make the collab piece appear in your "collab" tab on your teia profile, you h
 
 Congratulations, you are done!
 
+## How to check shares of collab contracts with a blockchain explorer
 
+At the moment (Feb '23) Teias UI doesnt (yet) show the splits of a collab contract in the User interface. However, there is a quick and absolutely trustless way of checking the splits set in a Teia Collab contract: On the Profile page of a Collab contract, click on the Contract address (1). it will take you to tzkt, one of Tezos Blockchain explorers.
+
+If its a collab contract, it must start with a "KT" (smart contract address) instead of a "tz" (normal wallet address).
+
+![01](https://user-images.githubusercontent.com/97635650/218322621-b85a4623-d666-47d9-8e80-241eca3db308.PNG)
+
+Lets first double check the address is the correct one (2). Then click on "storage"(3) to see the parameters set in the contract.
+
+![02](https://user-images.githubusercontent.com/97635650/218322730-579d492d-f95e-453c-b9cf-dea6318a8ad8.PNG)
+
+Here you can see how the splits are set: 1000 shares go towards the artists wallet (the one with "tz" in the beginning)
+and 9000 towards the donation address (the one with the "KT" in the beginning, in this case its savepakistans donation address, it could be any other address. please check which event has which address). The % is calculated by the ratio of the shares. This means in this case, 90% of the sales will go towards the donation address, while 10% of the shares go towards the artists wallet.
+
+![03](https://user-images.githubusercontent.com/97635650/218322706-2eab076f-9e77-4799-a556-1c4910df8835.PNG)
 
 
 ## Further info
