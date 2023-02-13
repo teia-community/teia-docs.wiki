@@ -35,10 +35,11 @@ this is where it should land you: TzKTs page for this blockchain event. on the l
 ![02](https://user-images.githubusercontent.com/97635650/218350870-248fd09c-5413-4f70-b2ff-898bdbc16c2d.PNG)
 
 
-and here we are! under "amount" you can see how many shares go towards which address (5). in the first example, all shares available go towards the donation contract for "TezQuakeAid" --- in the second one 8770 shares go towards the donation address and 980 shares go towards the artists own wallet. if we want to get the % we just have to divide the two: 10% for the artist, 90% for the fundraiser.
+and here we are! under "amount" you can see how many shares go towards which address (5). in the first example, all shares available go towards the donation contract for "TezQuakeAid"
 
 ![03](https://user-images.githubusercontent.com/97635650/218350856-d1743d75-c77d-40cc-b565-39db3dd5b2bd.PNG)
 
+in the second one 8770 shares go towards the donation address and 980 shares go towards the artists own wallet. if we want to get the % we just have to divide the two: 10% for the artist, 90% for the fundraiser.
 
 ![03 2](https://user-images.githubusercontent.com/97635650/218350819-b6522a54-ebd2-4359-bd9e-c6d3faa3ff19.PNG)
 
