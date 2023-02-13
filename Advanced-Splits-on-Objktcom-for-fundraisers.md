@@ -30,7 +30,7 @@ First lets go to the token page on objktcom, scroll down and open the "history" 
 ![01](https://user-images.githubusercontent.com/97635650/218350883-a459b700-8e50-4363-b8b9-4484f395f15a.PNG)
 
 
-this is where it should land you: TzKTs page for this blockchain event. on the left, you can see theres two things happening with the listing operation: "update_operators" and "ask". what we are looking for is the "ask" one (3), click on that and then click on the "storage" symbol (4) for thta operation. a new window should pop up.
+This is where it should land you: TzKTs page for this blockchain event. on the left, you can see theres two things happening with the listing operation: "update_operators" and "ask". what we are looking for is the "ask" one (3), click on that and then click on the "storage" symbol (4) for that operation. a new window should pop up.
 
 ![02](https://user-images.githubusercontent.com/97635650/218350870-248fd09c-5413-4f70-b2ff-898bdbc16c2d.PNG)
 
