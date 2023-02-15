@@ -23,7 +23,9 @@ if the token sells via this listing, 10% of the proceeds will go towards the sel
 
 ## Check the splits of a objktcom listing on TzKT
 
-same as with checking [Teias split contracts](https://github.com/teia-community/teia-docs/wiki/Collab-contract-Guide#how-to-verify-collab-contract-splits-with-tzkt) on chain for verifying the split addresses and their shares, let's do the same with objktcoms "advanced listings", shall we?
+If you are collecting pieces **swapped by their artist (=primary market)** you can check if a "split" goes towards a donation wallet by looking at tezos blockchain explorer.
+
+Similar to checking [Teias split contracts](https://github.com/teia-community/teia-docs/wiki/Collab-contract-Guide#how-to-verify-collab-contract-splits-with-tzkt) on chain for verifying the split addresses and their shares we will need to take a look at the blockchain because objktcoms UI doesnt yet show primary splits in their user interface.
 
 First lets go to the token page on objktcom, scroll down and open the "history" tab (1) of said token, and look for the "listing" action in the history. to the very right of that operation you can see a link symbol (2). click it!
 
