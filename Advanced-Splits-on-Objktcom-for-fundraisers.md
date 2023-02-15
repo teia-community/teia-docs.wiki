@@ -34,10 +34,12 @@ This is where it should land you: TzKTs page for this blockchain event. on the l
 
 ![02](https://user-images.githubusercontent.com/97635650/218350870-248fd09c-5413-4f70-b2ff-898bdbc16c2d.PNG)
 
-**for secondary listings** the "shares" in the storage tab will only give you the shares of **secondary royalities** IT IS NOT POSSIBLE TO DONATE THE FULL REVENUE ON SECONDARY LISTINGS VIA ADVANCED LISTINGS!
-
-
 and here we are! under "amount" you can see how many shares go towards which address (5). in the first example, all shares available go towards the donation contract for "TezQuakeAid"
+
+
+**ATTENTION: for secondary listings** the "parameters" in the storage tab will only give you the shares of **secondary royalities** 
+
+IT IS NOT POSSIBLE TO DONATE THE FULL REVENUE ON SECONDARY LISTINGS VIA ADVANCED LISTINGS!
 
 ![03](https://user-images.githubusercontent.com/97635650/218350856-d1743d75-c77d-40cc-b565-39db3dd5b2bd.PNG)
 
