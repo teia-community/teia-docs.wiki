@@ -34,16 +34,15 @@ You'll be able to identify a "advanced swap" on objktcom by looking at the listi
 ![listings](https://user-images.githubusercontent.com/97635650/219139084-63cc0ac6-7f91-4642-b8b0-abe49fcc5a18.PNG)
 
 
-You can easily check out the split %s by hovering your mouse over the split field:
-
-![listings](https://user-images.githubusercontent.com/97635650/219139249-35f9668c-4639-4598-bc14-4c852c0ce3c5.PNG)
-
-Under the Listings tab on your token using the group symbol. When you hover over that symbol, you can see how the sales proceeds are split.
+You can easily check out the split %s by hovering your mouse over the group icon:
 
 ![shares_mouseover](https://user-images.githubusercontent.com/97635650/219139056-a5b0f24e-e8b9-4efa-913b-5a2c4adce54c.PNG)
 
 
-for the curious ones: how to identify the shares on the blockchain explorer ... read on here:
+***
+
+
+For the curious ones and all the blockchain fanatics: how to identify these shares on the blockchain explorer ... read on here:
 
 
 ### primary listings
