@@ -1,5 +1,10 @@
 if you want to use objktcom to dedicate a % of your swap towards a given charity address, you can set up an "advanced" split swap. 
 This is especially useful when you want to donate a Token that you have already minted, so [Teias split contract](https://github.com/teia-community/teia-docs/wiki/Collab-contract-Guide#setting-up-a-contract-for-fundraisers) is not an option.
+
+[You can also check out the guide on the same topic on objktcoms wiki (click)](https://docs.objkt.com/product/product-guides/token-buy-sell/advanced-sale)
+
+
+
 This is how it goes:
 
 of course you need to be logged into the acc you want to swap from, then head over to the page of the token and to the "action" tab (1) and hit "advanced sale" (2)
@@ -22,6 +27,24 @@ if the token sells via this listing, 10% of the proceeds will go towards the sel
 
 
 ## Check the splits of a objktcom listing on TzKT
+
+
+You'll be able to identify a "advanced swap" on objktcom by looking at the listings tab: if there is a split on the listing, you will be able to see a "group" icon!
+
+![listings](https://user-images.githubusercontent.com/97635650/219139084-63cc0ac6-7f91-4642-b8b0-abe49fcc5a18.PNG)
+
+
+You can easily check out the split %s by hovering your mouse over the split field:
+
+![listings](https://user-images.githubusercontent.com/97635650/219139249-35f9668c-4639-4598-bc14-4c852c0ce3c5.PNG)
+
+Under the Listings tab on your token using the group symbol. When you hover over that symbol, you can see how the sales proceeds are split.
+
+![shares_mouseover](https://user-images.githubusercontent.com/97635650/219139056-a5b0f24e-e8b9-4efa-913b-5a2c4adce54c.PNG)
+
+
+for the curious ones: how to identify the shares on the blockchain explorer ... read on here:
+
 
 ### primary listings
 
