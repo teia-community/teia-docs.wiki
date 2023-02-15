@@ -1,6 +1,8 @@
 if you want to use objktcom to dedicate a % of your swap towards a given charity address, you can set up an "advanced" split swap. 
 This is especially useful when you want to donate a Token that you have already minted, so [Teias split contract](https://github.com/teia-community/teia-docs/wiki/Collab-contract-Guide#setting-up-a-contract-for-fundraisers) is not an option.
 
+Note that advanced listings are only possible on primary market.
+
 [You can also check out the guide on the same topic on objktcoms wiki (click)](https://docs.objkt.com/product/product-guides/token-buy-sell/advanced-sale)
 
 
@@ -38,6 +40,26 @@ You can easily check out the split %s by hovering your mouse over the group icon
 
 ![shares_mouseover](https://user-images.githubusercontent.com/97635650/219139056-a5b0f24e-e8b9-4efa-913b-5a2c4adce54c.PNG)
 
+### Secondary Royality splits
+
+if you are collecting on **secondary market (= swaps that have been done by a collector, not the NFTs creator), ythere is currently no way of setting advanced listings: The revenue will go towards the wallet that has listed the token. 
+
+However, The artist can set a % of secondary royalities - these roxalities (usually between 10-25%) will go toward sthe addresses the artist defines upon mint. If an artist donates their royalities % to a donation address, it means that on every secondary trade, a % of the royalities will go towards the donation address the artist has defined while minting.
+
+Tokens that donate royalities, will get displayed with a banner stating the cause:
+
+![banner](https://user-images.githubusercontent.com/97635650/218900430-cef5c714-3013-4bb1-968a-8f3c642947ae.PNG)
+
+
+if you want to check the address(es) the donations go to, simply click on the "royalities %"
+
+![sec_01](https://user-images.githubusercontent.com/97635650/218901055-5f96476d-6dfc-4569-915b-f2170bbb3adb.PNG)
+
+
+a pop up will show you the addresses set for royalities
+
+![sec_02](https://user-images.githubusercontent.com/97635650/218901134-05988df1-c1c5-47e2-a4c8-6bc37decfe1e.PNG)
+
 
 ***
 
@@ -45,7 +67,7 @@ You can easily check out the split %s by hovering your mouse over the group icon
 For the curious ones and all the blockchain fanatics: how to identify these shares on the blockchain explorer ... read on here:
 
 
-### primary listings
+### checking shares on TzKT
 
 If you are collecting pieces **swapped by their artist (=primary market)** you can check if a "split" goes towards a donation wallet by looking at tezos blockchain explorer.
 
@@ -65,7 +87,7 @@ and here we are! under "amount" you can see how many shares go towards which add
 
 **ATTENTION: for secondary listings** the "parameters" in the storage tab will only give you the shares of **secondary royalities** 
 
-IT IS NOT POSSIBLE TO DONATE THE FULL REVENUE ON SECONDARY LISTINGS VIA ADVANCED LISTINGS!
+
 
 ![03](https://user-images.githubusercontent.com/97635650/218350856-d1743d75-c77d-40cc-b565-39db3dd5b2bd.PNG)
 
@@ -74,24 +96,6 @@ in the second one 8770 shares go towards the donation address and 980 shares go 
 ![03 2](https://user-images.githubusercontent.com/97635650/218350819-b6522a54-ebd2-4359-bd9e-c6d3faa3ff19.PNG)
 
 
-### secondray listings
 
-if you are collecting on **secondary market (= swaps that have been done by a collector, not the NFTs creator), ythere is currently no way of setting advanced listings: The revenue will go towards the wallet that has listed the token. 
-
-However, The artist can set a % of secondary royalities - these roxalities (usually between 10-25%) will go toward sthe addresses the artist defines upon mint. If an artist donates their royalities % to a donation address, it means that on every secondary trade, a % of the royalities will go towards the donation address the artist has defined while minting.
-
-Tokens that donate royalities, will get displayed with a banner stating the cause:
-
-![banner](https://user-images.githubusercontent.com/97635650/218900430-cef5c714-3013-4bb1-968a-8f3c642947ae.PNG)
-
-
-if you want to check the address(es) the donations go to, simply click on the "royalities %"
-
-![sec_01](https://user-images.githubusercontent.com/97635650/218901055-5f96476d-6dfc-4569-915b-f2170bbb3adb.PNG)
-
-
-a pop up will show you the addresses set for royalities
-
-![sec_02](https://user-images.githubusercontent.com/97635650/218901134-05988df1-c1c5-47e2-a4c8-6bc37decfe1e.PNG)
 
 
