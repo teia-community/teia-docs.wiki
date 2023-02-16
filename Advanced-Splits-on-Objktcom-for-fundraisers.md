@@ -9,6 +9,9 @@ Note that advanced listings are only possible on primary market.
 
 This is how it goes:
 
+![listings guide gif by klick.dev](https://user-images.githubusercontent.com/97635650/219485699-9296ae81-e8c5-42b1-b70c-f0080aafd1b4.PNG)
+*(guide-gif by [Klick.dev](https://twitter.com/klickdotdev))*
+
 of course you need to be logged into the acc you want to swap from, then head over to the page of the token and to the "action" tab (1) and hit "advanced sale" (2)
 
 ![ob01](https://user-images.githubusercontent.com/97635650/194743600-a4ee2aa3-fde7-4890-a70e-7ad78fea8cd7.JPG)
