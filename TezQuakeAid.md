@@ -42,15 +42,15 @@ All donations towards the address quakeaid.tez will be collected in a multisig w
 
 Artist Guides:
 
--   **objkt.com:** How to mint a fundraiser piece on Objkt.com with a royalities split
+-   **objkt.com:** [How to mint a fundraiser piece on Objkt.com with a royalities split](https://medium.com/@cabline1/sending-fees-to-a-donation-wallet-9ed965b2778a)
     
--   [**objkt.com**](http://objkt.com)**:** [donating primary revenue with a "advanced listing"](https://docs.objkt.com/product/product-guides/token-buy-sell/advanced-sale)
+-   **objkt.com:** [donating primary revenue with a "advanced listing"](https://docs.objkt.com/product/product-guides/token-buy-sell/advanced-sale)
     
--   [**fxhash.xyz**](http://fxhash.xyz)  [How to set up a fundraiser drop on FxHash](https://twitter.com/fx_hash_/status/1623789296049168387?s=20)
+-   **fxhash.xyz** [How to set up a fundraiser drop on FxHash](https://twitter.com/fx_hash_/status/1623789296049168387?s=20)
     
--   [**teia.art**](http://teia.art)**:** [Minting a donation piece with a auto split contract](https://github.com/teia-community/teia-docs/wiki/Collab-contract-Guide#setting-up-a-contract-for-fundraisers)
+-   **teia.art** [Minting a donation piece with a auto split contract](https://github.com/teia-community/teia-docs/wiki/Collab-contract-Guide#setting-up-a-contract-for-fundraisers)
     
--   **versum.xyz:** Setting up splits on Versum
+-   **versum.xyz:** [Setting up splits on Versum](https://docs.versum.xyz/faq/minting/#how-can-i-share-the-proceeds-with-another-wallet-for-example-for-a-fundraiser)
     
 
 ### For Collectors
@@ -64,12 +64,12 @@ Artist Guides:
 
 Collector Guides:
 
--   **objkt.com:** Verfifying Splits on objkt.com
+-   **objkt.com:** [Verify Splits on objkt.com](https://github.com/teia-community/teia-docs/wiki/Advanced-Splits-on-Objktcom-for-fundraisers#check-the-splits-of-a-objktcom-listing-on-tzkt)
     
--   [**teia.art**](http://teia.art)**:** Verify splits of split contracts on Teia
+-   **teia.art:** [Verify splits of split contracts on Teia](https://github.com/teia-community/teia-docs/wiki/Collab-contract-Guide#how-to-verify-collab-contract-splits-with-tzkt)
     
 
-**Direct contributions** of XTZ.
+### Direct contributions of XTZ.
 
 Send XTZ only to the address [**KT1X1jyohFrZyDYWvCPXw9KvWxk2VDwxyg2g**](https://tzkt.io/KT1X1jyohFrZyDYWvCPXw9KvWxk2VDwxyg2g/operations/) or quakeaid.tez. Please don't send any NFTs to this address!
 
