@@ -50,9 +50,15 @@ going forward, more orgs and causes could be added to the fund/split. If you hav
 
 ### Transaction reports:
 
-- **Oct30**: [3.104,744424 tez withdrawn to Crypto4Charitys Offramping account](https://tzkt.io/oowQNdjVx8ARfcab1mDv2FytuwJH1zptQ7W7vwWbCthiBcFnZS5/11342028/0)
-- **Nov15**: [2.218,195114 tez withdrawn to Crypto4Charitys Offramping account](https://tzkt.io/opCT4Hp3Nsb61MEk1ieTWNaJk8ZYkELzfZ2An2mDsYUZq26i9QU/11342033/0)
-- **Nov23**: 5.322,939538 tez (fiat value pending) sent to ABC and CHRI in a 50/50 split in fiat. (ABC: Check is in process w/ recipient address confirmed, scheduled to arrive on Nov 29, CHRI: ACH transfer details confirmed, to process Nov 25 and arrive by Nov 30)
+
+- **transaction01: Oct30 2022**: [3.104,744424 tez withdrawn to Crypto4Charitys Offramping account](https://tzkt.io/oowQNdjVx8ARfcab1mDv2FytuwJH1zptQ7W7vwWbCthiBcFnZS5/11342028/0)
+
+- **Transaction 02: Nov15 2022**: [2.218,195114 tez withdrawn to Crypto4Charitys Offramping account](https://tzkt.io/opCT4Hp3Nsb61MEk1ieTWNaJk8ZYkELzfZ2An2mDsYUZq26i9QU/11342033/0)
+
+- **Update: Nov23**: 5.322,939538 tez in total from transaction 01 and 02 (fiat value pending) sent to ABC and CHRI in a 50/50 split in fiat. (ABC: recipient address confirmed, CHRI: ACH transfer details confirmed)
+
+- **transaction03: January 6th 2023:** [2377.782402 tez sent to Crypto4Charities Offramping account](https://tzkt.io/op1EjJkqrL6694oHV2hiz22CJqEzRmXAPwZhG62cXHdGoxHjpBp/11342041/3)
+
 
 
  
