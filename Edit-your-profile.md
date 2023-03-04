@@ -16,7 +16,7 @@ Add a username, description and choose an image for your profile pic:
 
 When you click Save Profile, your wallet will open so you can complete a transaction which saves the profile information. 
 
-![](https://i.ibb.co/bLZq7kk/1.png)
+
 
 
 ## Tezos Profiles (optional)
