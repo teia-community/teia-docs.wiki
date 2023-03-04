@@ -1,6 +1,7 @@
 ## Settings > Config
 
-To edit your profile use the **edit profile** option in the menu or go to: https://www.teia.art/config
+To edit your profile use the **edit profile** option in the menu or go to: https://www.teia.art/subjkt
+
 
 **IMPORTANT** _When configuring your username, please don't use any special characters or spaces. It's also case-sensitive, so we recommend ALL LOWERCASE_
 
@@ -8,9 +9,9 @@ To edit your profile use the **edit profile** option in the menu or go to: https
 
 
 ## Tezos Profiles (optional)
-[Tezos Profiles](https://tzprofiles.com/) is a web application where users can associate their public online identity based on social media profiles and self-attested information to their Tezos address. Tezos Profiles is an extra layer of verification, and it's not required to complete your profile information. It will only add icons confirming you control your Twitter account and wallet address.
+[Tezos Profiles](https://tzprofiles.com/) is a 3rd party web application where users can associate their public online identity based on social media profiles and self-attested information to their Tezos address. Tezos Profiles is an extra layer of verification, and it's not required to complete your profile information. It will only add icons confirming you control your Twitter account and wallet address.
 
-**IMPORTANT:** _Tezos Profiles transaction costs 0.3 tez, so avoid doing this if you are a fountain receiver (you only have 0.5 tez) or are low on funds_
+**IMPORTANT:** _Tezos Profiles transaction costs 0.3 tez, so avoid doing this now, if you are a fountain receiver (you only have 0.5 tez) or are low on funds.
 
 If Tezos Profiles seems too complicated, you can type your social media handles on your profile description and use your profile link (teia.art/yourusername) on your social media. This is a simple way to validate your identity.
 
