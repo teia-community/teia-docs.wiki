@@ -1,9 +1,15 @@
 ## Settings > Config
 
-To edit your profile use the **edit profile** option in the menu or go to: https://www.teia.art/subjkt
+To edit your profile, make sure you're synced with the wallet you want to change. Use the **edit profile** option in the menu or go to: https://www.teia.art/subjkt
 
+![](https://user-images.githubusercontent.com/6487972/222891286-6610bcdc-d99c-41cf-963e-c7c0c7fea7f8.jpg)
+![full menu showing](https://user-images.githubusercontent.com/6487972/222891317-3ad0e1ce-5c04-416c-9b46-78e42e980b6a.jpg)
+Add a username, description and choose an image for your profile pic:
+![profile page - fields highlighted](https://user-images.githubusercontent.com/6487972/222891328-88b309e9-d814-4d9a-8253-1f1f3a3fc3a9.jpg)
 
 **IMPORTANT** _When configuring your username, please don't use any special characters or spaces. It's also case-sensitive, so we recommend ALL LOWERCASE_
+
+When you click Save Profile, your wallet will open so you can complete a transaction which saves the profile information. 
 
 ![](https://i.ibb.co/bLZq7kk/1.png)
 
