@@ -8,9 +8,9 @@ Zines that are minted as NFTs
 
  ### The Tickle  
 
-expanding on artists through an ongoing magazine style PDF every Friday, minted on H=N/Teia as an objkt and also freely available to read. Already at issue 40, it started life as In The Tickle of Warhols Fruit and was one of the first. 
+expanding on artists through an ongoing magazine style PDF. Now monthly and in an extended format, The tickle came out every Friday during its first year. Minted on H=N/Teia as an objkt and also freely available to read. Already at issue 80, it started life as In The Tickle of Warhols Fruit and was one of the first. @wilyguys is the consistent factor in its production, with an occasional change of designer/co-contributors. 
 
-Also with twitter spaces most Tuesdays (meet the artist) and Thursdays (meet this issue’s artists)
+Also runs twitter spaces
 
 **https://teia.art/thetickle**
 
@@ -111,4 +111,4 @@ Twitch and web
 **https://tezos-artcast.xyz/**
 
 ### Tickle twitter spaces 
-Tuesday and Thursday, as above
+Usually at the release of each issue
