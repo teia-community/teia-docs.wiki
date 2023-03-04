@@ -1,11 +1,15 @@
 ## Settings > Config
 
+Your profile details are saved with the Subjkt contract. The Profile page is where you update these and it also links to the tzprofiles site so you can add that information.
+
 To edit your profile, make sure you've synced your wallet with teia. Use the **Profile** option in the menu or go to: https://www.teia.art/subjkt
-![full menu showing](https://user-images.githubusercontent.com/6487972/222892332-0c0bb0d0-6cb3-4418-a561-8a4a8bcdfe8c.jpg)
 
 ![](https://user-images.githubusercontent.com/6487972/222891286-6610bcdc-d99c-41cf-963e-c7c0c7fea7f8.jpg)
 
+![full menu showing](https://user-images.githubusercontent.com/6487972/222892332-0c0bb0d0-6cb3-4418-a561-8a4a8bcdfe8c.jpg)
+
 Add a username, description and choose an image for your profile pic:
+
 ![profile page - fields highlighted](https://user-images.githubusercontent.com/6487972/222891328-88b309e9-d814-4d9a-8253-1f1f3a3fc3a9.jpg)
 
 **IMPORTANT** _When configuring your username, please don't use any special characters or spaces. It's also case-sensitive, so we recommend ALL LOWERCASE_
