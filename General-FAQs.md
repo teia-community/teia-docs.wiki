@@ -18,7 +18,8 @@ We recommend mp4 (with a H.264 codec), although you can mint webm, mov, and ogv.
 The H.265 codec for mp4 is currently [not supported by many browsers](https://caniuse.com/?search=h265), we recommend using the widely compatible  H.264 codec or checking out [other codecs' browser compatibilities](https://caniuse.com/?search=video) before minting/swapping. 
 
 ## Are there any file-size limits for objkts I mint?
-Yes, currently (March 2022) the file size limit is 100MB. Some have noted problems uploading files above 80MB but this is not confirmed.
+Yes, currently (March 2023) the file size limit is 2 GB. 
+Please note that filze sizes above 80mb might lead to problems or delays displaying the pieces!
 
 ## I have an idea for a new feature or an improvement! Where can I submit it?
 The official way to submit features to the developers is on the [github issues](https://github.com/teia-community/teia-ui/issues). There is also the #feature-requests channel in the [Teia Discord](https://discord.gg/94mdtxcY).
@@ -35,7 +36,7 @@ Opensea announced in February 2021 that they will be working with Tezos. They ha
 
 **Rarible** - Yes, you can trade OBJKTs on Rarible. 
 
-## Can I sell my objktcom collection on teia (objktcom)?
+## Can I sell my objktcom collection on teia?
  
 If you minted a collection on objkt.com it will only be visible and tradeable on objkt.com since it uses a different minting contract than Teia and Teia is currently only indexing OBJKTs minted with the hicetnunc minting contract (on objkts these OBJKTs appear as the "hicetnunc" collection)
 
