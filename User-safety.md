@@ -60,6 +60,9 @@ example:
 
 >“You have violated copyrights and posted work partially copied from our studio concept, which was published in February 2021."
 
+![copyright](https://user-images.githubusercontent.com/97635650/225408322-0a3d449e-9a2b-4c82-bfe8-5a4ce8597bdb.JPG)
+
+
 many variations; some say ‘chief copyright officer from’ fx(hash) or objktdotcom or hicetnunc.   
 They will send you a link or file to show proof of your violation. 
 
