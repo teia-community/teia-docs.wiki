@@ -17,7 +17,6 @@ Add a username, description and choose an image for your profile pic. The profil
 
 ![profile page - fields highlighted](https://user-images.githubusercontent.com/6487972/222891328-88b309e9-d814-4d9a-8253-1f1f3a3fc3a9.jpg)
 
-**IMPORTANT** _When configuring your username, please don't use any special characters or spaces. It's also case-sensitive, so we recommend ALL LOWERCASE_
 
 When you click Save Profile, your wallet will open so you can complete a transaction which saves the profile information. 
 
