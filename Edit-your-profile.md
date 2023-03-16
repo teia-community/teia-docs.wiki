@@ -21,6 +21,7 @@ Add a username, description and choose an image for your profile pic. The profil
 When you click Save Profile, your wallet will open so you can complete a transaction which saves the profile information. 
 
 
+![profile and tzprofile copy](https://user-images.githubusercontent.com/6487972/225555404-8c9e635b-0492-4e90-bbcb-5fcc781eac4e.jpg)
 
 
 ## Tezos Profiles (optional)
@@ -31,7 +32,6 @@ When you click Save Profile, your wallet will open so you can complete a transac
 If Tezos Profiles seems too complicated, you can type your social media handles on your profile description and use your profile link (teia.art/yourusername) on your social media. This is a simple way to validate your identity.
 
 
-![](https://i.ibb.co/kyCv6ZT/2.png)
 
 ## Creating a Tezos Profile
 
