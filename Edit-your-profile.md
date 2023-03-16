@@ -1,5 +1,6 @@
 ## Settings > Config
 
+Profile information is useful in a number of ways. Most important, it can identify you to your potential collectors
 Your profile details are saved with the Subjkt contract. The Profile page is where you update these and it also links to the tzprofiles site so you can add that information.
 
 To edit your profile, make sure you've synced your wallet with teia. Click the menu icon or go to: https://www.teia.art/subjkt
