@@ -1,4 +1,4 @@
-Acessibility has always been one of Teia's core values: Our goal is to make Teia a safe and comfortable place for everyone. On the other hand, artistic freedom is extremely important for any artist platform, of course. While Teia wants to be a platform for all art forms, including ones that use flashing animations, sexual depictions and violence, we want to give the users the options to hide these kinds of contents that can cause harm and distress to some people. 
+Acessibility has always been one of Teia's core values: Our goal is to make Teia a safe and comfortable place for everyone. On the other hand, artistic freedom is extremely important for any artist platform, of course. While Teia wants to be a platform for all art forms, including ones that incorporate flashing animations, sexual depictions and violence, we want to give users the option to hide these kinds of content that can cause harm and distress to some people. 
 
 Here is what we came up with:
 
@@ -12,12 +12,12 @@ Here is what we came up with:
 
 ![tagging](https://user-images.githubusercontent.com/97635650/224802877-2fca7b52-0908-433d-b60d-8bd5d782c109.JPG)
 
-We are aware that blurring pieces in Teia's feeds and overview pages reduces the visibility of said pieces and we will try to counter this by offering dedicated NSFW/PHOTOSENSITIVE feeds, dedicated shill channels on discord and we will keep on looking for more ways to promote them
+We are aware that blurring pieces in Teia's feeds and overview pages reduces the visibility of said pieces and we will try to counter this by offering dedicated NSFW/PHOTOSENSITIVE feeds, dedicated shill channels on discord and we will keep on looking for more ways to promote them.
 
 
 ## Accessibility Criteria
 
-- **NSFW (=Not Safe for work)** for our puposes means crass and very (!) sexual imagery and depictions of violence or gore, especially content that can be considered trauma-triggering. While of course these topics are an important part of the human experience and therefore important to artistic expression, we want to make sure that people who have experienced trauma can use Teia safely.
+- **NSFW (=Not Safe for work)** for our purposes means crass and very (!) sexual imagery and depictions of violence or gore, especially content that can be considered trauma-triggering. While of course these topics are an important part of the human experience and therefore important to artistic expression, we want to make sure that people who have experienced trauma can use Teia safely.
 - **PHOTOSENSITIVE** means artworks that that are rapidly flashing, high contrast with vibrant colouration, pieces with rhythmic or unsettling movement, and vibrating or undulating visuals. These types of animations can potentially cause pain, disorientation, injury, even death for those with conditions aggravated by certain visual stimuli. Conditions include Epilepsy, Migraine, Sensory Processing, Acquired or Traumatic Brain Injury (ABI/TBI), and Vertigo.
 
 ## Override Blurs For Profile Pages
