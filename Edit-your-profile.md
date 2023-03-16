@@ -13,6 +13,7 @@ To edit your profile, make sure you've synced your wallet with teia. Click the m
 Add a username, description and choose an image for your profile pic. The profile pic may take a few moments to show up. Because it shows with a circular crop, you may have to adjust your initial picture and add it again.
 
 **IMPORTANT** _When configuring your username, please don't use any special characters or spaces. It's also case-sensitive, so we recommend ALL LOWERCASE_
+
 ![profile page - fields highlighted](https://user-images.githubusercontent.com/6487972/222891328-88b309e9-d814-4d9a-8253-1f1f3a3fc3a9.jpg)
 
 **IMPORTANT** _When configuring your username, please don't use any special characters or spaces. It's also case-sensitive, so we recommend ALL LOWERCASE_
