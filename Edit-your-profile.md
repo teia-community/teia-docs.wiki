@@ -8,7 +8,7 @@ To edit your profile, make sure you've synced your wallet with teia. Click the m
 
 .. then click on the **Profile** option
 
-![full menu showing](https://user-images.githubusercontent.com/6487972/222892332-0c0bb0d0-6cb3-4418-a561-8a4a8bcdfe8c.jpg)
+![full menu showing - profile highlighted](https://user-images.githubusercontent.com/6487972/225549393-810d6ccb-e4b2-4aba-bdca-b38ec44a1b7d.jpg)
 
 Add a username, description and choose an image for your profile pic. The profile pic may take a few moments to show up. Because it shows with a circular crop, you may have to adjust your initial picture and add it again.
 
