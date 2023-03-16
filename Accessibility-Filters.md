@@ -28,7 +28,8 @@ Simply put "?yolo" at the end of your profile link like this: [https://teia.art/
 
 ![override](https://user-images.githubusercontent.com/97635650/224806562-0e2c6477-c752-422d-a6f0-c779943df213.JPG)
 
-##Discussion
+
+## Discussion
 
 Whenever artworks are removed or obscured from view there should be the ability to appeal and discuss the reasons a decision was applied. Censoring in any fashion is inexact, no matter how detailed the clarifications have been made. The mods in Teia are very aware of their power in these respects and attempt to discuss any cases that are tricky, both with this accessibility filtering and with copyright issues. The criteria for applying filters is in constant discussion. Some things are relatively easy, especially when laws dictate it - we don't tolerate the depiction or strong implication of underage sexual behaviour. This will result in an account ban, as will depictions of overt racism and bigotry. At the same time, we don't want to reject artists whose work is of a sexual nature, or delves into areas of violence, horror and dark elements of life.
 If you are creating work like this, you probably have some idea of when it might raise the eyebrows of moderators. We generally like to consider what a shoulder-surfer in a public space would think (bus, library, workplace, school for example).
