@@ -26,7 +26,7 @@ When you click Save Profile, your wallet will open so you can complete a transac
 
 
 ## Tezos Profiles (optional)
-[Tezos Profiles](https://tzprofiles.com/) is a 3rd party web application where users can associate their public online identity based on social media profiles and self-attested information to their Tezos address. Tezos Profiles is an extra layer of verification, and it's not required to complete your profile information. It will only add icons confirming you control your Twitter account and wallet address.
+[Tezos Profiles](https://tzprofiles.com/) is a 3rd party web application where users can associate their public online identity based on social media profiles and self-attested information to their Tezos address. Tezos Profiles is an extra layer of verification, and it's not required to complete your Teia profile information. It will only add icons confirming you control your Twitter account and wallet address.
 
 **IMPORTANT:** _Tezos Profiles transaction costs 0.3 tez, so avoid doing this now, if you are a fountain receiver (you only have 0.5 tez) or are low on funds.
 
@@ -38,6 +38,7 @@ If Tezos Profiles seems too complicated, you can type your social media handles 
 
 - To create a Tezos Profile, visit the [Tezos Profiles](https://tzprofiles.com/).
 - Connect your wallet (on mainnet). You will now be presented with available verifications that you can add to your Tezos Profile. Currently you can add verifications for twitter, discord and github accounts, for web domain and for an ethereum address. The more the better, but don't worry if you don't have all of these. Even the basic verification is useful and allows you to enter some information - username, description and 'logo' similar to the Teia profile), which will be used by other platforms.
+
 NOTE - don't forget that if you change any of these, you should consider updating your tez profile (and your teia one).
 
 <img width="758" alt="Screen Shot 2021-08-09 at 4 09 00 PM" src="https://user-images.githubusercontent.com/18144858/128767781-047401f6-3e99-4700-b5d4-079026bd30cb.png" />
