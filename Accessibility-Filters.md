@@ -2,7 +2,7 @@ Acessibility has always been one of Teia's core values: Our goal is to make Teia
 
 Here is what we came up with:
 
-- **While minting**, artists are asked to use the options for NSFW and Photosensitrive content properly. Per default, pieces classified as NSFW will be displayed with a blur filter applied, PHOTOSENSITIVE pieces additionally get dimmed to counter the flickering animation.
+- **While minting**, artists are asked to use the options for NSFW and Photosensitive content properly. Per default, pieces classified as NSFW will be displayed with a blur filter applied, PHOTOSENSITIVE pieces additionally get dimmed to counter the flickering animation.
 
 - Users can **turn the filtering of NSFW and/or PHOTOSENSITIVE on or off** in the user config page. These settings will be stored locally in your browser, so your browser will remember your choice.
 
@@ -27,3 +27,10 @@ For Artists whose main pages get heavily blurred by this policy, we implemented 
 Simply put "?yolo" at the end of your profile link like this: [https://teia.art/elbi?yolo](https://teia.art/elbi?yolo)
 
 ![override](https://user-images.githubusercontent.com/97635650/224806562-0e2c6477-c752-422d-a6f0-c779943df213.JPG)
+
+##Discussion
+
+Whenever artworks are removed or obscured from view there should be the ability to appeal and discuss the reasons a decision was applied. Censoring in any fashion is inexact, no matter how detailed the clarifications have been made. The mods in Teia are very aware of their power in these respects and attempt to discuss any cases that are tricky, both with this accessibility filtering and with copyright issues. The criteria for applying filters is in constant discussion. Some things are relatively easy, especially when laws dictate it - we don't tolerate the depiction or strong implication of underage sexual behaviour. This will result in an account ban, as will depictions of overt racism and bigotry. At the same time, we don't want to reject artists whose work is of a sexual nature, or delves into areas of violence, horror and dark elements of life.
+If you are creating work like this, you probably have some idea of when it might raise the eyebrows of moderators. We generally like to consider what a shoulder-surfer in a public space would think (bus, library, workplace, school for example).
+Some examples where we would apply filtering might include graphic depictions of violence with death, severe mutilation etc, especially if (but not constrained to) realistic. Overt displays of sexual acts and graphic depictions of genitals also may warrant filtering. Nudity itself is not considered nsfw.
+In the case of deciding on photosensitive filtering, we initially looked to 3rd party research that shows the various types of movement, flashing etc that can cause distress. This includes certain ranges of frequency of flashing along with movement of high contrast shapes - gifs and movies being the main types of works that would include these elements. 
