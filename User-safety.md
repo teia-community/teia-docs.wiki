@@ -123,6 +123,12 @@ example:
 
 ![ETH](https://user-images.githubusercontent.com/97635650/185809023-5f6c278c-a0af-462b-b4e1-90673a3df98e.jpg)
 
+or:
+
+here we can see a scammer posing as "wise" from the objktcom team. NOTE: user support on both teia and objktcomk only happens in discord channels and no community manager will approach you via dm!
+
+![imposter](https://user-images.githubusercontent.com/97635650/226062882-d3a1031c-eafe-42bb-81ca-2e5523a65672.png)
+
 
 or
 
