@@ -30,6 +30,7 @@
 
 ## Hicetnunc history/articles
 * [HEN Timeline](https://github.com/i3games/hen-timeline/blob/main/timeline.md) by [crcdng](https://twitter.com/crcdng)
+* [Hicathon Website](https://hicathon.xyz/) documenting the results of the 2021 hicathon
 * [Hic Et Nunc — the story, facts, suppositions and ideas (June 2021)](https://matheussiq8.medium.com/hic-et-nunc-the-story-facts-suppositions-and-ideas-june-2021-19927f9106ad) by Matheus Siqueira
 * [Hic Et Nunc NFTs](https://leonnicholls.medium.com/hic-et-nunc-nfts-61743765b2ac) by Leon Nicholls
 * [Inside Brazil’s DIY, eco-friendly NFT art marketplace](https://restofworld.org/2021/inside-brazils-diy-nft-art-marketplace/) by Claire L. Evans
