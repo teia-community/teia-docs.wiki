@@ -7,6 +7,7 @@
 * [Introducing Teia](https://xtz.news/nft-news/introducing-teia/) by Lee Evans
 * [Press Release for the Teia Launch](https://blog.teia.art/blog/teia-launch-press-release)
 * [Cross-platform NFT trading and fees](https://blog.teia.art/blog/cross-latform-trading-and-fees) by Aulerius
+* [Tezos Community Spotlight: Merchant Coppola](https://news.tezoscommons.org/tezos-community-spotlight-merchant-coppola-51e12792302c) by [Stu Elmes](https://medium.com/@TezosStu) (touching on Teia and decentralised community efforts)
 
 ***
 
