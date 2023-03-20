@@ -22,7 +22,8 @@ It might be useful to prepare a text file with all the information you will need
 
 ![sync button](https://i.ibb.co/25CWLk3/sync.png)
 
-![Beacon wallet popup (choose your wallet)](https://i.ibb.co/T8PZVbN/beacon.png)
+![beacon wallet popup](https://user-images.githubusercontent.com/6487972/226333131-7487d30a-a622-4e57-b037-1d442fe2597f.jpg)
+
 
 2. Approve the sync with your wallet.
 
@@ -48,6 +49,11 @@ Similarly, if your work flickers or strobes or is likely to cause photosensitive
 7. Click on "mint OBJKT". You will be prompted to approve the transaction in your wallet app.
 
 8. The user interface will tell you if the operation succeeded. Normally it will take from a few seconds to half a minute. If it takes longer than a couple of minutes, it may have failed. Your wallet messages may also alert you to whether the transaction failed. 
+
+![minting messages - waiting](https://user-images.githubusercontent.com/6487972/226333336-eb69412c-7770-41bb-af81-7b8e3acd58f6.jpg)
+![minting messages - preparing](https://user-images.githubusercontent.com/6487972/226333377-96101dff-fab5-47e7-89ae-6591e8a9c38d.jpg)
+![minting messages - successful](https://user-images.githubusercontent.com/6487972/226333390-05d57a1c-f9ed-47a0-8019-af58e2f976f6.jpg)
+
 
 9. You can check under the menu item Assets to see your new Objkt, or in your wallet to see if the minting was confirmed. 
 
