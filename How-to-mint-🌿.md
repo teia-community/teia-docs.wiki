@@ -23,9 +23,11 @@ _**Copyminting** is the act of taking another's work and minting it as your own.
 ![Beacon wallet popup (choose your wallet)](https://i.ibb.co/T8PZVbN/beacon.png)
 
 2. Approve the sync with your wallet.
-3. Click the "OBJKT (mint)" button in the hamburger drop-down menu.
-6. Fill out the information for your OBJKT. The number of editions is final; you can't add. Title, descriptions, tags, and royalties are also final. You can input the price of the OBJKT after the minting. You can upload display images/gifs depending on the media type. **The file size limit is currently 100MB**. 
-7. Click on Preview to see a preview of the mint. Double-check that the information for the mint is correct. If there is a mistake, click on the "back" link to change the information.
+3. Click the "Mint" link in the hamburger drop-down menu.
+4. Fill out the information for your OBJKT. Because all this information is stored on the tezos blockchain the number of editions you set is final; you can't add. Title, descriptions, tags, and royalties are also final. 
+You price the OBJKT (a Swap operation) after the minting. You can upload display images/gifs depending on the media type (eg for mpgs). 
+**The file size limit is currently 2GB**. 
+5. Click on Preview to see a preview of the mint. Double-check that the information for the mint is correct. If there is a mistake, click on the "back" link to change the information.
 8. Click on "mint OBJKT". You will be prompted to approve the transaction in your wallet app.
 9. Check in your wallet if the minting was confirmed. Times vary for how long the confirmation should take, but it usually takes a couple of minutes.
 10. Based on the number of editions you minted, you will see the new “OBJKTS” in your tezos wallet. These newly minted OBJKTs now belong to you.
