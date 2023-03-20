@@ -22,7 +22,7 @@ Please fill out this google form:
 ### ⛲ Volunteering as a Sponsor
 If you make some sales and would like to support other new artists you can send XTZ donations to the [fountain multisig address](https://github.com/teia-community/teia-docs/wiki/Teia-Multisig-wallets) **KT1EsvmkijLKPQmcJMbjDeKRXdwky1LWvwpG**
 
-**Common wallet errors**
+## Common wallet errors
 
 _account doesn't exist error from tzkt.io_
 
