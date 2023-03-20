@@ -14,27 +14,48 @@ _**Copyminting** is the act of taking another's work and minting it as your own.
 ** If your account gets restricted check [how to unrestrict](https://objkt.com/asset/KT1XcFQv9EB2hoT484Cv58S2MvyMGX4C9TJq/1) it. **
 
 ## Step by step guide
+Minting is the operation of creating an NFT - at this point you define the quantity of the NFT and information about it such as title and description. Once created, you will choose the number you want to make available and a price - this is a Swap operation.
 
+It might be useful to prepare a text file with all the information you will need for minting - if the minting operation is interrupted you might lose what you typed in. OGs know from experience how frustrating it can be, especially if you wrote a classy and long description without saving a copy. 
 
-1. You should have already created a wallet (we recommend [Temple](https://templewallet.com/) or [Kukai](https://wallet.kukai.app/)). Click on “Sync". Your browser will show a pop-up asking you to sync with your wallet.
+1. You should have already created a wallet (we recommend [Temple](https://templewallet.com/) or [Kukai](https://wallet.kukai.app/)). The wallet needs to have enough funds to mint. Click on “Sync". Your browser will show a pop-up asking you to sync with your wallet.
 
 ![sync button](https://i.ibb.co/25CWLk3/sync.png)
 
 ![Beacon wallet popup (choose your wallet)](https://i.ibb.co/T8PZVbN/beacon.png)
 
 2. Approve the sync with your wallet.
+
 3. Click the "Mint" link in the hamburger drop-down menu.
-4. Fill out the information for your OBJKT. Because all this information is stored on the tezos blockchain the number of editions you set is final; you can't add. Title, descriptions, tags, and royalties are also final. 
-You price the OBJKT (a Swap operation) after the minting. You can upload display images/gifs depending on the media type (eg for mpgs). 
+
+![minting page ](https://user-images.githubusercontent.com/6487972/226319237-3702edd9-cf94-43ec-9115-d258cfb2ca50.jpg)
+
+4. Fill out the information for your OBJKT. Because all this information is stored on the tezos blockchain the edition size (quantity) you set is final; you can't add (although you can reduce by burning). 
+Title, descriptions, tags, and royalties are also final. You price the OBJKT (a Swap operation) after the minting. 
+You can upload display images/gifs depending on the media type (eg for mpgs). 
+
+You can also select a license (default is None (all rights reserved) and a language (default is English)
+
+If you are creating works that may be deemed nsfw, please check that box.
+Similarly, if your work flickers or strobes or is likely to cause photosensitive reactions, please check that box.
+
+5. Click Upload Objkt to upload a file from your device. Make sure you are uploading the correct file!
+ 
 **The file size limit is currently 2GB**. 
-5. Click on Preview to see a preview of the mint. Double-check that the information for the mint is correct. If there is a mistake, click on the "back" link to change the information.
-8. Click on "mint OBJKT". You will be prompted to approve the transaction in your wallet app.
-9. Check in your wallet if the minting was confirmed. Times vary for how long the confirmation should take, but it usually takes a couple of minutes.
-10. Based on the number of editions you minted, you will see the new “OBJKTS” in your tezos wallet. These newly minted OBJKTs now belong to you.
+
+6. Click on Submit to see a preview of the mint. Double-check that the information for the mint is correct. If there is a mistake, click on the "back" link to change the information.
+
+7. Click on "mint OBJKT". You will be prompted to approve the transaction in your wallet app.
+
+8. The user interface will tell you if the operation succeeded. Normally it will take from a few seconds to half a minute. If it takes longer than a couple of minutes, it may have failed. Your wallet messages may also alert you to whether the transaction failed. 
+
+9. You can check under the menu item Assets to see your new Objkt, or in your wallet to see if the minting was confirmed. 
+
+10. Based on the number of editions you minted, you can see the new “OBJKTS” in your tezos wallet. These newly minted OBJKTs now belong to you.
 
 **Important:** _At this point your OBJKT doesn’t have a price on it._ 
 
-Continue to [How to swap 🔃](https://github.com/teia-community/teia-docs/wiki/How-to-swap-🔃) to learn how to set prices for your OBJKTs.
+Continue to [How to swap 🔃](https://github.com/teia-community/teia-docs/wiki/How-to-swap-🔃) to learn how to set quantity for sale and prices for your OBJKTs.
 
 ***
 
