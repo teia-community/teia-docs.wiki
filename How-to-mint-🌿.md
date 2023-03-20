@@ -29,7 +29,7 @@ It might be useful to prepare a text file with all the information you will need
 
 3. Click the "Mint" link in the hamburger drop-down menu.
 
-![minting page ](https://user-images.githubusercontent.com/6487972/226319237-3702edd9-cf94-43ec-9115-d258cfb2ca50.jpg)
+![minting page white ](https://user-images.githubusercontent.com/6487972/226333939-3dc61a26-73a1-4b8a-b4b4-d164f530e719.jpg)
 
 4. Fill out the information for your OBJKT. Because all this information is stored on the tezos blockchain the edition size (quantity) you set is final; you can't add (although you can reduce by burning). 
 Title, descriptions, tags, and royalties are also final. You price the OBJKT (a Swap operation) after the minting. 
@@ -45,6 +45,8 @@ Similarly, if your work flickers or strobes or is likely to cause photosensitive
 **The file size limit is currently 2GB**. 
 
 6. Click on Submit to see a preview of the mint. Double-check that the information for the mint is correct. If there is a mistake, click on the "back" link to change the information.
+
+![preview page white](https://user-images.githubusercontent.com/6487972/226334023-6a724b24-26df-49e4-8154-cfe63cc8256c.jpg)
 
 7. Click on "mint OBJKT". You will be prompted to approve the transaction in your wallet app.
 
