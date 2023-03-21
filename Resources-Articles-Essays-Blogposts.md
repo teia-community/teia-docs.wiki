@@ -38,6 +38,7 @@
 * [Not Another JPEG](https://www.plummerfernandez.com/works/not-another-jpeg/) by M Plummer-Fernández
 * [hic et nunc and friends x VerticalCrypto](https://youtu.be/ybuT_aPU5Cg)
 * [On the Early Days of Hic Et Nunc - Tais Koshino and Michael Straeubig reflect on the moment when crypto art converged on Tezos](https://www.rightclicksave.com/article/on-the-early-days-of-hic-et-nunc) on rightclicksave.com
+* [Hicetnunc – Microfunding DAOS on Tezos](https://xtz.news/latest-tezos-news/hicetnunc-microfunding-daos-on-tezos/) by by [Lee Evans](https://xtz.news/author/lee-evans/) (early article about hicetnunc, when it was intended to be a platform for e-sport funding)
 
 ### Henexploit/AMA
 * [The AMA recording](https://www.youtube.com/watch?v=8iGMIxTap7A) on youtube and [Full transcript](https://xandermerricks.medium.com/hicetnunc-ama-transcript-bc50538f83ba) by Xander Merricks
