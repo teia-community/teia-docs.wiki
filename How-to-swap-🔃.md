@@ -19,7 +19,7 @@ If you're considering pricing very low (0.01 tez for example) or free, consider 
 
 2. Click on Swap.
 
-![swap page](https://user-images.githubusercontent.com/6487972/227104496-5bf1eeae-6c8c-435a-9fdd-1994f47ca118.jpg)
+![swap page](https://user-images.githubusercontent.com/6487972/227106031-0c218413-b254-495e-8fbf-337cb5d74240.jpg)
 
 3. Input how many OBJKTs out of your edition that you want to set for sale. For example, If you have `10`, and you want to keep `1`, and sell `9`, then input `9`. If you want to sell all of them, input `10`.
 
@@ -28,6 +28,10 @@ If you're considering pricing very low (0.01 tez for example) or free, consider 
 5. Click the "swap" button. You will be prompted to approve the transaction in your wallet app.
 
 6. The user interface will update you on the transaction or you can check in your wallet (look at 'activity' in Temple wallet). Once the transaction approves, your objkt/s are for sale to collectors. Go out and tell the twitter world...
+
+![swap - awaiting confirmation](https://user-images.githubusercontent.com/6487972/227106062-759e9f3d-0ac3-496e-a532-c98eb767913e.jpg)
+
+![swap - successful](https://user-images.githubusercontent.com/6487972/227106074-77f5ae29-3325-416f-b21f-5816ca39fa2c.jpg)
 
 ***
 
