@@ -42,13 +42,14 @@ You can use [hicdex](https://hicdex.com)
 
 ### How can I get notifications for when I sell something?
 
-You can use the [Telegram Notifier Bot](https://tzsnt.fr/) to get a notification every time something sells.
+You can use the Cryptonoises telegram bot [https://cryptonoises.com/] to get a notification every time something sells. We have Andrii Bakulin to thank for this very useful tool. Support him if you are able. https://twitter.com/cryptonoises
 
 
 ***
 
 
-**Important:** _When swapping, you send an amount of OBJKTs out of your wallet. They're being held in a Teia escrow wallet, ready to be transferred to the buyer, which is why they're no longer visible in your wallet. Once the blockchain transaction finishes, the OBJKT is available for purchase at the price set, and your wallet should indicate that you sent that amount of OBJKTs._
+**Important:** _When you swap objkts they are no longer in your wallet. You send those OBJKTs out of your wallet to be held in a Teia escrow wallet, ready to be transferred to the buyer, which is why they're no longer visible in your wallet. 
+Once the blockchain transaction finishes, the OBJKT is available for purchase at the price set, and your wallet should indicate that you sent that amount of OBJKTs._
 
 Proceed to [How to cancel ❌](https://github.com/teia-community/teia-docs/wiki/How-to-cancel-❌) to learn how to take your OBJKT off the market or change the price.
 ***
@@ -57,6 +58,11 @@ Proceed to [How to cancel ❌](https://github.com/teia-community/teia-docs/wiki/
 You might be trying to swap more editions than you minted, or your object is still for sale and you need to cancel it first.
 
 ***
+
+### Help, I get this message that 'something seemed to hang'. This can happen if the transaction was stopped for any reason. If the wallet app seems to close before finishing, try unsyncing and resyncing. Also, if you have multiple accounts, check that you are using the correct one for that account (if you change accounts you might need to reload the page so that the page is aware of the new account. 
+Finally, if you use a browser based popup wallet, it may be that its still waiting for a 'confirm'. The popup can get hidden behind the main window.
+
+![swap - something seemed to hang  ](https://user-images.githubusercontent.com/6487972/227117772-2522a3ea-ec95-4af6-a3fa-36dfaa2d1cb3.jpg)
 
 ### HELP! I keep getting the `BACKTRACKED` error and I'm using temple wallet! (`transaction likely to fail`)
 You will have to manually set max storage fees (it only charges the storage fee that was really used in the operation). 
