@@ -59,7 +59,8 @@ You might be trying to swap more editions than you minted, or your object is sti
 
 ***
 
-### Help, I get this message that 'something seemed to hang'. This can happen if the transaction was stopped for any reason. If the wallet app seems to close before finishing, try unsyncing and resyncing. Also, if you have multiple accounts, check that you are using the correct one for that account (if you change accounts you might need to reload the page so that the page is aware of the new account. 
+### Help, I get this message that 'something seemed to hang'. 
+This can happen if the transaction was stopped for any reason. If the wallet app seems to close before finishing, try unsyncing and resyncing. Also, if you have multiple accounts, check that you are using the correct one for that account (if you change accounts you might need to reload the page so that the page is aware of the new account. 
 Finally, if you use a browser based popup wallet, it may be that its still waiting for a 'confirm'. The popup can get hidden behind the main window.
 
 ![swap - something seemed to hang  ](https://user-images.githubusercontent.com/6487972/227117772-2522a3ea-ec95-4af6-a3fa-36dfaa2d1cb3.jpg)
