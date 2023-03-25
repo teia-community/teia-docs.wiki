@@ -35,8 +35,8 @@
 ### History of hic et nunc
 * [HEN Timeline](https://github.com/i3games/hen-timeline/blob/main/timeline.md) by [crcdng](https://twitter.com/crcdng)
 * [On the Early Days of Hic Et Nunc - Tais Koshino and Michael Straeubig reflect on the moment when crypto art converged on Tezos](https://www.rightclicksave.com/article/on-the-early-days-of-hic-et-nunc) on rightclicksave.com
-* [From Here and Now to Infinity and Beyond](https://www.fxhash.xyz/article/from-here-and-now-to-infinity-and-beyond) by [Michael Nicolaou](https://twitter.com/koh_tza) (Article on hicetnuncs history with some artist spotlights)
-* [Hic Et Nunc — the story, facts, suppositions and ideas (June 2021)](https://matheussiq8.medium.com/hic-et-nunc-the-story-facts-suppositions-and-ideas-june-2021-19927f9106ad) by Matheus Siqueira
+* [From Here and Now to Infinity and Beyond](https://www.fxhash.xyz/article/from-here-and-now-to-infinity-and-beyond) by [Michael Nicolaou](https://twitter.com/koh_tza)
+
 
 ### Historic Articles/Websites
 * [Hicathon Website](https://hicathon.xyz/) documenting the results of the 2021 hicathon
@@ -47,6 +47,7 @@
 * [Not Another JPEG](https://www.plummerfernandez.com/works/not-another-jpeg/) by M Plummer-Fernández
 
 ### Hen-exploit 
+* [Hic Et Nunc — the story, facts, suppositions and ideas (June 2021)](https://matheussiq8.medium.com/hic-et-nunc-the-story-facts-suppositions-and-ideas-june-2021-19927f9106ad) by Matheus Siqueira
 * [The AMA recording](https://www.youtube.com/watch?v=8iGMIxTap7A) on youtube and [Full transcript](https://xandermerricks.medium.com/hicetnunc-ama-transcript-bc50538f83ba) by Xander Merricks
 * [Summary of the AMA](https://docs.google.com/document/d/11OpPWgba8FWTYz8Lw9MhmlKoY1-zYXBjN0J_aHgsQHI/edit) by Matheus Squiera
 * [What can be exploited, will be exploited](https://objkt.com/asset/hicetnunc/156488) Objkt minted by the henexploiter disclosing the exploit
