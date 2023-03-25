@@ -30,18 +30,23 @@
 * [Documentation on Fees on the Tezos Blockchain](https://opentezos.com/tezos-basics/economics-and-rewards/) on OpenTezos.com
 ***
 
-## Hicetnunc history/articles
+## hicetnunc 
+
+### History of hic et nunc
 * [HEN Timeline](https://github.com/i3games/hen-timeline/blob/main/timeline.md) by [crcdng](https://twitter.com/crcdng)
-* [Hicathon Website](https://hicathon.xyz/) documenting the results of the 2021 hicathon
+* [On the Early Days of Hic Et Nunc - Tais Koshino and Michael Straeubig reflect on the moment when crypto art converged on Tezos](https://www.rightclicksave.com/article/on-the-early-days-of-hic-et-nunc) on rightclicksave.com
+* [From Here and Now to Infinity and Beyond](https://www.fxhash.xyz/article/from-here-and-now-to-infinity-and-beyond) by [Michael Nicolaou](https://twitter.com/koh_tza) (Article on hicetnuncs history with some artist spotlights)
 * [Hic Et Nunc — the story, facts, suppositions and ideas (June 2021)](https://matheussiq8.medium.com/hic-et-nunc-the-story-facts-suppositions-and-ideas-june-2021-19927f9106ad) by Matheus Siqueira
+
+### Historic Articles/Websites
+* [Hicathon Website](https://hicathon.xyz/) documenting the results of the 2021 hicathon
+* [Hicetnunc – Microfunding DAOS on Tezos](https://xtz.news/latest-tezos-news/hicetnunc-microfunding-daos-on-tezos/) by by [Lee Evans](https://xtz.news/author/lee-evans/) (early article about hicetnunc, when it was intended to be a platform for e-sport funding)
+* [hic et nunc and friends x VerticalCrypto](https://youtu.be/ybuT_aPU5Cg)
 * [Hic Et Nunc NFTs](https://leonnicholls.medium.com/hic-et-nunc-nfts-61743765b2ac) by Leon Nicholls
 * [Inside Brazil’s DIY, eco-friendly NFT art marketplace](https://restofworld.org/2021/inside-brazils-diy-nft-art-marketplace/) by Claire L. Evans
 * [Not Another JPEG](https://www.plummerfernandez.com/works/not-another-jpeg/) by M Plummer-Fernández
-* [hic et nunc and friends x VerticalCrypto](https://youtu.be/ybuT_aPU5Cg)
-* [On the Early Days of Hic Et Nunc - Tais Koshino and Michael Straeubig reflect on the moment when crypto art converged on Tezos](https://www.rightclicksave.com/article/on-the-early-days-of-hic-et-nunc) on rightclicksave.com
-* [Hicetnunc – Microfunding DAOS on Tezos](https://xtz.news/latest-tezos-news/hicetnunc-microfunding-daos-on-tezos/) by by [Lee Evans](https://xtz.news/author/lee-evans/) (early article about hicetnunc, when it was intended to be a platform for e-sport funding)
 
-### Henexploit/AMA
+### Hen-exploit 
 * [The AMA recording](https://www.youtube.com/watch?v=8iGMIxTap7A) on youtube and [Full transcript](https://xandermerricks.medium.com/hicetnunc-ama-transcript-bc50538f83ba) by Xander Merricks
 * [Summary of the AMA](https://docs.google.com/document/d/11OpPWgba8FWTYz8Lw9MhmlKoY1-zYXBjN0J_aHgsQHI/edit) by Matheus Squiera
 * [What can be exploited, will be exploited](https://objkt.com/asset/hicetnunc/156488) Objkt minted by the henexploiter disclosing the exploit
