@@ -9,17 +9,17 @@ _(from the [Teia Core Values Manifesto](https://github.com/teia-community/teia-d
 
 _(From [Wikipedia](https://en.wikipedia.org/wiki/Decentralized_autonomous_organization))_
 
-We want to be able to vote on pressing decisions transparently and on-chain. We believe that, together, we can create tools, applications and processes respecting the community’s needs and wishes and that we are all building the future of the Teia ecosystem together. The Goal is to hand over the governance of Teia to a set of DAO smartcontracts and registering Teia as an legal, non-profit entity that reflects is decentralised nature.
+We want to be able to vote on fundamental decisions transparently and on-chain. We believe that, together, we can create tools, applications and processes respecting the community’s needs and wishes and that we are all building the future of the Teia ecosystem together. The Goal is to hand over the governance of Teia to a set of DAO smartcontracts and registering Teia as an legal, non-profit entity that reflects is decentralised nature.
 
 The [fundamental principles that shape the community](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions#core-values) are the same as those for its governance: Inclusivity, Respect, Community/Solidarity, Decentralization, Simplicity, Accessibility, Sustainability and Creativity.
 
-Teia's DAO is currently under construction, a process in which the whole community is invited to participate. We anticipate a long development phase in order to respect the main points of the Manifesto, such as recognizing diversity and facilitating inclusion. We anticipate that once created, the Teia DAO will continue to morph and improve, in order to respect the evolution of the platform and all of the communities to be represented.
+Teia's final DAO setup is currently under construction, a process in which the whole community is invited to participate. We anticipate a long development phase in order to respect the main points of the Manifesto, such as recognizing diversity and facilitating inclusion. We anticipate that once created, the Teia DAO will continue to morph and improve, in order to respect the evolution of the platform and all of the communities to be represented.
 
 The decision-making process of TEIA is horizontal and will take into account the needs and policies decided by all the groups represented. These groups will also have some economic autonomy in decision-making. 
 
 ## Legal status: Non-profit LLC DAO
 
-The paperwork is completed (dec 2022) and in early 2023 Teia will officially be incorporated as a non-profit, limited liability corporation (LLC) on the Republic of Marshall islands (RMI) that [formely recognizes DAO governance](https://www.globenewswire.com/news-release/2022/02/15/2385589/0/en/The-Republic-of-the-Marshall-Islands-Formally-Recognizes-DAO-Incorporation.html) and digital ledger addresses as members. 
+Teia is incorporated as a non-profit, limited liability corporation (LLC) on the Republic of Marshall islands (RMI) that [formely recognizes DAO governance](https://www.globenewswire.com/news-release/2022/02/15/2385589/0/en/The-Republic-of-the-Marshall-Islands-Formally-Recognizes-DAO-Incorporation.html) and digital ledger addresses as members. 
 
 This means that Teias "owners" (=members) can be defined by Token ownership or assignemnt to a multisig address withou the need of members doing KYC (as long as they stay below 10% of voting power, which will be implemented on a smartcontract level)
 
@@ -30,13 +30,13 @@ Relevant legal texts (Marshall Islands law):
 * [LLC Act](https://www.google.com/url?q=https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/19/1990-93/LimitedLiabilityCompanyAct1990_2.pdf&sa=D&source=docs&ust=1672071429786540&usg=AOvVaw2tpz7VIluXJgiikzHW32Yv)
 * [Business Corporations Act  (pdf)](https://www.google.com/url?q=https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/1990/1990-0091/BusinessCorporationsAct1990_8.pdf&sa=D&source=docs&ust=1672071429786584&usg=AOvVaw042kKxetnvj5Ga9dSKpnbP)
 
-## Governance before the DAO is formed
+## Governance during the launch of the DAO contracts
 
 In the first phase, before the Teia DAO Tokens have been distributed, the ["Core Team Multisig"](https://github.com/teia-community/teia-docs/wiki/Teia-Multisig-wallets#man-multisig-core-team-multisig) will be the official owner of Teias legal entity.
 
 **During this initial phase, Teia will be governed in accordance [Teias Operational agreement v1.1](https://github.com/teia-community/teia-docs/wiki/Teia-Operating-Agreement-v1.1-(pre-DAO))** this document will be updated for the next Phase of Teias DAO launch.
 
-The Multisig consists of the at least 11 most active contributors to Teia and will be used to vote on trasnactions of Teias assets, changing membership status of the core team multisig and to manage the teia marketplace smart contracts - for example to change the [marketplace fee](https://github.com/teia-community/teia-docs/wiki/Marketplace-Fees) (with a quorum of 55% required to complete transactions). 
+The Multisig consists of around 20, but at least 11 addresses owned by very active contributors to Teia and will be used to vote on trasnactions of Teias assets, changing membership status of the core team multisig and to manage the teia marketplace smart contracts - for example to change the [marketplace fee](https://github.com/teia-community/teia-docs/wiki/Marketplace-Fees) (with a quorum of 55% required to complete transactions). 
 
 Take a look at the Multisig here:
 https://core-team-multisig.onrender.com/
@@ -58,13 +58,13 @@ Currently, all major proposals and questions are discussed at the [Teia Communit
 
 ### Teia DAO Token Distribution
 
-The Teia DAO Tokens will be distributet in 1-2 drops. 
+The Teia DAO Tokens will be distributet in two drops. 
 
-The main drop will be the first one and will happen as soon as we have incorporated as a legal entity and decided on a token distribution model. 
+The first drop will be the first one and will happen as soon as we have incorporated as a legal entity and decided on a token distribution model. 
 
 It will reward activity in the Teia/hicetnunc ecosystem mostly and hDAO posession to some extend. The next drops will use the remaining (including unclaimed ones) tokens and distribute those based on activity in the ecosystem only
 
-The Tokens wont be airdropped. Instead, there will be a website that lets community members claim the tokens based on the distribution model.
+The Tokens won't be airdropped. Instead, there will be a website that lets community members claim the tokens based on the distribution model.
 
 We are in the process of testing and discussing some possible distribution models with different rewarding calculations based on activity in the ecosystem.
 
