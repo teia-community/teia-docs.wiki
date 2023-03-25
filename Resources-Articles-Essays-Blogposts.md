@@ -15,6 +15,7 @@
 * [WAGMI: an awkward dance of art and crypto](https://hart-magazine.be/artikels/wagmi-an-awkward-dance-of-art-and-crypto) by Alexandra Crouwers
 * [NFT reading list](https://github.com/i3games/nft-reading-list) by [crcdng](https://twitter.com/crcdng)
 * [X-TALK: NFTs and the Metaverse]( https://www.youtube.com/watch?v=E6W1uGoFhAs) by [crcdng](https://twitter.com/crcdng) - Introduction to NFT on the Tezos ecosystem (April 2022)
+* [NFT Minting 101](https://medium.com/@despace.berlin/nft-minting-101-f8dd3acfe15a) by [crcdng](https://twitter.com/crcdng)
 ***
 
 ## Tech Articles
