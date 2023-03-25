@@ -30,7 +30,7 @@
 * [Documentation on Fees on the Tezos Blockchain](https://opentezos.com/tezos-basics/economics-and-rewards/) on OpenTezos.com
 ***
 
-## hicetnunc 
+## hic et nunc 
 
 ### History of hic et nunc
 * [HEN Timeline](https://github.com/i3games/hen-timeline/blob/main/timeline.md) by [crcdng](https://twitter.com/crcdng)
