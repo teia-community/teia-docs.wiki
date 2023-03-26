@@ -103,3 +103,13 @@ Here are three suggested options for setting up giveaways:
 - If you want to send giveaways to a number of wallet adresses, you can use [nftbikers giveaway tool](https://nftbiker.xyz/giveaway). You just have to put the adresses in the form and then it sends 1 edition from your wallet to all of the adresses.  
 
 - You could just swap editions for 0 tez or a little bit like 0.01 tez on teia directly. The advantage here is that it can be collected on teia and objktcom directly, but if people want they can grab more than 1 edition, sometimes resulting in hoarding of free pieces.
+
+## How are the files being stored? Can i be sure that the content of the OBJKTs wont disappear?
+
+We upload minted files to nftstorage (which uploads to IPFS+Filecoin) and also pin everything on 2 dedicated servers.
+
+As a reference, currently (April 2023), there are at 2,364,833 pins, totaling around 6TB of data for all of Hicetnunc+Teia OBJKTs.
+
+This setup should be fairly resilient; however, the more people who pin the files, the better their access and safety. You can use tools like NFTBikers' pinning tool to pin your collection or creations via a pinning service.
+
+Additionally, we highly recommend backing up your collection on your local hard drive. Should the file get unpinned and become inaccessible on IPFS for some reason, you can restore any IPFS file from a local copy of the same file. [[ClubNFT](https://app.clubnft.com/)](https://app.clubnft.com/) offers a great tool for artists and collectors to locally backup their collection!
