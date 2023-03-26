@@ -21,7 +21,7 @@ The H.265 codec for mp4 is currently [not supported by many browsers](https://ca
 Yes, currently (March 2023) the file size limit is 2 GB. 
 Please note that filze sizes above 80mb might lead to problems or delays displaying the pieces!
 
-## How are the files being stored? Can i be sure that the content of the OBJKTs wont disappear?
+## How are the files being stored? Can I be sure that the content of the OBJKTs won't disappear?
 
 We upload minted files to nftstorage (which uploads to IPFS+Filecoin) and also pin everything on 2 dedicated servers.
 
