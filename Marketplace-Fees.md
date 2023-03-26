@@ -7,14 +7,6 @@ For now, we rely on donations to fund the operations.
 you can see the proof of the 0% fees here
 https://tzkt.io/KT1PHubm9HtyQEJ4BBpMTVomq6mhbfNZ9z5w/storage/
 
-### collab contract swaps
-
-Update: since 14th of June 2022 contract swaps get swapped onto the Teia marketplace contract, too.
-Before that, collab swaps happened onto the hen v2 contract
-If you want to bring your old collab swaps onto the teia marketrplace contract, simply cancel and reswap them.
-
-
-
 ## In the future: marketplace fees
 
 In the future Swaps that carry value will be charged a fee which goes towards platform maintenance and web3 developments. The fee is paid by the buyer and deducted from the list price. You should factor this in when setting your prices. Free OBJKTs do not incur a maintenance fee.
