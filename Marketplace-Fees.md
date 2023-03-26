@@ -14,28 +14,6 @@ Before that, collab swaps happened onto the hen v2 contract
 If you want to bring your old collab swaps onto the teia marketrplace contract, simply cancel and reswap them.
 
 
-## infra cost donations
-
-The estimated expense to keep the platform running is $1,350USD per month, 
-plus some expected amounts for legal and registration costs.
-
-To find out more about the expected monthly and one time expenses that will help to keep Teia operational, take a look at the [Teia Notion finances](https://www.notion.so/Finances-c15bd7bcf7ec4a67af13d7e162dc39bb) section. Currently there are no allocations for wages for any Teia community individuals, at this stage everyone is volunteering their time and energy.
-
-To cover the infra costs (indexer, server etc) that are run by manitcor/teztools we ask the community for donations into the following wallet:
-
-[tz1Q7fCeswrECCZthfzx2joqkoTdyin8DDg8](https://tzkt.io/tz1Q7fCeswrECCZthfzx2joqkoTdyin8DDg8/operations/) (teiaescrow.tez)
-
-This wallet was set up by manitcor/Teztools to collect funds for their operations and the funds there will go into upkeeping costs. you can also donate NFTs to that wallet.
-
-The wallet above is a new, cold ledger wallet. Before, we asked for donations to this **hot temple wallet**: 
-
-[tz1VsAWHavM8PvJZpedLr5BWuveypGxSVJUf](https://tzkt.io/tz1VsAWHavM8PvJZpedLr5BWuveypGxSVJUf/operations/)
-
-This one is still owned by manitcor and will also be used for donations but the cold wallet is the preferred one.
-
-Check out the NFTs that have been donated to the wallet and are up for sale here :
-[https://objkt.com/profile/hereandnow-fund/owned](https://objkt.com/profile/hereandnow-fund/owned)
-You can also help by sharing and promoting the wallet and its secondary sales.
 
 ## In the future: marketplace fees
 
