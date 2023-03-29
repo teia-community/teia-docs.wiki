@@ -1,17 +1,17 @@
-## Currently: 0% fee 
+## Currently: 2.5% fee 
 
-Currently new swaps on Teia are carrying a 0% for the first phase of the Launch.
-This will soon change and we plan to setting the Marketplace fee to something around 2.5% to cover the maintance costs.
-For now, we rely on donations to fund the operations.
+Currently new swaps on Teia are carrying a 2.5% fee - as of 28 March 2023.
+The fees cover the maintenance costs for the non-profit Teia platform.
+We also accept donations to fund the operations.
 
-you can see the proof of the 0% fees here
+you can see the proof of the 2.5% fees here
 https://tzkt.io/KT1PHubm9HtyQEJ4BBpMTVomq6mhbfNZ9z5w/storage/
 
-## In the future: marketplace fees
+## The details: marketplace fees
 
 In the future Swaps that carry value will be charged a fee which goes towards platform maintenance and web3 developments. The fee is paid by the buyer and deducted from the list price. You should factor this in when setting your prices. Free OBJKTs do not incur a maintenance fee.
 
-For example, if fees are set to 2.5% if the price of an OBJKT is 10 tez, and royalties are 10%, then at the point of the swap, 0.25 tez is paid to the platform in fees, 1 tez is paid to the creator in royalties, and 8.75 tez is paid to the seller of the OBJKT.
+For example, when fees are set to 2.5% and the price of an OBJKT is 10 tez, and royalties are 10%, then at the point of the swap, 0.25 tez is paid to the platform in fees, 1 tez is paid to the creator in royalties, and 8.75 tez is paid to the seller of the OBJKT.
 
 
 
