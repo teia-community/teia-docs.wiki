@@ -23,7 +23,7 @@ Teia is incorporated as a non-profit, limited liability corporation (LLC) on the
 
 This means that Teias "owners" (=members) can be defined by Token ownership or assignemnt to a multisig address withou the need of members doing KYC (as long as they stay below 10% of voting power, which will be implemented on a smartcontract level)
 
-The DAO currentrly operates in accordance with [Version 1.2 of the Teia DAO Operations Agreement](https://github.com/teia-community/teia-docs/blob/main/DocumentArchive/Teia%20Operating%20Agreement%20v1.2_noDoxx.pdf)
+The DAO currentrly operates in accordance with [Version 1.2 of the Teia DAO Operating Agreement](https://github.com/teia-community/teia-docs/blob/main/DocumentArchive/Teia%20Operating%20Agreement%20v1.2_noDoxx.pdf)
 
 Relevant legal texts (Marshall Islands law):
 
@@ -36,7 +36,7 @@ Relevant legal texts (Marshall Islands law):
 
 In the first phase, before the Teia DAO Tokens have been distributed, the ["Core Team Multisig"](https://github.com/teia-community/teia-docs/wiki/Teia-Multisig-wallets#man-multisig-core-team-multisig) will be the official owner of Teias legal entity.
 
-**During this initial phase, Teia will be governed in accordance [Teias Operational agreement v1.2](https://github.com/teia-community/teia-docs/blob/main/DocumentArchive/Teia%20Operating%20Agreement%20v1.2_noDoxx.pdf)** this document will be updated for the next Phase of Teias DAO launch.
+**During this initial phase, Teia will be governed in accordance [Teias Operating Agreement v1.2](https://github.com/teia-community/teia-docs/blob/main/DocumentArchive/Teia%20Operating%20Agreement%20v1.2_noDoxx.pdf)** this document will be updated for the next Phase of Teias DAO launch.
 
 The Multisig consists of around 20, but at least 11 addresses owned by very active contributors to Teia and will be used to vote on trasnactions of Teias assets, changing membership status of the core team multisig and to manage the teia marketplace smart contracts - for example to change the [marketplace fee](https://github.com/teia-community/teia-docs/wiki/Marketplace-Fees) (with a quorum of 55% required to complete transactions). 
 
