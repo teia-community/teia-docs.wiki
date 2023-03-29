@@ -1,6 +1,7 @@
 **General**
 * [Home](https://github.com/teia-community/teia-docs/wiki)
 * [Core Values/Code of Conduct/Terms & Conditions](https://github.com/teia-community/teia-docs/wiki/Core-Values-Code-of-Conduct-Terms-and-Conditions)
+* [Governance on the Teia DAO](https://github.com/teia-community/teia-docs/wiki/Governance-on-Teia)
 * [User safety guide](https://github.com/teia-community/teia-docs/wiki/User-safety)
 * [Tools Made By the Community](https://github.com/teia-community/teia-docs/wiki/Tools-made-by-the-community)
 ---
@@ -48,7 +49,6 @@
 * [Resources (Articles/Essays/Blog Posts)](https://github.com/teia-community/teia-docs/wiki/Resources-Articles-Essays-Blogposts)
 * [list of Multisig Wallets used by Teia](https://github.com/teia-community/teia-docs/wiki/Teia-Multisig-wallets)
 * [List of trusted Teia/Hicetnunc mirrors](https://github.com/teia-community/teia-docs/wiki/Mirror-List)
-* [Governance on Teia](https://github.com/teia-community/teia-docs/wiki/Governance-on-Teia)
 * [IPFS Pinning](https://github.com/teia-community/teia-docs/wiki/IPFS-pinning)
 * [Tools Made By the Community](https://github.com/teia-community/teia-docs/wiki/Tools-made-by-the-community)
 
