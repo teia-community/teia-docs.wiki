@@ -21,9 +21,9 @@ The decision-making process of TEIA is horizontal and will take into account the
 
 Teia is incorporated as a non-profit, limited liability corporation (LLC) on the Republic of Marshall islands (RMI) that [formely recognizes DAO governance](https://www.globenewswire.com/news-release/2022/02/15/2385589/0/en/The-Republic-of-the-Marshall-Islands-Formally-Recognizes-DAO-Incorporation.html) and digital ledger addresses as members. 
 
-This means that Teias "owners" (=members) can be defined by Token ownership or assignemnt to a multisig address withou the need of members doing KYC (as long as they stay below 10% of voting power, which will be implemented on a smartcontract level)
+This means that Teias "owners" (=members) can be defined by Token ownership or assignemnt to a multisig address without the need of members doing KYC (as long as they stay below 10% of voting power, which will be implemented on a smartcontract level)
 
-The DAO currentrly operates in accordance with [Version 1.2 of the Teia DAO Operating Agreement](https://github.com/teia-community/teia-docs/blob/main/DocumentArchive/Teia%20Operating%20Agreement%20v1.2_noDoxx.pdf)
+The DAO currently operates under the [Version 1.2 of the Teia DAO Operating Agreement](https://github.com/teia-community/teia-docs/blob/main/DocumentArchive/Teia%20Operating%20Agreement%20v1.2_noDoxx.pdf)
 
 Relevant legal texts (Marshall Islands law):
 
@@ -34,14 +34,14 @@ Relevant legal texts (Marshall Islands law):
 
 ## Governance during the launch of the DAO contracts
 
-In the first phase, before the Teia DAO Tokens have been distributed, the ["Core Team Multisig"](https://github.com/teia-community/teia-docs/wiki/Teia-Multisig-wallets#man-multisig-core-team-multisig) will be the official owner of Teias legal entity.
-
-**During this initial phase, Teia will be governed in accordance [Teias Operating Agreement v1.2](https://github.com/teia-community/teia-docs/blob/main/DocumentArchive/Teia%20Operating%20Agreement%20v1.2_noDoxx.pdf)** this document will be updated for the next Phase of Teias DAO launch.
-
-The Multisig consists of around 20, but at least 11 addresses owned by very active contributors to Teia and will be used to vote on trasnactions of Teias assets, changing membership status of the core team multisig and to manage the teia marketplace smart contracts - for example to change the [marketplace fee](https://github.com/teia-community/teia-docs/wiki/Marketplace-Fees) (with a quorum of 55% required to complete transactions). 
+**During this initial phase, Teia will be operating under the [Teia Operating Agreement v1.2](https://github.com/teia-community/teia-docs/blob/main/DocumentArchive/Teia%20Operating%20Agreement%20v1.2_noDoxx.pdf)** this document will be updated for the next Phases of Teias DAO launch.
 
 Take a look at the Multisig here:
 https://core-team-multisig.onrender.com/
+
+In the first phase, before the Teia DAO Tokens have been distributed, the ["Core Team Multisig"](https://github.com/teia-community/teia-docs/wiki/Teia-Multisig-wallets#man-multisig-core-team-multisig) will be the official owner of Teias legal entity.
+
+The Multisig consists of around 20, but at least 11 addresses owned by very active contributors to Teia and will be used to vote on trasnactions of Teias assets, changing membership status of the core team multisig and to manage the teia marketplace smart contracts - for example to change the [marketplace fee](https://github.com/teia-community/teia-docs/wiki/Marketplace-Fees) (with a quorum of 55% required to complete transactions). 
 
 Tezos wallets can be proposed to be added or removed from that multisig via a majority vote of at least 55% among the multisig members. Added wallet addresses need to accept the addition and can also leave the multisig without a vote.
 
@@ -52,7 +52,7 @@ The intermediate ways how community wide consensus is formed are via discussions
 
 Votes cast with the teia vote tool are recorded on the blockchain, and a script tallies and displays the votes on the website after the voting period ends. These results can be independently verified by the voters using the unchangeable blockchain data. 
 
-Currently, all major proposals and questions are discussed at the [Teia Community Discord Server](https://discord.gg/bXyTPRx2) and the [Community Discourse Forum](https://discourse.hencommunity.quest/) before being put up for a vote. Whoever wants to submit a proposal can access the TEIA Discord Channel where the proposal will be discussed by the entire community and taken to vote. 
+Currently, all major proposals and questions are discussed at the [Teia Community Discord Server](https://discord.gg/bXyTPRx2) and the [Community Discourse Forum](https://discourse.hencommunity.quest/) before being put up for a vote. Whoever wants to submit a proposal can access the TEIA Discord Channel where the proposal will be discussed by the entire community and taken to vote. A better solution for a proposal agora is on the roadmap, but we will focus on setting up the general structures and smartcontracts first.
 
 ![teiavote](https://user-images.githubusercontent.com/97635650/159079191-a87b08dd-7b13-4efc-8df5-3710d651bc22.png)
 
