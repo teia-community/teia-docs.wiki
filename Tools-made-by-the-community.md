@@ -134,6 +134,7 @@ This can be combined with Hic et Nunc API CDK to fetch and generate thumbs from 
 * [hicdex](https://hicdex.com/) a blockchain indexer and GraphQL API for hicetnunc by [marchingsquare](https://twitter.com/marchingsquare) **Teia swaps not supported!**
 
 ## Misc
+* [ClubNFT backup Tool](https://app.clubnft.com/) - Save the content of all your NFTs on your own harddrive for free. If any of the files get unpinned from IPFS, they can be restored from your backup. [Learn more about how it works here](https://youtu.be/WSs3BhxOo68)
 
 * [Barter Tool](https://barter.nftbiker.xyz/) by [NFTBiker](https://twitter.com/NFTBiker) and [jagracar](https://twitter.com/jagracar) trade NFTs with other NFTs trustlessly.
 
