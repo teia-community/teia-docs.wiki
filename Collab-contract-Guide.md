@@ -18,7 +18,7 @@ Referring to ktorns video, we call the manager or lead collaborator Alice, and t
 
 1)	To begin the setup as contract manager, sync wallet with teia.art then click on Collaborate on the menu.
 2)	There are two tabs – Manage, for dealing with existing collabs, and Create, for creating new. Go to the Create tab.
-3)	Add the Core Collaborators by adding their addresses in. Use the ‘add another collaborator’ link to add each 
+3)	Add the Core Collaborators by adding their addresses in. Use the ‘add another collaborator’ link to add each. The collaboration contract supports upwards of 108 collaborators
 4)	Set up the Shares, eg 2 collaborators who share equally, you can add equal numbers in the Shares field. Ytorn recommends treating shares as percentages. NOTE that shares cannot be changed after they have been committed.
 5)	Click Next and you will see Beneficiaries. This is where you can add charity donations to the contract. (You can skip this with the Skip button)
 6)	Add beneficiaries by adding their wallet address or choose from a project on the list of known projects. You can add multiple.
