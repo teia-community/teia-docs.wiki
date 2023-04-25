@@ -202,7 +202,7 @@ We do not condone harassment or abuse against any member in any community enviro
 
 ## Reporting Guidelines
 
-If you are subject to or witness unacceptable behavior, or have any other concerns, please notify a community organizer as soon as possible either via the [report form](https://docs.google.com/forms/u/3/d/e/1FAIpQLSeuBmNJjTiROSbHXXiQ5e-ia6fFywHKZ7Dj4-7sZtyltGY3yA/viewform), the [discord](https://discord.gg/6yjT7qX8) channel #report or a mail to "teia.community.art@gmail.com" 
+If you are subject to or witness unacceptable behavior, or have any other concerns, please notify a community organizer as soon as possible either via the [report form](https://docs.google.com/forms/u/3/d/e/1FAIpQLSeuBmNJjTiROSbHXXiQ5e-ia6fFywHKZ7Dj4-7sZtyltGY3yA/viewform), the [discord](https://discord.gg/6yjT7qX8) channel #report or a mail to "info@teia.art" 
 
 For reporting copymints, please use the discord channel #report-copyminters or the above mentioned mail address (If you report accounts via mail, please make sure to include: The full long form tezos address of the reported account, and evidence of unacceptable behavior.)
 
