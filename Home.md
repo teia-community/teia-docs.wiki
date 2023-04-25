@@ -16,7 +16,7 @@ the sum of our members.
 - [teia.art (Main Page)](https://teia.art)
 - [The Teia Blog](https://blog.teia.art)
 - [Teia Community Discord Server](https://discord.gg/fmNTjfBdyV)
-- Get in touch via Mail: [info@teia.art](info@teia.art)
+- Get in touch via Mail: [info@teia.art](mailto:info@teia.art)
 - You can [Sign up at Teias own Mastodon Instance here](https://mastodon.teia.art/home) and [follow Teias Mastodon account](https://mastodon.teia.art/@TeiaCommunity)
 - [Discourse Forum](https://discourse.teia.art/)
 - [Teia Vote](https://vote.teia.art/)
