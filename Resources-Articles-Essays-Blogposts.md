@@ -37,6 +37,7 @@
 * [HEN Timeline](https://github.com/i3games/hen-timeline/blob/main/timeline.md) by [crcdng](https://twitter.com/crcdng)
 * [On the Early Days of Hic Et Nunc - Tais Koshino and Michael Straeubig reflect on the moment when crypto art converged on Tezos](https://www.rightclicksave.com/article/on-the-early-days-of-hic-et-nunc) on rightclicksave.com
 * [From Here and Now to Infinity and Beyond](https://www.fxhash.xyz/article/from-here-and-now-to-infinity-and-beyond) by [Michael Nicolaou](https://twitter.com/koh_tza)
+* [Hicathon Summary Video](https://drive.google.com/file/d/1Z3ORaJAORHIgtiY7Dl1xcDgwkQMoQAVK/view) by Cryptemes
 
 
 ### Historic Articles/Websites
