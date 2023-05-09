@@ -32,7 +32,7 @@ Relevant legal texts (Marshall Islands law):
 * [LLC Act](https://www.google.com/url?q=https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/19/1990-93/LimitedLiabilityCompanyAct1990_2.pdf&sa=D&source=docs&ust=1672071429786540&usg=AOvVaw2tpz7VIluXJgiikzHW32Yv)
 * [Business Corporations Act  (pdf)](https://www.google.com/url?q=https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/1990/1990-0091/BusinessCorporationsAct1990_8.pdf&sa=D&source=docs&ust=1672071429786584&usg=AOvVaw042kKxetnvj5Ga9dSKpnbP)
 
-## Phas01: Proto DAo governed by a multisig
+## Phas01: Proto DAO governed by a multisig (we are here currently)
 
 **During this initial phase, Teia will be operating under the [Teia Operating Agreement v1.2](https://github.com/teia-community/teia-docs/blob/main/DocumentArchive/Teia%20Operating%20Agreement%20v1.2_noDoxx.pdf)** this document will be updated for the next Phases of Teias DAO launch.
 
@@ -61,11 +61,11 @@ Currently, all major proposals and questions are discussed at the [Teia Communit
 After the Teia DAO Tokens have been distributed, we can start to vote with the DAO smart contracts (details see below).
 During the beta phase, the core team multisig will still be legally responsible and in charge so the DAO contracts can be used and tested without the risk of exploits and smart contract issues. Token votes by the DAO members will still be used to form decisions.
 
-## Phase03 Full DAo Launch
+## Phase03 Full DAO Launch
 
 After Phase02 we will adjust the operating agreement so that the DAO contracts will define the governance on chain and via DAO votes. 
 
-DAO proposals can be set up by any DAO member and will be voted on by the DAO. DAO proposals in the current setup can only have a Yes/No option
+DAO proposals can be set up by any DAO member and will be voted on by the DAO. DAO proposals in the current setup can only have a Yes/No option.
 
 (TBC)
 
@@ -74,7 +74,7 @@ DAO proposals can be set up by any DAO member and will be voted on by the DAO. D
 
 
 
-## Building towards the actual DAO
+## Building towards Phase02 and Phase03
 
 ### Teia DAO Token Distribution
 
