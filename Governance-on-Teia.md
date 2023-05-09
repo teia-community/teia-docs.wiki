@@ -32,7 +32,7 @@ Relevant legal texts (Marshall Islands law):
 * [LLC Act](https://www.google.com/url?q=https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/19/1990-93/LimitedLiabilityCompanyAct1990_2.pdf&sa=D&source=docs&ust=1672071429786540&usg=AOvVaw2tpz7VIluXJgiikzHW32Yv)
 * [Business Corporations Act  (pdf)](https://www.google.com/url?q=https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/1990/1990-0091/BusinessCorporationsAct1990_8.pdf&sa=D&source=docs&ust=1672071429786584&usg=AOvVaw042kKxetnvj5Ga9dSKpnbP)
 
-## Governance during the launch of the DAO contracts
+## Phas01: Proto DAo governed by a multisig
 
 **During this initial phase, Teia will be operating under the [Teia Operating Agreement v1.2](https://github.com/teia-community/teia-docs/blob/main/DocumentArchive/Teia%20Operating%20Agreement%20v1.2_noDoxx.pdf)** this document will be updated for the next Phases of Teias DAO launch.
 
@@ -54,7 +54,25 @@ Votes cast with the teia vote tool are recorded on the blockchain, and a script 
 
 Currently, all major proposals and questions are discussed at the [Teia Community Discord Server](https://discord.gg/bXyTPRx2) and the [Community Discourse Forum](https://discourse.hencommunity.quest/) before being put up for a vote. Whoever wants to submit a proposal can access the TEIA Discord Channel where the proposal will be discussed by the entire community and taken to vote. A better solution for a proposal agora is on the roadmap, but we will focus on setting up the general structures and smartcontracts first.
 
-![teiavote](https://user-images.githubusercontent.com/97635650/159079191-a87b08dd-7b13-4efc-8df5-3710d651bc22.png)
+![ProtoDAO structure and procedure](https://github.com/teia-community/teia-docs/assets/97635650/6e991a86-16e0-417f-ab8d-442b69059e74)
+
+## Phase02 DAO beta
+
+After the Teia DAO Tokens have been distributed, we can start to vote with the DAO smart contracts (details see below).
+During the beta phase, the core team multisig will still be legally responsible and in charge so the DAO contracts can be used and tested without the risk of exploits and smart contract issues. Token votes by the DAO members will still be used to form decisions.
+
+## Phase03 Full DAo Launch
+
+After Phase02 we will adjust the operating agreement so that the DAO contracts will define the governance on chain and via DAO votes. 
+
+DAO proposals can be set up by any DAO member and will be voted on by the DAO. DAO proposals in the current setup can only have a Yes/No option
+
+(TBC)
+
+![DAO_Structure](https://github.com/teia-community/teia-docs/assets/97635650/2e2fdcd1-8a13-4d3f-9c7b-087742e868d6)
+![DAOVote](https://github.com/teia-community/teia-docs/assets/97635650/8c3c5c67-a5fb-46c9-819f-5569acd79c44)
+
+
 
 ## Building towards the actual DAO
 
