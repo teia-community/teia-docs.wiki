@@ -62,13 +62,17 @@ Currently, all major proposals and questions are discussed at the [Teia Communit
 After the Teia DAO Tokens have been distributed, we can start to vote with the DAO smart contracts (details see below).
 During the beta phase, the core team multisig will still be legally responsible and in charge so the DAO contracts can be used and tested without the risk of exploits and smart contract issues. Token votes by the DAO members will still be used to form decisions.
 
+so: legally, the core team from phase01 will still be in place, until at least phase03, at which point the DAO can propose changes to the core team if needed.
+
 ## Phase03 Full DAO Launch
 
-After Phase02 we will adjust the operating agreement so that the DAO contracts will define the governance on chain and via DAO votes. 
+After Phase02 we will adjust the operating agreement so that the DAO contracts will define the governance on chain and via DAO votes. DAO proposals can be set up by any DAO member and will be voted on by the DAO. DAO proposals in the current setup can only have a Yes/No option.
 
-DAO proposals can be set up by any DAO member and will be voted on by the DAO. DAO proposals in the current setup can only have a Yes/No option.
+The core team multsig will no longer be the owner of the DAO, which will then be the DAO members. The core team will be responsible for the DAO treasury as well as doing day-to-day executive decisions, since DAO proposals and voting will not be feasible for smaller decisions. For now, we plan to start into phase03 with the same core team like in phase 01+02 and let the DAO decide on approving or changing the core team.
 
-(TBC)
+DAO proposals are mostly intended to define roadmaps/general direc tions the LLC should take and also montiroring the core team in their operational work and executive decisionmaking. of Course the DAO is free to change this setup via DAO proposals 
+
+(this section about phase03 is not completed yet and still under construction)
 
 ![DAO_Structure](https://github.com/teia-community/teia-docs/assets/97635650/2e2fdcd1-8a13-4d3f-9c7b-087742e868d6)
 ![DAOVote](https://github.com/teia-community/teia-docs/assets/97635650/8c3c5c67-a5fb-46c9-819f-5569acd79c44)
@@ -111,10 +115,12 @@ Our mission to reach true decentralization and equity includes a community-decid
 included in governance. We understand that now is the time to take a novel, genuine approach to equitable governance and acknowledging the needs of our most underrepresented communities in a concrete way. 
 
 There will be a % of overall voting powers for so called "representatives" that are appointed to represent certain subcommunities and regions.
-However, in order to make this work, these groups need to form and discuss the way forward. Until then the representative roles are written into the contracts but wont be used until there is a working system for this in place.
+However, in order to make this work, there needs to be a solid structure/procedure for the rep setup in place, this is currently being worked on by the reporesentatives working group
 
 Leaders within these groups are being nominated by the community and [will 
 be included in the weaving of the new Teia DAO](https://github.com/teia-community/teia-docs/wiki/Governance-on-Teia#representatives-contract).
+
+
 
 ## Open Questions and Tasks for the DAO implementation
 
@@ -186,6 +192,8 @@ in order to secure equity and representation, we aim to add a % of the total vot
 
 It's a modified multisig where each user is assigned to a given "community". A given community can only have one representative. This contract has an on-chain view that can tell the DAO contract if a given wallet can vote as a representative. If the wallet is not part of the Teia representatives contract, it will not be able to vote as representative in the DAO. 
 Representatives votes are associated to the "community" and not the representative wallet. That prevents that if a community changes their representative during the voting period of a given proposal, there cannot be 2 votes from that community.
+
+Current suggestion to prevent individual reps from getting too much voting power in the case of low voting activity within the reps multisig: For a rep setup with 20 communities/regions in the multisig, every representative's vote could be at most 1.5% of the total votes. If 3 representatives vote, their votes will count as 4.5%. If 20 representatives vote, their total vote will be the maximum representatives' vote: 30%.
 
 ### DAO governance contract:
 
