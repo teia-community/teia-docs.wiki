@@ -7,7 +7,7 @@ Your OBJKTs are uploaded to The Interplanetary File System, or [IPFS](https://ww
 
 According to IPFS, "_IPFS has a fairly aggressive caching mechanism that will keep an object local for a short time after you perform any IPFS operation on it, but these objects may get garbage-collected regularly. To prevent that garbage collection, simply pin the CID you care about_". —[source](https://docs.ipfs.io/how-to/pin-files/)
 
-## Does H=N pin my OBJKTs for me?
+## Does Teia pin my OBJKTs for me?
 
 Metadata & OBJKT files are uploaded with Infura [(see github code here)](https://github.com/teia-community/teia-ui/blob/main/src/data/ipfs.js#L12), Infura automatically pins the data [(source)](https://infura.io/docs/ipfs#section/Getting-started/Add-a-file), then they're downloaded from ipfs.io, cloudflare or pinata public gateways [(see github code here)](https://github.com/teia-community/teia-ui/blob/main/src/pages/objkt-display/tabs/info.js#L11).
 
