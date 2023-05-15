@@ -68,9 +68,11 @@ so: legally, the core team from phase01 will still be in place, until at least p
 
 After Phase02 we will adjust the operating agreement so that the DAO contracts will define the governance on chain and via DAO votes. DAO proposals can be set up by any DAO member and will be voted on by the DAO. DAO proposals in the current setup can only have a Yes/No option.
 
-The core team multsig will no longer be the owner of the DAO, which will then be the DAO members. The core team will be responsible for the DAO treasury as well as doing day-to-day executive decisions, since DAO proposals and voting will not be feasible for smaller decisions. For now, we plan to start into phase03 with the same core team like in phase 01+02 and let the DAO decide on approving or changing the core team.
+The core team multsig will no longer be the owner of the DAO, which will then be the DAO members. The core team will be responsible for day-to-day executive decisions, since DAO proposals and voting will not be feasible for smaller decisions. The core team will also be responsible for the LLCs operations and HR and will be able to represent Teia legally i.e. for paper work and propose community votes as well as the budget for operations.
 
-DAO proposals are mostly intended to define roadmaps/general direc tions the LLC should take and also montiroring the core team in their operational work and executive decisionmaking. of Course the DAO is free to change this setup via DAO proposals 
+For now, we plan to start into phase03 with the same core team like in phase 01+02 and let the DAO decide on approving or changing the core team.
+
+DAO proposals are mostly intended to define roadmaps/general directions the LLC should take and also montiroring the core team in their operational work and executive decisionmaking. of Course the DAO is free to change this setup via DAO proposals 
 
 (this section about phase03 is not completed yet and still under construction)
 
@@ -114,12 +116,17 @@ There is also a (outdated) [working doc on the tokenomics](https://docs.google.c
 Our mission to reach true decentralization and equity includes a community-decided allotment to guarantee marginalized communities are 
 included in governance. We understand that now is the time to take a novel, genuine approach to equitable governance and acknowledging the needs of our most underrepresented communities in a concrete way. 
 
-There will be a % of overall voting powers for so called "representatives" that are appointed to represent certain subcommunities and regions.
+There will be a % (currently suggested 30%) of overall voting powers for so called "representatives" that are appointed to represent certain subcommunities and regions.
+
+Discussions are currently ongoing if we should allow core team members into a representative role or not. As things stand, it looks like a few reps might indeed be part of the core team but this might be revisited in the future as DAO evolves.
+
 However, in order to make this work, there needs to be a solid structure/procedure for the rep setup in place, this is currently being worked on by the reporesentatives working group
+
+
+
 
 Leaders within these groups are being nominated by the community and [will 
 be included in the weaving of the new Teia DAO](https://github.com/teia-community/teia-docs/wiki/Governance-on-Teia#representatives-contract).
-
 
 
 ## Open Questions and Tasks for the DAO implementation
