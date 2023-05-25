@@ -21,37 +21,37 @@ there is also a dedicated voting tool for the core team here: https://core-team-
 
 ## BabyCommando
 
-BabyCommando (he/him) is a DIY maker and multi-skilled human being, loves to build social experiments and make technology more and more pleasant, always starting with users, not bytes.
+[@BabyCommando](https://twitter.com/BabyCommando_) (he/him) is a DIY maker and multi-skilled human being, loves to build social experiments and make technology more and more pleasant, always starting with users, not bytes.
 
 ## Carolyn 
-Carolyn Marie AKA @CarolynM8ri3 Multi-disciplinary digital-arts-alchemist, writer & poet inspired by the vast mystery in which we reside at the collision of people, machines, fantasy & dreams. Believes blockchain represents digital paradigm shift. Builder & co-founder of [@M1X_art](https://twitter.com/M1X_art)
+Carolyn Marie AKA [@CarolynM8ri3](https://twitter.com/CarolynM8ri3) Multi-disciplinary digital-arts-alchemist, writer & poet inspired by the vast mystery in which we reside at the collision of people, machines, fantasy & dreams. Believes blockchain represents digital paradigm shift. Builder & co-founder of [@M1X_art](https://twitter.com/M1X_art)
 
 ## DenScimonk
-Den aka @denscimonk is a product designer and enthusiast in building informational architectures. He has been contributing to the HEN ecosystem since 2021, including the Hicathon and Henvote. On Teia, he is focusing on building the DAO, user interface, comms with other projects.
+Den aka [@denscimonk](https://twitter.com/denscimonk) is a product designer and enthusiast in building informational architectures. He has been contributing to the HEN ecosystem since 2021, including the Hicathon and Henvote. On Teia, he is focusing on building the DAO, user interface, comms with other projects.
 
 ![Fvrt-AHaIAA4lZ9](https://github.com/teia-community/teia-docs/assets/97635650/378c30bc-5816-422a-a083-0945908a7db6)
 
 
 ## Foreverstamps aka Synkitty
-Synkitty is a Disabled/CIND Artist who paints the 🌈 after a car accident years ago. She has a background in Nursing/Public health in Australia and is also Mum to an active munchkin. She is passionate about the environment and DEI/Accessibility in web3 and a Co-founder of @EnableCIND.
+[Synkitty](https://twitter.com/SynkittyArt) is a Disabled/CIND Artist who paints the 🌈 after a car accident years ago. She has a background in Nursing/Public health in Australia and is also Mum to an active munchkin. She is passionate about the environment and DEI/Accessibility in web3 and a Co-founder of [@EnableCIND](https://twitter.com/EnableCIND).
  
 ![FvruLa0aAAIHOUx](https://github.com/teia-community/teia-docs/assets/97635650/a2f315db-5a5b-412a-9dcf-44f48e0b4121)
 
 
 ## Jagracar 
-Javier, a.k.a. @jagracar (he/him). Astronomer, developer, and creative coder in his free time. Jumped into teia to help to write their smart contracts and stayed for the fun and friends he made. Pushing hard to discover the limits of DAOs and digital art.
+Javier, a.k.a. [jagracar](https://twitter.com/jagracar) (he/him). Astronomer, developer, and creative coder in his free time. Jumped into teia to help to write their smart contracts and stayed for the fun and friends he made. Pushing hard to discover the limits of DAOs and digital art.
 ![FvruSxBaYAAY8cJ](https://github.com/teia-community/teia-docs/assets/97635650/1c7088cc-64da-4f90-a639-7737e6a34147)
 
 
 ## jovinft
-Jovi aka @jovinft is a former senior management of a well-known communications company, running two companies in China for blockchain and digital art, creator and collector of Web3 world.
+Jovi aka [jovinft](https://twitter.com/Jovinft) is a former senior management of a well-known communications company, running two companies in China for blockchain and digital art, creator and collector of Web3 world.
 
 ![FvruddsaUAAdCuV](https://github.com/teia-community/teia-docs/assets/97635650/e82dfce9-b964-4d2e-bc19-ad6378ee3600)
 
 
 ## Kelly Richardson
 
-@richardsonkelly is a digital artist known for her moving image installations of  landscapes depicting another time and place. She was initially drawn to H=N for The FEN in 2021 and stayed for the amazing community she found on Tezos. 
+[richardsonkelly](https://twitter.com/richardsonkelly) is a digital artist known for her moving image installations of  landscapes depicting another time and place. She was initially drawn to H=N for The FEN in 2021 and stayed for the amazing community she found on Tezos. 
 ![Fvruky2aIAA_FB6](https://github.com/teia-community/teia-docs/assets/97635650/920c2009-4fdf-4491-bbd4-b2716061942e)
 
 
