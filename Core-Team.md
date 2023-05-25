@@ -1,3 +1,24 @@
+In Nov 2021 a community of Tezos users banded together aiming to create an open source and inclusive NFT community platform, continuing Hic et nunc's legacy. Teia was born. We thought it was time to introduce you to Teia. First up let’s meet our current Multisig team:
+
+
+## About the Core Team Multisig
+
+**KT1J9FYz29RBQi1oGLw8uXyACrzXzV1dHuvb** [(on tzkt)](https://mainnet.tzkt.io/KT1J9FYz29RBQi1oGLw8uXyACrzXzV1dHuvb)
+
+In the current phase of the DAO, this musltisig has the legal responsibility and ownershiüp over Teia DAO LLC until the tokens are diustributed and the DAO contracts have been tested.
+
+This Multisig is also the admin of the Teia marketplace smart contract and Treasury wallet.
+
+this multisig has its dedicated UI. Members use it to vote with the multisig and anyone can check the votes and members on it:
+https://core-team-multisig.onrender.com/
+
+the core team will use this contract to manage fees, the marketplace contract and vote on roles within the Teia DAO LLC
+there is also a dedicated voting tool for the core team here: https://core-team-vote.onrender.com/proposals
+
+
+# Core Team Introductions
+
+
 ## BabyCommando
 
 BabyCommando (he/him) is a DIY maker and multi-skilled human being, loves to build social experiments and make technology more and more pleasant, always starting with users, not bytes.
