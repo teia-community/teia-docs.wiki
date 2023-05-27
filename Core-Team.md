@@ -21,19 +21,19 @@ there is also a dedicated voting tool for the core team here: https://core-team-
 
 ## BabyCommando
 
-[@BabyCommando](https://twitter.com/BabyCommando_) (he/him) is a DIY maker and multi-skilled human being, loves to build social experiments and make technology more and more pleasant, always starting with users, not bytes.
+[BabyCommando](https://twitter.com/BabyCommando_) (he/him) is a DIY maker and multi-skilled human being, loves to build social experiments and make technology more and more pleasant, always starting with users, not bytes.
 
 ## Carolyn 
-Carolyn Marie AKA [@CarolynM8ri3](https://twitter.com/CarolynM8ri3) Multi-disciplinary digital-arts-alchemist, writer & poet inspired by the vast mystery in which we reside at the collision of people, machines, fantasy & dreams. Believes blockchain represents digital paradigm shift. Builder & co-founder of [@M1X_art](https://twitter.com/M1X_art)
+Carolyn Marie AKA [CarolynM8ri3](https://twitter.com/CarolynM8ri3) Multi-disciplinary digital-arts-alchemist, writer & poet inspired by the vast mystery in which we reside at the collision of people, machines, fantasy & dreams. Believes blockchain represents digital paradigm shift. Builder & co-founder of [M1X_art](https://twitter.com/M1X_art)
 
 ## DenScimonk
-Den aka [@denscimonk](https://twitter.com/denscimonk) is a product designer and enthusiast in building informational architectures. He has been contributing to the HEN ecosystem since 2021, including the Hicathon and Henvote. On Teia, he is focusing on building the DAO, user interface, comms with other projects.
+Den aka [denscimonk](https://twitter.com/denscimonk) is a product designer and enthusiast in building informational architectures. He has been contributing to the HEN ecosystem since 2021, including the Hicathon and Henvote. On Teia, he is focusing on building the DAO, user interface, comms with other projects.
 
 ![Fvrt-AHaIAA4lZ9](https://github.com/teia-community/teia-docs/assets/97635650/378c30bc-5816-422a-a083-0945908a7db6)
 
 
 ## Foreverstamps aka Synkitty
-[Synkitty](https://twitter.com/SynkittyArt) is a Disabled/CIND Artist who paints the 🌈 after a car accident years ago. She has a background in Nursing/Public health in Australia and is also Mum to an active munchkin. She is passionate about the environment and DEI/Accessibility in web3 and a Co-founder of [@EnableCIND](https://twitter.com/EnableCIND).
+[Synkitty](https://twitter.com/SynkittyArt) is a Disabled/CIND Artist who paints the 🌈 after a car accident years ago. She has a background in Nursing/Public health in Australia and is also Mum to an active munchkin. She is passionate about the environment and DEI/Accessibility in web3 and a Co-founder of [EnableCIND](https://twitter.com/EnableCIND).
  
 ![FvruLa0aAAIHOUx](https://github.com/teia-community/teia-docs/assets/97635650/a2f315db-5a5b-412a-9dcf-44f48e0b4121)
 
@@ -57,52 +57,52 @@ Jovi aka [jovinft](https://twitter.com/Jovinft) is a former senior management of
 
 
 ## ktorn
-@ktorn is a crypto-enthusiast advocating for privacy and freedom since 2013. As an academic, ktorn teaches generative art, and researches decentralised systems. As a coder, ktorn is contributing with tools and infrastructure for the preservation of evolving digital art.
+[ktorn](https://twitter.com/ktorn) is a crypto-enthusiast advocating for privacy and freedom since 2013. As an academic, ktorn teaches generative art, and researches decentralised systems. As a coder, ktorn is contributing with tools and infrastructure for the preservation of evolving digital art.
 
 ![FvrusYkakAEIz3a](https://github.com/teia-community/teia-docs/assets/97635650/b1a37a40-44de-49bd-8411-36bcc1567ee3)
 
 
 ## Lídice S.
-Brazilian visual artist and art director. Started minting on 2021 on hicetnunc, thanks to tais koshino. Tried their best to help teia community after hen’s discontinuation, engaging on debated, promoting henvote, other news and inviting artists and collectors to participate and help build teia. Usually contribute with ideas, inclusion, diplomacy and promotion.
+[globpoderoso](https://twitter.com/globpoderoso) aka Lidice aka gatinochan (they/them) is a Brazilian visual artist and art director. Started minting on 2021 on hicetnunc, thanks to tais koshino. Tried their best to help teia community after hen’s discontinuation, engaging on debated, promoting henvote, other news and inviting artists and collectors to participate and help build teia. Usually contribute with ideas, inclusion, diplomacy and promotion.
 
 ![FvrvAYjaQAEbExx](https://github.com/teia-community/teia-docs/assets/97635650/8b03fb76-5254-42e4-95e4-d85900d1a158)
 
 
 
 ## mel
-From Paris comes @melmassadian, Teia's Github manager and one of the front-end developers. They're a VFX Supervisor and Technical Director with a passion for real-time tech and pipeline problem-solving. 
+From Paris comes [melmassadian](https://twitter.com/melmassadian), Teia's Github manager and one of the front-end developers. They're a VFX Supervisor and Technical Director with a passion for real-time tech and pipeline problem-solving. 
 
 ![FvrvPJMaIAE1dT1](https://github.com/teia-community/teia-docs/assets/97635650/30aba876-a0cb-45c0-8a74-3c8e7d219f63)
 
 
 ## Merchant Coppola
-German-based @MerchantCoppola is a visual poet and visual effects artist doing NFTs on Tezos since May '21. Their artworks explore words, symbols, and the (de)construction of meaning. For Teia, their focus is helping with operations, DAO building, coordination and documentation.
+German-based [MerchantCoppola](https://twitter.com/MerchantCoppola) (they/them) is a visual poet and visual effects artist doing NFTs on Tezos since May '21. Their artworks explore words, symbols, and the (de)construction of meaning. For Teia, their focus is helping with operations, DAO building, coordination and documentation.
 
 ![FvrvXHraUAAaQmY](https://github.com/teia-community/teia-docs/assets/97635650/2859be78-c66c-48e0-8331-7252de2e5dfa)
 
 
 ## Mumu_thestan
-@mumu_thestan is a Malaysian artist known for making pixels go brrr. You may also know her for dragging @mikeshinoda to tezos, popularizing the aubergine meme, or her outspoken sass on twitter, championing diversity, inclusivity and open source in Web3.
+[mumu_thestan](https://twitter.com/mumu_thestan) is a Malaysian artist known for making pixels go brrr. You may also know her for dragging mikeshinoda to tezos, popularizing the aubergine meme, or her outspoken sass on twitter, championing diversity, inclusivity and open source in Web3.
 
 Photo: https://cdn.tatlerasia.com/tatlerasia/i/2022/10/26122534-munira-hamzah_cover_1200x1500.jpg
 
 ## NoRulesJustFeels
-NoRulesJustFeels aka @FeelsNoRules has an engineering background and dabbles in 3D art. Helps Teia with bots, docs and a bit of coding.
+NoRulesJustFeels aka [FeelsNoRules](https://twitter.com/FeelsNoRules) has an engineering background and dabbles in 3D art. Helps Teia with bots, docs and a bit of coding.
 
 ## ryangtanaka
-Ryan aka @ryangtanaka is a classically trained musician & musicologist. Involved in crypto since 2014; began collecting NFTs in 2018 with CryptoPunk #8973 at ~$100. Ryan loves to improvise, both in music and IRL. Co-founder of @M1X_art, which is building a “Curation Layer” for NFTs.
+Ryan aka [ryangtanaka](https://twitter.com/ryangtanaka) is a classically trained musician & musicologist. Involved in crypto since 2014; began collecting NFTs in 2018 with CryptoPunk #8973 at ~$100. Ryan loves to improvise, both in music and IRL. Co-founder of [M1X_art](https://twitter.com/M1X_art), which is building a “Curation Layer” for NFTs.
 
 
 ![FvrvlbNaYAAQuWF](https://github.com/teia-community/teia-docs/assets/97635650/a5db63cc-41c5-4b32-bde4-3083b5d8ef8d)
 
 ## Santiago Itzcoatl, /ɪts-kəʊ-æt/ aka santo.tez
 
-@santiagoitzcoat is a multimedia artist from Mexico. Has been involved in the context of Art and Technology since '00 and is an active observer of Crypto Art since 2019. TEIA has the ethos with which he best identifies and has tried to volunteer and collaborate with the platform on any field he could.
+[santiagoitzcoat](https://twitter.com/santiagoitzcoat) is a multimedia artist from Mexico. Has been involved in the context of Art and Technology since '00 and is an active observer of Crypto Art since 2019. TEIA has the ethos with which he best identifies and has tried to volunteer and collaborate with the platform on any field he could.
 
 ![Fvt45MTakAMA9pR](https://github.com/teia-community/teia-docs/assets/97635650/70a90239-f4b4-4336-bb55-dba03cc69429)
 
 ## S (Stu)
-Experimental photographer from Aotearoa @stusontier fell in love with hicetnunc's low energy aspects and diverse art.  An activist and electronics engineering background helps with pedantic text proofing, removing 'z's and grinding copyminters down with rhetorical questions.
+Experimental photographer from Aotearoa [stusontier](https://twitter.com/stusontier) fell in love with hicetnunc's low energy aspects and diverse art.  An activist and electronics engineering background helps with pedantic text proofing, removing 'z's and grinding copyminters down with rhetorical questions.
 ![Fvrvs0XaIAAKjP_](https://github.com/teia-community/teia-docs/assets/97635650/c86eafcd-66a4-4daf-ba4d-55edad410ec0)
 
 
