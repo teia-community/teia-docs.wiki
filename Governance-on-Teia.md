@@ -40,13 +40,13 @@ _(we are here currently)_
 Take a look at the Multisig here:
 https://core-team-multisig.onrender.com/
 
-In the first phase, before the Teia DAO Tokens have been distributed, the ["Core Team Multisig"](https://github.com/teia-community/teia-docs/wiki/Teia-Multisig-wallets#man-multisig-core-team-multisig) will be the official owner of Teias legal entity.
+In the first phase, before the Teia DAO Tokens have been distributed, the ["Core Team Multisig"](https://github.com/teia-community/teia-docs/wiki/Teia-Multisig-wallets#man-multisig-core-team-multisig) will be the official owner of Teia's legal entity.
 
-The Multisig consists of around 20, but at least 11 addresses owned by very active contributors to Teia and will be used to vote on trasnactions of Teias assets, changing membership status of the core team multisig and to manage the teia marketplace smart contracts - for example to change the [marketplace fee](https://github.com/teia-community/teia-docs/wiki/Marketplace-Fees) (with a quorum of 55% required to complete transactions). 
+The Multisig consists of approximately 20, but at least 11 addresses owned by highly active contributors to Teia. It will be used to vote on transactions involving Teia's assets, change the membership status of the core team multisig, and manage the Teia marketplace smart contracts. For instance, it can modify the [marketplace fee](https://github.com/teia-community/teia-docs/wiki/Marketplace-Fees) (requiring a quorum of 55% to complete transactions).
 
-Tezos wallets can be proposed to be added or removed from that multisig via a majority vote of at least 55% among the multisig members. Added wallet addresses need to accept the addition and can also leave the multisig without a vote.
+Tezos wallets can be proposed for addition or removal from the multisig through a majority vote of at least 55% among the multisig members. Added wallet addresses must accept the addition and can also leave the multisig without requiring a vote.
 
-Among the core team multsig members there will be contributors assigned to a coordinating role for operations and tech coorination. These coordinators are allowed to decide smaller, day to day decisions (managing members/Coordinators)
+Certain members of the Core Team Multisig will be assigned coordinating roles for operations and tech developments. These coordinators are authorized to make smaller, day-to-day decisions regarding managing members and coordinators.
 
 
 The intermediate ways how community wide consensus is formed are via discussions, with soft consensus, a on-chain vote with [the core team voting tool](https://core-team-vote.onrender.com/proposals), discord polls for small decisions and for bigger decisions we use on-chain community voting via the [Teia Vote Tool](https://vote.teia.art/), where everybody with a TEIA account (wallet) created before a set date has the right to vote. 
