@@ -23,7 +23,7 @@ There is no limit on the number of pieces or the number of platforms you partici
 
 - Mint artwork with the hashtag ⁠#TezosPride!
 - Consider minting it as a collab fundraiser by selecting a 2SLGBTQIA+ supporting beneficiary such as the Teia [Equity Donation Multisig](https://tzkt.io/KT1TGJGjh9oMntcny4J7eVn1NDPgCXimHqss) (On Teia, you can select this donation wallet from the dropdown when setting up a collab contract) or a similar group to contribute to providing support to Queer artists year-round!
-- Promote other #Te3zosPride pieces and help spread the word!
+- Promote other #TezosPride pieces and help spread the word!
 
 ### Collectors:
 
