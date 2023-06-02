@@ -1,80 +1,63 @@
-use https://multisign.onrender.com/ to see the wallets that currently hold the keys to the multisig wallets/contracts.
-and for more info about the voting proposals, parameters, etc.
+## About the event
 
-To create your own multisg you can use https://teia-multisig.onrender.com/originate
+**#TezosPride** is an ongoing event to celebrate Pride and to support our 2SLGBTQ+ siblings across the Tezos ecosystem. It was initially set up to celebrate Pride Month 2022 and has been continued as a separate [Teia feed](https://teia.art/feed/tezospride) for queer art.
 
-For more info about the multisig smartcontract read the [multisig documentation](https://github.com/jagracar/multisign-app/blob/main/documentation.md)
+While the feed is ongoing, the main event will last throughout Pride Month (June) and recur every year!
 
+There is also an ecosystem-wide feed for [Tezospride 2023 on NFTBiker.xyz](https://nftbiker.xyz/event/tezospride23?sort=date). Check out and collect artworks from the [2022 Tezospride event on NFTBiker.xyz](https://nftbiker.xyz/event?name=tezospride). There are still some lovely pieces available!
 
-## Man Multisig: Core Team Multisig/Teia DAO/Treasury
+For questions or assistance, please reach out in #❓help. Let's spend Pride month educating ourselves, celebrating, and amplifying our 2SLGBTQ+ siblings across the Tezos ecosystem!
 
-**KT1J9FYz29RBQi1oGLw8uXyACrzXzV1dHuvb** [(on tzkt)](https://mainnet.tzkt.io/KT1J9FYz29RBQi1oGLw8uXyACrzXzV1dHuvb)
+## How to Participate
 
-The main governance contract for Teia until the DAO contracts will be official owners of the LLC.
-This mutisig should always have at least 11 members and should reflect the most active Teia contributors.
-This Multisig is also the admin of the Teia marketplace smart contract. It will also be Teias Treasury wallet.
+We are all part of a big, beautiful ecosystem, so you are encouraged to mint on any marketplace! Remember, if you mint on Teia, don't forget to #SwapOnTeia! Make sure you are using the tag "tezospride" while minting and using the hashtag #TezosPride to share your work on Twitter!
 
-this multisig has its dedicated UI. Members use it to vote with the multisig and anyone can check the votes and members on it:
-https://core-team-multisig.onrender.com/
+There is no limit on the number of pieces or the number of platforms you participate on – that is up to you! The theme for this event is "Pride and Community Support," and how you interpret that is up to you. Please note that harassment will not be tolerated, and keep in mind that everything that happens on the blockchain is public – be kind.
 
-the core team will use this contract to manage fees, the marketplace contract and vote on roles within the Teia DAO LLC
-there is also a dedicated voting tool for the core team here: https://core-team-vote.onrender.com/proposals
+### 2SLGBTQ+ Artists
 
+- Mint artwork with the hashtag ⁠#TezosPride!
+- (2023) Submit your work to [this application form](https://docs.google.com/forms/d/e/1FAIpQLSdjjPi04gjBGE8eNsjAyNe-PI9tU8lALPFrPaPpuJw_KM2e9A/viewform) before 12:00 PM ET Sat June 24 to be included in a TezosPride Showcase during the final week of June!
 
-## Cross Marketplace Collab Multisig
+### Ally Artists
 
-**KT1CD8gUhrkyfpSxGgxrXheszcC6GvEMVBJD** [(on tzkt)](https://tzkt.io/KT1CD8gUhrkyfpSxGgxrXheszcC6GvEMVBJD)
+- Mint artwork with the hashtag ⁠#TezosPride!
+- Consider minting it as a collab fundraiser by selecting a 2SLGBTQIA+ supporting beneficiary such as the Teia [Equity Donation Multisig](https://tzkt.io/KT1TGJGjh9oMntcny4J7eVn1NDPgCXimHqss) (On Teia, you can select this donation wallet from the dropdown when setting up a collab contract) or a similar group to contribute to providing support to Queer artists year-round!
+- Promote other #Te3zosPride pieces and help spread the word!
 
-**Please dont donate to this wallet!**
+### Collectors:
 
-Multisig signed by diverse representatoives from different tezos marketplaces. Currently used for handling shared charity funds, can potentially be used for more collaboratiions/initiatives in the future.
+- Search for artworks with the hashtag ⁠#TezosPride and collect to your heart's content!
+- Consider creating Twitter threads or your own galleries using @oncyber, @GALLERY, or similar tools to share and celebrate artwork from the event!
 
+### Community Leaders:
 
-# Donation addresses 
-
-## Teia Fountain
-
-**KT1EsvmkijLKPQmcJMbjDeKRXdwky1LWvwpG** [(on tzkt)](https://tzkt.io/KT1EsvmkijLKPQmcJMbjDeKRXdwky1LWvwpG)
-
-Fountain Squad Multisig address, can be used for donations towards the fountain. Funds will be used to fund new artists that need their first tezos to start minting.
+- Consider hosting Twitter Spaces or Silent Shill spaces to celebrate the 2SLGBTQIA+ community and showcase artists participating in the event!
 
 
-## Representatives Donation wallet
+## Setting up a split of the sales for charity causes
 
-**KT1TGJGjh9oMntcny4J7eVn1NDPgCXimHqss** [(on tzkt)](https://tzkt.io/KT1TGJGjh9oMntcny4J7eVn1NDPgCXimHqss)
+[A guide on how to set up a collab contract for fundraiser events can be found on this wiki article](https://github.com/teia-community/teia-docs/wiki/Collab-contract-Guide#setting-up-a-contract-for-fundraisers)
 
-This is an intermediate Multisig wallet for gathering donations for community/equity representatives.
-It will probably be replaced by the DAO rep multisig at the Teia DAO Launch.
-Donations will go towards events and work for underrepresented communities and equity for the tezos art ecosystem.
+If you want to set up a split for already minted pieces, you can use objktcoms "advanced listings" to set up a splitswap for pieces that are minted by you.
 
+### Suggested Beneficiaries:
 
-## Donation Address for Pakistan Initiative: 
+#### Teia Representative Multisig
 
-**KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z** [(on tzkt)](https://tzkt.io/KT1Jpf2TAcZS7QfBraQMBeCxjFhH6kAdDL4z/entrypoints)
+Address: KT1TGJGjh9oMntcny4J7eVn1NDPgCXimHqss
 
-*Admin: Cross Marketplace Collab Multisig*
+Community Equity Reps are those who represent communities who have barriers to access, for example 2SLGBTQ+, Disability, Racialized, Women and Nonbinary, and based on geography and language. This fund is for future events and supports for these underserved and underrepresented communities to provide opportunities.
 
-Funds donated to this address will be donated to the Orgs specified [on the Initiatives article](https://github.com/teia-community/teia-docs/wiki/Pakistan-Fundraiser#which-organisations-get-supported-and-how)
+#### Teia Fountain Multisig
 
+Address: KT1EsvmkijLKPQmcJMbjDeKRXdwky1LWvwpG
 
-## Donation Address for Tezos4Iran 
-
-**KT1KYfj97fpdomqyKsZSBdSVvh9afh93b4Ge** [(on tzkt.io)](https://tzkt.io/KT1KYfj97fpdomqyKsZSBdSVvh9afh93b4Ge/entrypoints)
-
-*Admin: Main Teia Multisg*
-
-Currently, only withdraws to (tz2XPwV4gWN5oereTidtqMvn9KDZtyph41WC, Gemini wallet). All funds sent to this gemini wallet will be ramped off to [United 4 Iran](https://united4iran.org/en/who-we-are.html). The address is handled by [SimonSays](https://twitter.com/0xSimonSays) of [Crypto for Charity](https://www.cryptoforcharity.io/donate-crypto)
-
-more info: [Tezos4Iran Wiki Article](https://github.com/teia-community/teia-docs/wiki/Tezos-for-Iran)
+For more information about the Teia Community Multisig Wallets, [please click here](https://github.com/teia-community/teia-docs/wiki/Teia-Multisig-wallets)
 
 
+#### ~~QMoDA (Queer Museum of Digital Art)~~ (currently on hiatus)
 
-# Legacy Setups
+Address: tz1T6J7gxrXyuT3hwrFWzwwHP7HwyDzm16hZ
 
-## Initial teia Multisig (outdated)
-
-**KT1PKBTVmdxfgkFvSeNUQacYiEFsPBw16B4P** [(on tzkt)](https://tzkt.io/KT1PKBTVmdxfgkFvSeNUQacYiEFsPBw16B4P)
-
-Was set up to manage Teias marketplace contract and other smartcontracts and is now replaced by the Teia Core Members Multisig (see above)
-
-
+[QMoDA on Twitter](https://twitter.com/MuseumOfQueer?t=2Rcnz6h3oKE_wLL1uFcdQA&s=09)
