@@ -39,7 +39,7 @@ There is no limit on the number of pieces or the number of platforms you partici
 
 [A guide on how to set up a collab contract for fundraiser events can be found on this wiki article](https://github.com/teia-community/teia-docs/wiki/Collab-contract-Guide#setting-up-a-contract-for-fundraisers)
 
-If you want to set up a split for already minted pieces, you can use objktcoms "advanced listings" to set up a splitswap for pieces that are minted by you.
+If you want to set up a split for already minted pieces, you can use objktcoms "advanced listings" to set up a splitswap for pieces that are minted by you. [Step by step guide](https://github.com/teia-community/teia-docs/wiki/Advanced-Splits-on-Objktcom-for-fundraisers)
 
 ### Suggested Beneficiaries:
 
