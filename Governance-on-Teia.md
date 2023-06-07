@@ -85,11 +85,35 @@ DAO proposals are mostly intended to define roadmaps/general directions the LLC 
 
 ### Teia DAO Token Distribution
 
-The Teia DAO Tokens will be distributet in two drops. 
+**We published an extensive [fact sheet with a FAQ section on our blog](https://blog.teia.art/blog/fact-sheet-token-drop)**
 
-The first drop will be the first one and will happen as soon as we have incorporated as a legal entity and decided on a token distribution model. 
+Note that no token value above being a voting token is implied. The Teia DAO Token is solely intended as a governance token and should not be treated as a financial/investment asset. Due to its non-profit nature, Teia can't and won't distribute profits and can only use funds generated to maintain operations, fund exhibitions, and support education, art, and cultural exchange in general.
 
-It will reward activity in the Teia/hicetnunc ecosystem mostly and hDAO posession to some extend. The next drops will use the remaining (including unclaimed ones) tokens and distribute those based on activity in the ecosystem only
+All eligible Tezos wallets will be invited to claim their Teia tokens and participate in the development and workings of the Teia DAO. The Teia team is working hard to make distribution as fair and effective as possible. Whoever claims their tokens becomes a member of Teia DAO LLC by virtue of token ownership.
+
+The Teia DAO tokens will be distributed via a token claim page where eligible wallets will be able to claim their tokens based on the following main criteria:
+
+- **Activity**: Interaction with Teia’s and/or Hic et Nunc’s marketplace contracts. this is by far the biggest factor in the Token distribution
+- **Contribution** to Teia and Hic et Nunc defined by many different distribution parameters as laid out below
+- **hDAO conversion** - a 1:1 hDAO for teia DAO Token reward.
+- **Additional voting reward** for participating in the community vote about the overall token supply.
+
+650k Tokens are allocated as hDAO rewards, 300k Tokens are reserved for the Teia treasury (for fututre distribution(s) along with all unclaimed tokens) and 50k will be distributed between all wallets that participated in the community vote on total supply, adding up to 1 Million. The remaining supply is split up accoding to parameters laid out below in the Q&A section.
+
+After the claiming period of a few months, unclaimed tokens will also remain in the treasury for future drops.
+
+#### Example: 6 Million Tokens total supply
+
+If the community for example decides to go with 6 Million tokens as total supply, 5 Million will be reserved for activity with 8% of those 5 Million allocated to contribution, resulting in the following split:
+
+- 4.6 million tokens (~ 77%) will be distributed based on activity.
+- 650k (~ 11%) Tokens will be distributed based on hDAO ownership.
+- 400k Tokens (~ 7%) will be distributed based on contribution.
+- 300k Tokens (~ 5%) will be locked in the treasury for future drops.
+- 50k Tokkens (~0.8%) to be distributed among participants in the community vote about token supply.
+
+
+
 
 The Tokens won't be airdropped. Instead, there will be a website that lets community members claim the tokens based on the distribution model.
 
@@ -97,19 +121,6 @@ We are in the process of testing and discussing some possible distribution model
 
 here is a general article on the DAO development on our Blog:
 https://blog.teia.art/blog/dao-development-update-01
-
-Here is a thread further discussing, rendering the token distribution
-https://twitter.com/TeiaCommunity/status/1530616482387791873?s=20&t=B34uVYF7hwr8XHEjzhRmWw
-
-based on the latest feedback we simulated the following distribution model:
-https://docs.google.com/spreadsheets/d/1-BzSWTdz5pH9xlEVScEPVeFB5DTpenwn5eIYMJFg4X8/edit?usp=sharing
-
-find the some more distribution proposals with a drop simulation on the teia discourse forum:
-https://discourse.teia.art/t/teia-dao-token-distribution-discussion/605
-
--> If you want to voice your opinions or suggestions please write them dwn under this discourse thread or in the #general-dao channel of the teia discord server
-
-There is also a (outdated) [working doc on the tokenomics](https://docs.google.com/document/d/19e-UrTX5ME5ZUVpyc7ZunrTckJgei5UQsCeCHfB0nnk/edit#) and a [discourse thread](https://discourse.teia.art/t/the-hic-et-nunc-dao-implementation-discussion/286/21), the model will need to be adjusted along the [legal discusion](https://discourse.teia.art/t/discussion-writeup-the-legal-roadmap-for-teia-next-steps/597/1) the current prototype follows the FA2 standard and includes many on-chain views + an integrated token balance history via checkpoints
 
 ### Equity
 
