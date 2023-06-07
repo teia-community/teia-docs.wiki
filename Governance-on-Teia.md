@@ -89,18 +89,16 @@ DAO proposals are mostly intended to define roadmaps/general directions the LLC 
 
 Note that no token value above being a voting token is implied. The Teia DAO Token is solely intended as a governance token and should not be treated as a financial/investment asset. Due to its non-profit nature, Teia can't and won't distribute profits and can only use funds generated to maintain operations, fund exhibitions, and support education, art, and cultural exchange in general.
 
-All eligible Tezos wallets will be invited to claim their Teia tokens and participate in the development and workings of the Teia DAO. The Teia team is working hard to make distribution as fair and effective as possible. Whoever claims their tokens becomes a member of Teia DAO LLC by virtue of token ownership.
-
-The Teia DAO tokens will be distributed via a token claim page where eligible wallets will be able to claim their tokens based on the following main criteria:
+All eligible Tezos wallets will be invited to claim their Teia tokens and participate in the development and workings of the Teia DAO. The Teia team is working hard to make distribution as fair and effective as possible. Whoever claims their tokens becomes a member of Teia DAO LLC by virtue of token ownership. The Tokens won't be airdropped. Instead, there will be a website that lets community members claim the tokens based on the following main criteria:
 
 - **Activity**: Interaction with Teia’s and/or Hic et Nunc’s marketplace contracts. this is by far the biggest factor in the Token distribution ([see blog for details](https://blog.teia.art/blog/fact-sheet-token-drop#what-do-the-parameters-on-the-distribution-tables-mean-exactly))
 - **Contribution** to Teia and Hic et Nunc defined by many different distribution parameters ([see blog for details](https://blog.teia.art/blog/fact-sheet-token-drop#how-are-the-token-rewards-for-the-different-activity-and-contribution-weighted))
 - **hDAO conversion** - a 1:1 hDAO for teia DAO Token reward. ([see blog for details](https://blog.teia.art/blog/fact-sheet-token-drop#hdao-rewards))
 - **Additional voting reward** for participating in the community vote about the overall token supply.
 
-650k Tokens are allocated as hDAO rewards, 300k Tokens are reserved for the Teia treasury (for fututre distribution(s) along with all unclaimed tokens) and 50k will be distributed between all wallets that participated in the community vote on total supply, adding up to 1 Million. The remaining supply is split up accoding to parameters laid out below in the Q&A section.
+650k Tokens are allocated as hDAO rewards, 300k Tokens are reserved for the Teia treasury (for fututre distribution(s) along with all unclaimed tokens) and 50k will be distributed between all wallets that participated in the community vote on total supply, adding up to 1 Million.
 
-After the claiming period of a few months, unclaimed tokens will also remain in the treasury for future drops.
+After the claiming period of a few months, unclaimed tokens will remain in the treasury for future drops.
 
 #### Example: 6 Million Tokens total supply
 
@@ -115,12 +113,7 @@ If the community for example decides to go with 6 Million tokens as total supply
 
 
 
-The Tokens won't be airdropped. Instead, there will be a website that lets community members claim the tokens based on the distribution model.
 
-We are in the process of testing and discussing some possible distribution models with different rewarding calculations based on activity in the ecosystem.
-
-here is a general article on the DAO development on our Blog:
-https://blog.teia.art/blog/dao-development-update-01
 
 ### Equity
 
@@ -178,7 +171,7 @@ code: https://github.com/teia-community/teia-smart-contracts/blob/main/python/co
 The idea is that we will create a list of wallets with the number of DAO token editions that they will have: tz1aaa -> 10eds, tz1bbb -> 20eds
 From that final list we will build a Merkle tree that encapsules the DAO token distribution information. The root of the Merkle tree will be stored in the contract and will be used to verify that every token claim is correct. 
 
-We will develop a website where people will go to claim their tokens, similar to the tezDAO website:
+We will set up a website where people will go to claim their tokens, similar to the tezDAO website:
 https://tezdao.org/
 
 There will be a claim button and people will be able claim their tokens. If people do not claim their tokens in a given period of time (6 months?), the tokens will go to the DAO treasury smart contract, and will be used for future distributions.
@@ -305,3 +298,8 @@ for the structure of the Org there are two proposals that seem to be good corner
 
 ### babycommandos Guild proposal
 We are also planning on implementing Multisig contracts for multiple Guilds (=Working Groups) that will enable a voting mechanism on decisions that are better decided by the people working on certain parts of the project in order to make decisionmaking more flexible and faster. [find babycommandos Guild proposal here](https://docs.google.com/document/d/10Or12QOKJ-xdO_Lkz33-86aVHyuz5lmheLhMwXgpEI0/edit?usp=sharing)
+
+
+### further reading:
+
+- here is a general article on the DAO development on our Blog: https://blog.teia.art/blog/dao-development-update-01
