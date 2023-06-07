@@ -265,9 +265,9 @@ The DAO guardians contract is the same as the Teia multisig contract that we are
 
 In the context of a DAO, a quorum refers to the minimum level of participation or voting power required for a proposal or decision to be considered valid. It ensures that decisions are made with sufficient consensus and involvement from the DAO's members or token holders.
 
-The Teia DAO smart contracts utilize a dynamic quorum system for proposal evaluation. Initially, a global quorum is set as a parameter, such as 1000. When a proposal is created, it saves the quorum value at that time for its evaluation. Subsequent proposals use the most recently calculated quorum.
+The Teia DAO smart contracts utilize a dynamic quorum system for proposal evaluation. Initially, a global quorum is set as a parameter, (for example 1000 votes needed). When a proposal is created, it uses the quorum value at the time of creation of said proposal.
 
-After a proposal is evaluated and votes are counted, a new quorum is calculated based on the previous quorum and the total number of votes received. If a proposal received significantly fewer votes than the quorum, the next quorum is adjusted slightly lower (e.g., from 1000 to 900) for the next proposal. Over time, this process aims to reach an equilibrium. Conversely, if the votes fall short, the new quorum decreases. The new quorum applies to all future proposals, while existing proposals maintain the quorum they were created with.
+After a proposals voting period is over and votes are counted, a new quorum is calculated based on the previous quorum and the total number of votes received; If a proposal received significantly fewer votes than the quorum, the next quorum is adjusted slightly lower (e.g., from 1000 to 900) for the next proposal. Over time, this process aims to reach an equilibrium. Conversely, if the votes fall short, the new quorum decreases. The new quorum applies to all future proposals, while existing proposals maintain the quorum they were created with.
 
 The quorum can also be manually updated in the case of significant changes, such as transitioning from linear to quadratic voting. Older proposals continue to use the old quorum and linear weight, while new proposals adopt the updated quorum and quadratic weight.
 
