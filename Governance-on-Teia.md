@@ -261,6 +261,22 @@ That could happen by sending a sybill attach or taking advantage of a period whe
 The DAO guardians contract is the same as the Teia multisig contract that we are already using. In order to cancel a proposal, guardians need to create a proposal in the multisig and execute it.
 
 
+## The quorum
+
+In the context of a DAO, a quorum refers to the minimum level of participation or voting power required for a proposal or decision to be considered valid. It ensures that decisions are made with sufficient consensus and involvement from the DAO's members or token holders.
+
+The Teia DAO smart contracts utilize a dynamic quorum system for proposal evaluation. Initially, a global quorum is set as a parameter, such as 1000. When a proposal is created, it saves the quorum value at that time for its evaluation. Subsequent proposals use the most recently calculated quorum.
+
+After a proposal is evaluated and votes are counted, a new quorum is calculated based on the previous quorum and the total number of votes received. If a proposal received significantly fewer votes than the quorum, the next quorum is adjusted slightly lower (e.g., from 1000 to 900) for the next proposal. Over time, this process aims to reach an equilibrium. Conversely, if the votes fall short, the new quorum decreases. The new quorum applies to all future proposals, while existing proposals maintain the quorum they were created with.
+
+The quorum can also be manually updated in the case of significant changes, such as transitioning from linear to quadratic voting. Older proposals continue to use the old quorum and linear weight, while new proposals adopt the updated quorum and quadratic weight.
+
+The DAO administrator role has the authority to modify the quorum parameter, which is especially important in the early stages. This flexibility ensures a realistic quorum is set, avoiding excessive waiting times. For more substantial changes, the DAO administrator can utilize the multisig functionality to modify the required quorum and other parameters related to representative shares, supermajority, voting proposal duration, and more.
+
+To prevent manipulation, the quorum updates have restrictions. If a recent update has occurred, further updates are withheld. This precautionary measure prevents someone from intentionally creating numerous proposals with minimal votes to drastically reduce the quorum and gain easy approval for a subsequent proposal.
+
+
+
 
 
 
