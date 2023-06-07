@@ -93,9 +93,9 @@ All eligible Tezos wallets will be invited to claim their Teia tokens and partic
 
 The Teia DAO tokens will be distributed via a token claim page where eligible wallets will be able to claim their tokens based on the following main criteria:
 
-- **Activity**: Interaction with Teia’s and/or Hic et Nunc’s marketplace contracts. this is by far the biggest factor in the Token distribution
-- **Contribution** to Teia and Hic et Nunc defined by many different distribution parameters as laid out below
-- **hDAO conversion** - a 1:1 hDAO for teia DAO Token reward.
+- **Activity**: Interaction with Teia’s and/or Hic et Nunc’s marketplace contracts. this is by far the biggest factor in the Token distribution ([see blog for details](https://blog.teia.art/blog/fact-sheet-token-drop#what-do-the-parameters-on-the-distribution-tables-mean-exactly))
+- **Contribution** to Teia and Hic et Nunc defined by many different distribution parameters ([see blog for details](https://blog.teia.art/blog/fact-sheet-token-drop#how-are-the-token-rewards-for-the-different-activity-and-contribution-weighted))
+- **hDAO conversion** - a 1:1 hDAO for teia DAO Token reward. ([see blog for details](https://blog.teia.art/blog/fact-sheet-token-drop#hdao-rewards))
 - **Additional voting reward** for participating in the community vote about the overall token supply.
 
 650k Tokens are allocated as hDAO rewards, 300k Tokens are reserved for the Teia treasury (for fututre distribution(s) along with all unclaimed tokens) and 50k will be distributed between all wallets that participated in the community vote on total supply, adding up to 1 Million. The remaining supply is split up accoding to parameters laid out below in the Q&A section.
