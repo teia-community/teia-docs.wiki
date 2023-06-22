@@ -1,6 +1,6 @@
 Welcome to the [teia.art](https://teia.art/) wiki!
 
-The Teia [DAO](https://github.com/teia-community/teia-docs/wiki/Governance-on-Teia) is ac community powered art platform the Tezos Blockchain.
+The Teia [DAO](https://github.com/teia-community/teia-docs/wiki/Governance-on-Teia) is a community powered art platform on the Tezos Blockchain.
 
 It started as a fork of [Hic et Nunc/H=N](https://www.hicetnunc.xyz/) that aims to continue the spirit of H=N in a decentralised way and with sustainability, accessibility and equity in mind. 
 
